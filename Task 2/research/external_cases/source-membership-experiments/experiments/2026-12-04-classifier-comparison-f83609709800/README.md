@@ -42,6 +42,9 @@ In the matrix overview, a gray cell on the right indicates that a pooled score a
 
 ## How to read BTCPay
 
+The [chronological BTCPay → BTCPay supplement](btcpay-chronological/README.md) uses a forward split with per-test-block exclusion of linked training observations.
+
+
 The 5,265 audited histories represent one evaluation group when observations linked by physical dependencies or a reference block are kept together. The 16 distinct reference blocks are connected through those links. Training on BTCPay alone therefore supports external scoring at default thresholds, while group-held-out calibration and an internal BTCPay split are unavailable.
 
 When Coldcard is the training cohort, the cross-incident physical-overlap rule excludes 2,989 of BTCPay's 3,028 sources and 398 of its 2,237 witnesses. With CryptoBilis as training cohort, the same number of sources and 376 witnesses are excluded. Those two evaluations cover 39 BTCPay sources each. Bitfinex training retains all 5,265 BTCPay histories in one test group.
