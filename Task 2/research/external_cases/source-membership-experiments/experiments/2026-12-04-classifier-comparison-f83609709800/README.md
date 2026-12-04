@@ -19,6 +19,8 @@ The matrix retains unavailable outcomes, including insufficient group support an
 
 [Full aggregate matrix](matrix.csv) · [Matrix overview](matrix-overview.png) · [Twelve direct-transfer charts](external-transfers.pdf)
 
+[Internal chronological comparison](internal-chronological/README.md) covers the four incidents with the same forward-testing protocol.
+
 ## Direct-transfer charts
 
 Each chart shows recall and observed false alerts at the model's default decision threshold. Bitfinex-trained comparisons also show the threshold calibrated on held-out training groups. The dashed line marks 5% false alerts on the test population. A dash marks an unavailable score. The observed test rate at the default threshold is descriptive.

@@ -1,0 +1,1009 @@
+dataset,method,operating_point,block_order,n_source,n_witness,n_scored,status,tp,fp,tn,fn,recall,precision,false_alert_rate,ap
+coldcard,kNN,default_classifier_cutoff,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,kNN,training_witness_5pct,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,kNN,default_classifier_cutoff,2,110,210,320,ok,110,9,201,0,1.0,0.9243697478991597,0.04285714285714286,0.9199436592818946
+coldcard,kNN,training_witness_5pct,2,110,210,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,kNN,default_classifier_cutoff,3,168,330,498,ok,163,6,324,5,0.9702380952380952,0.9644970414201184,0.01818181818181818,0.956261533739515
+coldcard,kNN,training_witness_5pct,3,168,330,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,kNN,default_classifier_cutoff,4,159,310,469,ok,152,2,308,7,0.9559748427672956,0.987012987012987,0.0064516129032258064,0.9836936405643296
+coldcard,kNN,training_witness_5pct,4,159,310,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Linear SVM,default_classifier_cutoff,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,Linear SVM,training_witness_5pct,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,Linear SVM,default_classifier_cutoff,2,110,210,320,ok,109,27,183,1,0.990909090909091,0.8014705882352942,0.12857142857142856,0.989596701812662
+coldcard,Linear SVM,training_witness_5pct,2,110,210,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Linear SVM,default_classifier_cutoff,3,168,330,498,ok,164,6,324,4,0.9761904761904762,0.9647058823529412,0.01818181818181818,0.9474981021175647
+coldcard,Linear SVM,training_witness_5pct,3,168,330,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Linear SVM,default_classifier_cutoff,4,159,310,469,ok,157,2,308,2,0.9874213836477987,0.9874213836477987,0.0064516129032258064,0.9984852619956416
+coldcard,Linear SVM,training_witness_5pct,4,159,310,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,RBF SVM,default_classifier_cutoff,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,RBF SVM,training_witness_5pct,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,RBF SVM,default_classifier_cutoff,2,110,210,320,ok,98,0,210,12,0.8909090909090909,1.0,0.0,0.9922853639576478
+coldcard,RBF SVM,training_witness_5pct,2,110,210,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,RBF SVM,default_classifier_cutoff,3,168,330,498,ok,135,2,328,33,0.8035714285714286,0.9854014598540146,0.006060606060606061,0.9869606246569895
+coldcard,RBF SVM,training_witness_5pct,3,168,330,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,RBF SVM,default_classifier_cutoff,4,159,310,469,ok,151,2,308,8,0.949685534591195,0.9869281045751634,0.0064516129032258064,0.9702284205736745
+coldcard,RBF SVM,training_witness_5pct,4,159,310,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Gaussian process,default_classifier_cutoff,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,Gaussian process,training_witness_5pct,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,Gaussian process,default_classifier_cutoff,2,110,210,320,ok,110,13,197,0,1.0,0.8943089430894309,0.06190476190476191,0.9914151409274257
+coldcard,Gaussian process,training_witness_5pct,2,110,210,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Gaussian process,default_classifier_cutoff,3,168,330,498,ok,164,6,324,4,0.9761904761904762,0.9647058823529412,0.01818181818181818,0.9950126009834341
+coldcard,Gaussian process,training_witness_5pct,3,168,330,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Gaussian process,default_classifier_cutoff,4,159,310,469,ok,158,2,308,1,0.9937106918238994,0.9875,0.0064516129032258064,0.9688662133351029
+coldcard,Gaussian process,training_witness_5pct,4,159,310,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Decision tree,default_classifier_cutoff,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,Decision tree,training_witness_5pct,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,Decision tree,default_classifier_cutoff,2,110,210,320,ok,108,0,210,2,0.9818181818181818,1.0,0.0,0.9880681818181818
+coldcard,Decision tree,training_witness_5pct,2,110,210,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Decision tree,default_classifier_cutoff,3,168,330,498,ok,14,2,328,154,0.08333333333333333,0.875,0.006060606060606061,0.38215361445783136
+coldcard,Decision tree,training_witness_5pct,3,168,330,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Decision tree,default_classifier_cutoff,4,159,310,469,ok,22,1,309,137,0.13836477987421383,0.9565217391304348,0.0032258064516129032,0.4244597940801093
+coldcard,Decision tree,training_witness_5pct,4,159,310,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Random forest,default_classifier_cutoff,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,Random forest,training_witness_5pct,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,Random forest,default_classifier_cutoff,2,110,210,320,ok,5,2,208,105,0.045454545454545456,0.7142857142857143,0.009523809523809525,0.8708428297731287
+coldcard,Random forest,training_witness_5pct,2,110,210,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Random forest,default_classifier_cutoff,3,168,330,498,ok,68,2,328,100,0.40476190476190477,0.9714285714285714,0.006060606060606061,0.9644877664068535
+coldcard,Random forest,training_witness_5pct,3,168,330,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Random forest,default_classifier_cutoff,4,159,310,469,ok,47,1,309,112,0.29559748427672955,0.9791666666666666,0.0032258064516129032,0.9617898708479267
+coldcard,Random forest,training_witness_5pct,4,159,310,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,MLP,default_classifier_cutoff,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,MLP,training_witness_5pct,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,MLP,default_classifier_cutoff,2,110,210,320,ok,109,26,184,1,0.990909090909091,0.8074074074074075,0.12380952380952381,0.992044191678319
+coldcard,MLP,training_witness_5pct,2,110,210,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,MLP,default_classifier_cutoff,3,168,330,498,ok,162,2,328,6,0.9642857142857143,0.9878048780487805,0.006060606060606061,0.9957924251947544
+coldcard,MLP,training_witness_5pct,3,168,330,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,MLP,default_classifier_cutoff,4,159,310,469,ok,157,1,309,2,0.9874213836477987,0.9936708860759493,0.0032258064516129032,0.9963584696024097
+coldcard,MLP,training_witness_5pct,4,159,310,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,AdaBoost,default_classifier_cutoff,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,AdaBoost,training_witness_5pct,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,AdaBoost,default_classifier_cutoff,2,110,210,320,ok,1,0,210,109,0.00909090909090909,1.0,0.0,0.7829547374422609
+coldcard,AdaBoost,training_witness_5pct,2,110,210,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,AdaBoost,default_classifier_cutoff,3,168,330,498,ok,14,0,330,154,0.08333333333333333,1.0,0.0,0.9171302702580743
+coldcard,AdaBoost,training_witness_5pct,3,168,330,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,AdaBoost,default_classifier_cutoff,4,159,310,469,ok,16,0,310,143,0.10062893081761007,1.0,0.0,0.9526778593444045
+coldcard,AdaBoost,training_witness_5pct,4,159,310,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Gaussian NB,default_classifier_cutoff,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,Gaussian NB,training_witness_5pct,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,Gaussian NB,default_classifier_cutoff,2,110,210,320,ok,101,2,208,9,0.9181818181818182,0.9805825242718447,0.009523809523809525,0.9886389399962354
+coldcard,Gaussian NB,training_witness_5pct,2,110,210,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Gaussian NB,default_classifier_cutoff,3,168,330,498,ok,153,3,327,15,0.9107142857142857,0.9807692307692307,0.00909090909090909,0.9886487559677238
+coldcard,Gaussian NB,training_witness_5pct,3,168,330,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Gaussian NB,default_classifier_cutoff,4,159,310,469,ok,153,3,307,6,0.9622641509433962,0.9807692307692307,0.00967741935483871,0.9968822264045405
+coldcard,Gaussian NB,training_witness_5pct,4,159,310,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,QDA,default_classifier_cutoff,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,QDA,training_witness_5pct,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,QDA,default_classifier_cutoff,2,110,210,0,scoring_LinAlgError,,,,,,,,
+coldcard,QDA,training_witness_5pct,2,110,210,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,QDA,default_classifier_cutoff,3,168,330,0,scoring_LinAlgError,,,,,,,,
+coldcard,QDA,training_witness_5pct,3,168,330,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,QDA,default_classifier_cutoff,4,159,310,0,scoring_LinAlgError,,,,,,,,
+coldcard,QDA,training_witness_5pct,4,159,310,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Inactivity,default_classifier_cutoff,1,63,113,0,no_default_threshold,,,,,,,,
+coldcard,Inactivity,training_witness_5pct,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,Inactivity,default_classifier_cutoff,2,110,210,0,no_default_threshold,,,,,,,,
+coldcard,Inactivity,training_witness_5pct,2,110,210,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Inactivity,default_classifier_cutoff,3,168,330,0,no_default_threshold,,,,,,,,
+coldcard,Inactivity,training_witness_5pct,3,168,330,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Inactivity,default_classifier_cutoff,4,159,310,0,no_default_threshold,,,,,,,,
+coldcard,Inactivity,training_witness_5pct,4,159,310,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Inactivity + balance,default_classifier_cutoff,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,Inactivity + balance,training_witness_5pct,1,63,113,0,training_missing_class_or_empty,,,,,,,,
+coldcard,Inactivity + balance,default_classifier_cutoff,2,110,210,320,ok,109,29,181,1,0.990909090909091,0.7898550724637681,0.1380952380952381,0.9912567875648759
+coldcard,Inactivity + balance,training_witness_5pct,2,110,210,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Inactivity + balance,default_classifier_cutoff,3,168,330,498,ok,165,6,324,3,0.9821428571428571,0.9649122807017544,0.01818181818181818,0.9556590498871089
+coldcard,Inactivity + balance,training_witness_5pct,3,168,330,0,no_valid_grouped_calibration,,,,,,,,
+coldcard,Inactivity + balance,default_classifier_cutoff,4,159,310,469,ok,155,1,309,4,0.9748427672955975,0.9935897435897436,0.0032258064516129032,0.998447391814622
+coldcard,Inactivity + balance,training_witness_5pct,4,159,310,0,no_valid_grouped_calibration,,,,,,,,
+cryptobilis,kNN,default_classifier_cutoff,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,kNN,training_witness_5pct,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,kNN,default_classifier_cutoff,2,11,21,32,ok,9,0,21,2,0.8181818181818182,1.0,0.0,0.9515151515151515
+cryptobilis,kNN,training_witness_5pct,2,11,21,0,no_valid_grouped_calibration,,,,,,,,
+cryptobilis,Linear SVM,default_classifier_cutoff,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,Linear SVM,training_witness_5pct,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,Linear SVM,default_classifier_cutoff,2,11,21,32,ok,9,1,20,2,0.8181818181818182,0.9,0.047619047619047616,0.9674931129476584
+cryptobilis,Linear SVM,training_witness_5pct,2,11,21,0,no_valid_grouped_calibration,,,,,,,,
+cryptobilis,RBF SVM,default_classifier_cutoff,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,RBF SVM,training_witness_5pct,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,RBF SVM,default_classifier_cutoff,2,11,21,32,ok,9,0,21,2,0.8181818181818182,1.0,0.0,0.9490909090909091
+cryptobilis,RBF SVM,training_witness_5pct,2,11,21,0,no_valid_grouped_calibration,,,,,,,,
+cryptobilis,Gaussian process,default_classifier_cutoff,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,Gaussian process,training_witness_5pct,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,Gaussian process,default_classifier_cutoff,2,11,21,32,ok,10,1,20,1,0.9090909090909091,0.9090909090909091,0.047619047619047616,0.9443047071505568
+cryptobilis,Gaussian process,training_witness_5pct,2,11,21,0,no_valid_grouped_calibration,,,,,,,,
+cryptobilis,Decision tree,default_classifier_cutoff,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,Decision tree,training_witness_5pct,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,Decision tree,default_classifier_cutoff,2,11,21,32,ok,10,3,18,1,0.9090909090909091,0.7692307692307693,0.14285714285714285,0.7148164335664335
+cryptobilis,Decision tree,training_witness_5pct,2,11,21,0,no_valid_grouped_calibration,,,,,,,,
+cryptobilis,Random forest,default_classifier_cutoff,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,Random forest,training_witness_5pct,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,Random forest,default_classifier_cutoff,2,11,21,32,ok,9,1,20,2,0.8181818181818182,0.9,0.047619047619047616,0.9841597796143251
+cryptobilis,Random forest,training_witness_5pct,2,11,21,0,no_valid_grouped_calibration,,,,,,,,
+cryptobilis,MLP,default_classifier_cutoff,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,MLP,training_witness_5pct,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,MLP,default_classifier_cutoff,2,11,21,32,ok,9,1,20,2,0.8181818181818182,0.9,0.047619047619047616,0.9841597796143251
+cryptobilis,MLP,training_witness_5pct,2,11,21,0,no_valid_grouped_calibration,,,,,,,,
+cryptobilis,AdaBoost,default_classifier_cutoff,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,AdaBoost,training_witness_5pct,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,AdaBoost,default_classifier_cutoff,2,11,21,32,ok,0,0,21,11,0.0,,0.0,0.9722550177095631
+cryptobilis,AdaBoost,training_witness_5pct,2,11,21,0,no_valid_grouped_calibration,,,,,,,,
+cryptobilis,Gaussian NB,default_classifier_cutoff,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,Gaussian NB,training_witness_5pct,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,Gaussian NB,default_classifier_cutoff,2,11,21,32,ok,11,8,13,0,1.0,0.5789473684210527,0.38095238095238093,0.9649678604224058
+cryptobilis,Gaussian NB,training_witness_5pct,2,11,21,0,no_valid_grouped_calibration,,,,,,,,
+cryptobilis,QDA,default_classifier_cutoff,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,QDA,training_witness_5pct,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,QDA,default_classifier_cutoff,2,11,21,0,scoring_LinAlgError,,,,,,,,
+cryptobilis,QDA,training_witness_5pct,2,11,21,0,no_valid_grouped_calibration,,,,,,,,
+cryptobilis,Inactivity,default_classifier_cutoff,1,111,186,0,no_default_threshold,,,,,,,,
+cryptobilis,Inactivity,training_witness_5pct,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,Inactivity,default_classifier_cutoff,2,11,21,0,no_default_threshold,,,,,,,,
+cryptobilis,Inactivity,training_witness_5pct,2,11,21,0,no_valid_grouped_calibration,,,,,,,,
+cryptobilis,Inactivity + balance,default_classifier_cutoff,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,Inactivity + balance,training_witness_5pct,1,111,186,0,training_missing_class_or_empty,,,,,,,,
+cryptobilis,Inactivity + balance,default_classifier_cutoff,2,11,21,32,ok,8,1,20,3,0.7272727272727273,0.8888888888888888,0.047619047619047616,0.9335710041592395
+cryptobilis,Inactivity + balance,training_witness_5pct,2,11,21,0,no_valid_grouped_calibration,,,,,,,,
+bitfinex,kNN,default_classifier_cutoff,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,kNN,training_witness_5pct,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,kNN,default_classifier_cutoff,2,26,52,78,ok,23,4,48,3,0.8846153846153846,0.8518518518518519,0.07692307692307693,0.9238909238909238
+bitfinex,kNN,training_witness_5pct,2,26,52,0,no_valid_grouped_calibration,,,,,,,,
+bitfinex,kNN,default_classifier_cutoff,3,31,62,93,ok,26,2,60,5,0.8387096774193549,0.9285714285714286,0.03225806451612903,0.8772148842275069
+bitfinex,kNN,training_witness_5pct,3,31,62,93,ok,26,2,60,5,0.8387096774193549,0.9285714285714286,0.03225806451612903,0.8772148842275069
+bitfinex,kNN,default_classifier_cutoff,4,42,84,126,ok,30,4,80,12,0.7142857142857143,0.8823529411764706,0.047619047619047616,0.8329961614275341
+bitfinex,kNN,training_witness_5pct,4,42,84,126,ok,30,4,80,12,0.7142857142857143,0.8823529411764706,0.047619047619047616,0.8329961614275341
+bitfinex,kNN,default_classifier_cutoff,5,62,124,186,ok,52,2,122,10,0.8387096774193549,0.9629629629629629,0.016129032258064516,0.9152679430020108
+bitfinex,kNN,training_witness_5pct,5,62,124,186,ok,52,2,122,10,0.8387096774193549,0.9629629629629629,0.016129032258064516,0.9152679430020108
+bitfinex,kNN,default_classifier_cutoff,6,4,8,12,ok,3,0,8,1,0.75,1.0,0.0,0.8333333333333334
+bitfinex,kNN,training_witness_5pct,6,4,8,12,ok,3,0,8,1,0.75,1.0,0.0,0.8333333333333334
+bitfinex,kNN,default_classifier_cutoff,7,20,40,60,ok,16,3,37,4,0.8,0.8421052631578947,0.075,0.8044444444444444
+bitfinex,kNN,training_witness_5pct,7,20,40,60,ok,16,3,37,4,0.8,0.8421052631578947,0.075,0.8044444444444444
+bitfinex,kNN,default_classifier_cutoff,8,84,168,252,ok,72,5,163,12,0.8571428571428571,0.935064935064935,0.02976190476190476,0.9139343825304417
+bitfinex,kNN,training_witness_5pct,8,84,168,252,ok,57,1,167,27,0.6785714285714286,0.9827586206896551,0.005952380952380952,0.9139343825304417
+bitfinex,kNN,default_classifier_cutoff,9,4,8,12,ok,4,1,7,0,1.0,0.8,0.125,0.95
+bitfinex,kNN,training_witness_5pct,9,4,8,12,ok,4,1,7,0,1.0,0.8,0.125,0.95
+bitfinex,kNN,default_classifier_cutoff,10,3,6,9,ok,3,0,6,0,1.0,1.0,0.0,1.0
+bitfinex,kNN,training_witness_5pct,10,3,6,9,ok,2,0,6,1,0.6666666666666666,1.0,0.0,1.0
+bitfinex,kNN,default_classifier_cutoff,11,28,56,84,ok,22,2,54,6,0.7857142857142857,0.9166666666666666,0.03571428571428571,0.8939732142857143
+bitfinex,kNN,training_witness_5pct,11,28,56,84,ok,22,2,54,6,0.7857142857142857,0.9166666666666666,0.03571428571428571,0.8939732142857143
+bitfinex,kNN,default_classifier_cutoff,12,53,106,159,ok,44,8,98,9,0.8301886792452831,0.8461538461538461,0.07547169811320754,0.8248669569424286
+bitfinex,kNN,training_witness_5pct,12,53,106,159,ok,44,8,98,9,0.8301886792452831,0.8461538461538461,0.07547169811320754,0.8248669569424286
+bitfinex,kNN,default_classifier_cutoff,13,3,6,9,ok,2,0,6,1,0.6666666666666666,1.0,0.0,0.7777777777777778
+bitfinex,kNN,training_witness_5pct,13,3,6,9,ok,2,0,6,1,0.6666666666666666,1.0,0.0,0.7777777777777778
+bitfinex,kNN,default_classifier_cutoff,14,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,0.7777777777777778
+bitfinex,kNN,training_witness_5pct,14,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,0.7777777777777778
+bitfinex,kNN,default_classifier_cutoff,15,24,48,72,ok,24,5,43,0,1.0,0.8275862068965517,0.10416666666666667,0.8888888888888888
+bitfinex,kNN,training_witness_5pct,15,24,48,72,ok,24,5,43,0,1.0,0.8275862068965517,0.10416666666666667,0.8888888888888888
+bitfinex,kNN,default_classifier_cutoff,16,37,74,111,ok,31,5,69,6,0.8378378378378378,0.8611111111111112,0.06756756756756757,0.8136016159271973
+bitfinex,kNN,training_witness_5pct,16,37,74,111,ok,23,3,71,14,0.6216216216216216,0.8846153846153846,0.04054054054054054,0.8136016159271973
+bitfinex,kNN,default_classifier_cutoff,17,59,118,177,ok,52,7,111,7,0.8813559322033898,0.8813559322033898,0.059322033898305086,0.8769560336205884
+bitfinex,kNN,training_witness_5pct,17,59,118,177,ok,39,3,115,20,0.6610169491525424,0.9285714285714286,0.025423728813559324,0.8769560336205884
+bitfinex,kNN,default_classifier_cutoff,18,140,280,420,ok,126,17,263,14,0.9,0.8811188811188811,0.060714285714285714,0.8976422714406009
+bitfinex,kNN,training_witness_5pct,18,140,280,420,ok,96,5,275,44,0.6857142857142857,0.9504950495049505,0.017857142857142856,0.8976422714406009
+bitfinex,kNN,default_classifier_cutoff,19,46,92,138,ok,42,0,92,4,0.9130434782608695,1.0,0.0,0.967391304347826
+bitfinex,kNN,training_witness_5pct,19,46,92,138,ok,34,0,92,12,0.7391304347826086,1.0,0.0,0.967391304347826
+bitfinex,kNN,default_classifier_cutoff,20,30,60,90,ok,25,1,59,5,0.8333333333333334,0.9615384615384616,0.016666666666666666,0.9010450660450662
+bitfinex,kNN,training_witness_5pct,20,30,60,90,ok,19,1,59,11,0.6333333333333333,0.95,0.016666666666666666,0.9010450660450662
+bitfinex,Linear SVM,default_classifier_cutoff,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,Linear SVM,training_witness_5pct,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,Linear SVM,default_classifier_cutoff,2,26,52,78,ok,5,0,52,21,0.19230769230769232,1.0,0.0,0.9100719979465308
+bitfinex,Linear SVM,training_witness_5pct,2,26,52,0,no_valid_grouped_calibration,,,,,,,,
+bitfinex,Linear SVM,default_classifier_cutoff,3,31,62,93,ok,25,2,60,6,0.8064516129032258,0.9259259259259259,0.03225806451612903,0.9460854812636977
+bitfinex,Linear SVM,training_witness_5pct,3,31,62,93,ok,25,2,60,6,0.8064516129032258,0.9259259259259259,0.03225806451612903,0.9460854812636977
+bitfinex,Linear SVM,default_classifier_cutoff,4,42,84,126,ok,31,6,78,11,0.7380952380952381,0.8378378378378378,0.07142857142857142,0.9383032868287124
+bitfinex,Linear SVM,training_witness_5pct,4,42,84,126,ok,36,7,77,6,0.8571428571428571,0.8372093023255814,0.08333333333333333,0.9383032868287124
+bitfinex,Linear SVM,default_classifier_cutoff,5,62,124,186,ok,48,2,122,14,0.7741935483870968,0.96,0.016129032258064516,0.9601302718247992
+bitfinex,Linear SVM,training_witness_5pct,5,62,124,186,ok,53,7,117,9,0.8548387096774194,0.8833333333333333,0.056451612903225805,0.9601302718247992
+bitfinex,Linear SVM,default_classifier_cutoff,6,4,8,12,ok,3,1,7,1,0.75,0.75,0.125,0.9166666666666666
+bitfinex,Linear SVM,training_witness_5pct,6,4,8,12,ok,3,1,7,1,0.75,0.75,0.125,0.9166666666666666
+bitfinex,Linear SVM,default_classifier_cutoff,7,20,40,60,ok,15,3,37,5,0.75,0.8333333333333334,0.075,0.9161361709755672
+bitfinex,Linear SVM,training_witness_5pct,7,20,40,60,ok,16,3,37,4,0.8,0.8421052631578947,0.075,0.9161361709755672
+bitfinex,Linear SVM,default_classifier_cutoff,8,84,168,252,ok,68,5,163,16,0.8095238095238095,0.9315068493150684,0.02976190476190476,0.9767899475025614
+bitfinex,Linear SVM,training_witness_5pct,8,84,168,252,ok,69,5,163,15,0.8214285714285714,0.9324324324324325,0.02976190476190476,0.9767899475025614
+bitfinex,Linear SVM,default_classifier_cutoff,9,4,8,12,ok,3,0,8,1,0.75,1.0,0.0,0.95
+bitfinex,Linear SVM,training_witness_5pct,9,4,8,12,ok,3,0,8,1,0.75,1.0,0.0,0.95
+bitfinex,Linear SVM,default_classifier_cutoff,10,3,6,9,ok,3,0,6,0,1.0,1.0,0.0,1.0
+bitfinex,Linear SVM,training_witness_5pct,10,3,6,9,ok,3,0,6,0,1.0,1.0,0.0,1.0
+bitfinex,Linear SVM,default_classifier_cutoff,11,28,56,84,ok,23,3,53,5,0.8214285714285714,0.8846153846153846,0.05357142857142857,0.9182040209621741
+bitfinex,Linear SVM,training_witness_5pct,11,28,56,84,ok,23,3,53,5,0.8214285714285714,0.8846153846153846,0.05357142857142857,0.9182040209621741
+bitfinex,Linear SVM,default_classifier_cutoff,12,53,106,159,ok,48,3,103,5,0.9056603773584906,0.9411764705882353,0.02830188679245283,0.9746686599280852
+bitfinex,Linear SVM,training_witness_5pct,12,53,106,159,ok,48,4,102,5,0.9056603773584906,0.9230769230769231,0.03773584905660377,0.9746686599280852
+bitfinex,Linear SVM,default_classifier_cutoff,13,3,6,9,ok,0,0,6,3,0.0,,0.0,0.7555555555555555
+bitfinex,Linear SVM,training_witness_5pct,13,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,0.7555555555555555
+bitfinex,Linear SVM,default_classifier_cutoff,14,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,1.0
+bitfinex,Linear SVM,training_witness_5pct,14,3,6,9,ok,2,0,6,1,0.6666666666666666,1.0,0.0,1.0
+bitfinex,Linear SVM,default_classifier_cutoff,15,24,48,72,ok,24,1,47,0,1.0,0.96,0.020833333333333332,1.0
+bitfinex,Linear SVM,training_witness_5pct,15,24,48,72,ok,24,1,47,0,1.0,0.96,0.020833333333333332,1.0
+bitfinex,Linear SVM,default_classifier_cutoff,16,37,74,111,ok,30,3,71,7,0.8108108108108109,0.9090909090909091,0.04054054054054054,0.9387086584123557
+bitfinex,Linear SVM,training_witness_5pct,16,37,74,111,ok,33,5,69,4,0.8918918918918919,0.868421052631579,0.06756756756756757,0.9387086584123557
+bitfinex,Linear SVM,default_classifier_cutoff,17,59,118,177,ok,48,4,114,11,0.8135593220338984,0.9230769230769231,0.03389830508474576,0.9406617442020185
+bitfinex,Linear SVM,training_witness_5pct,17,59,118,177,ok,56,9,109,3,0.9491525423728814,0.8615384615384616,0.07627118644067797,0.9406617442020185
+bitfinex,Linear SVM,default_classifier_cutoff,18,140,280,420,ok,112,13,267,28,0.8,0.896,0.04642857142857143,0.94939143263323
+bitfinex,Linear SVM,training_witness_5pct,18,140,280,420,ok,105,11,269,35,0.75,0.9051724137931034,0.039285714285714285,0.94939143263323
+bitfinex,Linear SVM,default_classifier_cutoff,19,46,92,138,ok,41,0,92,5,0.8913043478260869,1.0,0.0,0.9815253991558154
+bitfinex,Linear SVM,training_witness_5pct,19,46,92,138,ok,41,1,91,5,0.8913043478260869,0.9761904761904762,0.010869565217391304,0.9815253991558154
+bitfinex,Linear SVM,default_classifier_cutoff,20,30,60,90,ok,24,3,57,6,0.8,0.8888888888888888,0.05,0.9278848776898752
+bitfinex,Linear SVM,training_witness_5pct,20,30,60,90,ok,27,4,56,3,0.9,0.8709677419354839,0.06666666666666667,0.9278848776898752
+bitfinex,RBF SVM,default_classifier_cutoff,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,RBF SVM,training_witness_5pct,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,RBF SVM,default_classifier_cutoff,2,26,52,78,ok,8,1,51,18,0.3076923076923077,0.8888888888888888,0.019230769230769232,0.8374394130898656
+bitfinex,RBF SVM,training_witness_5pct,2,26,52,0,no_valid_grouped_calibration,,,,,,,,
+bitfinex,RBF SVM,default_classifier_cutoff,3,31,62,93,ok,22,2,60,9,0.7096774193548387,0.9166666666666666,0.03225806451612903,0.9108230623448247
+bitfinex,RBF SVM,training_witness_5pct,3,31,62,93,ok,28,16,46,3,0.9032258064516129,0.6363636363636364,0.25806451612903225,0.9108230623448247
+bitfinex,RBF SVM,default_classifier_cutoff,4,42,84,126,ok,23,3,81,19,0.5476190476190477,0.8846153846153846,0.03571428571428571,0.8433028876106954
+bitfinex,RBF SVM,training_witness_5pct,4,42,84,126,ok,25,6,78,17,0.5952380952380952,0.8064516129032258,0.07142857142857142,0.8433028876106954
+bitfinex,RBF SVM,default_classifier_cutoff,5,62,124,186,ok,44,0,124,18,0.7096774193548387,1.0,0.0,0.9570480120839465
+bitfinex,RBF SVM,training_witness_5pct,5,62,124,186,ok,51,3,121,11,0.8225806451612904,0.9444444444444444,0.024193548387096774,0.9570480120839465
+bitfinex,RBF SVM,default_classifier_cutoff,6,4,8,12,ok,3,0,8,1,0.75,1.0,0.0,0.8928571428571428
+bitfinex,RBF SVM,training_witness_5pct,6,4,8,12,ok,3,0,8,1,0.75,1.0,0.0,0.8928571428571428
+bitfinex,RBF SVM,default_classifier_cutoff,7,20,40,60,ok,14,3,37,6,0.7,0.8235294117647058,0.075,0.8617056015449979
+bitfinex,RBF SVM,training_witness_5pct,7,20,40,60,ok,17,4,36,3,0.85,0.8095238095238095,0.1,0.8617056015449979
+bitfinex,RBF SVM,default_classifier_cutoff,8,84,168,252,ok,60,1,167,24,0.7142857142857143,0.9836065573770492,0.005952380952380952,0.9343323589355832
+bitfinex,RBF SVM,training_witness_5pct,8,84,168,252,ok,64,5,163,20,0.7619047619047619,0.927536231884058,0.02976190476190476,0.9343323589355832
+bitfinex,RBF SVM,default_classifier_cutoff,9,4,8,12,ok,4,0,8,0,1.0,1.0,0.0,1.0
+bitfinex,RBF SVM,training_witness_5pct,9,4,8,12,ok,4,0,8,0,1.0,1.0,0.0,1.0
+bitfinex,RBF SVM,default_classifier_cutoff,10,3,6,9,ok,2,0,6,1,0.6666666666666666,1.0,0.0,1.0
+bitfinex,RBF SVM,training_witness_5pct,10,3,6,9,ok,3,0,6,0,1.0,1.0,0.0,1.0
+bitfinex,RBF SVM,default_classifier_cutoff,11,28,56,84,ok,19,2,54,9,0.6785714285714286,0.9047619047619048,0.03571428571428571,0.8486446957026865
+bitfinex,RBF SVM,training_witness_5pct,11,28,56,84,ok,20,3,53,8,0.7142857142857143,0.8695652173913043,0.05357142857142857,0.8486446957026865
+bitfinex,RBF SVM,default_classifier_cutoff,12,53,106,159,ok,39,4,102,14,0.7358490566037735,0.9069767441860465,0.03773584905660377,0.8912085730402425
+bitfinex,RBF SVM,training_witness_5pct,12,53,106,159,ok,42,4,102,11,0.7924528301886793,0.9130434782608695,0.03773584905660377,0.8912085730402425
+bitfinex,RBF SVM,default_classifier_cutoff,13,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,1.0
+bitfinex,RBF SVM,training_witness_5pct,13,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,1.0
+bitfinex,RBF SVM,default_classifier_cutoff,14,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,1.0
+bitfinex,RBF SVM,training_witness_5pct,14,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,1.0
+bitfinex,RBF SVM,default_classifier_cutoff,15,24,48,72,ok,22,3,45,2,0.9166666666666666,0.88,0.0625,0.9866432524478501
+bitfinex,RBF SVM,training_witness_5pct,15,24,48,72,ok,23,5,43,1,0.9583333333333334,0.8214285714285714,0.10416666666666667,0.9866432524478501
+bitfinex,RBF SVM,default_classifier_cutoff,16,37,74,111,ok,28,4,70,9,0.7567567567567568,0.875,0.05405405405405406,0.8037803910177391
+bitfinex,RBF SVM,training_witness_5pct,16,37,74,111,ok,30,5,69,7,0.8108108108108109,0.8571428571428571,0.06756756756756757,0.8037803910177391
+bitfinex,RBF SVM,default_classifier_cutoff,17,59,118,177,ok,45,4,114,14,0.7627118644067796,0.9183673469387755,0.03389830508474576,0.8583464390137598
+bitfinex,RBF SVM,training_witness_5pct,17,59,118,177,ok,46,7,111,13,0.7796610169491526,0.8679245283018868,0.059322033898305086,0.8583464390137598
+bitfinex,RBF SVM,default_classifier_cutoff,18,140,280,420,ok,108,19,261,32,0.7714285714285715,0.8503937007874016,0.06785714285714285,0.8817811190720248
+bitfinex,RBF SVM,training_witness_5pct,18,140,280,420,ok,104,16,264,36,0.7428571428571429,0.8666666666666667,0.05714285714285714,0.8817811190720248
+bitfinex,RBF SVM,default_classifier_cutoff,19,46,92,138,ok,37,0,92,9,0.8043478260869565,1.0,0.0,0.97906747163728
+bitfinex,RBF SVM,training_witness_5pct,19,46,92,138,ok,39,1,91,7,0.8478260869565217,0.975,0.010869565217391304,0.97906747163728
+bitfinex,RBF SVM,default_classifier_cutoff,20,30,60,90,ok,26,2,58,4,0.8666666666666667,0.9285714285714286,0.03333333333333333,0.9342115117350006
+bitfinex,RBF SVM,training_witness_5pct,20,30,60,90,ok,26,2,58,4,0.8666666666666667,0.9285714285714286,0.03333333333333333,0.9342115117350006
+bitfinex,Gaussian process,default_classifier_cutoff,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,Gaussian process,training_witness_5pct,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,Gaussian process,default_classifier_cutoff,2,26,52,78,ok,20,1,51,6,0.7692307692307693,0.9523809523809523,0.019230769230769232,0.9120279475542633
+bitfinex,Gaussian process,training_witness_5pct,2,26,52,0,no_valid_grouped_calibration,,,,,,,,
+bitfinex,Gaussian process,default_classifier_cutoff,3,31,62,93,ok,24,3,59,7,0.7741935483870968,0.8888888888888888,0.04838709677419355,0.8971304724938913
+bitfinex,Gaussian process,training_witness_5pct,3,31,62,93,ok,24,3,59,7,0.7741935483870968,0.8888888888888888,0.04838709677419355,0.8971304724938913
+bitfinex,Gaussian process,default_classifier_cutoff,4,42,84,126,ok,30,4,80,12,0.7142857142857143,0.8823529411764706,0.047619047619047616,0.8477865298545088
+bitfinex,Gaussian process,training_witness_5pct,4,42,84,126,ok,30,16,68,12,0.7142857142857143,0.6521739130434783,0.19047619047619047,0.8477865298545088
+bitfinex,Gaussian process,default_classifier_cutoff,5,62,124,186,ok,54,2,122,8,0.8709677419354839,0.9642857142857143,0.016129032258064516,0.9575040926530981
+bitfinex,Gaussian process,training_witness_5pct,5,62,124,186,ok,54,2,122,8,0.8709677419354839,0.9642857142857143,0.016129032258064516,0.9575040926530981
+bitfinex,Gaussian process,default_classifier_cutoff,6,4,8,12,ok,3,0,8,1,0.75,1.0,0.0,0.8928571428571428
+bitfinex,Gaussian process,training_witness_5pct,6,4,8,12,ok,3,0,8,1,0.75,1.0,0.0,0.8928571428571428
+bitfinex,Gaussian process,default_classifier_cutoff,7,20,40,60,ok,16,4,36,4,0.8,0.8,0.1,0.873695075027312
+bitfinex,Gaussian process,training_witness_5pct,7,20,40,60,ok,16,4,36,4,0.8,0.8,0.1,0.873695075027312
+bitfinex,Gaussian process,default_classifier_cutoff,8,84,168,252,ok,70,5,163,14,0.8333333333333334,0.9333333333333333,0.02976190476190476,0.9370983043907699
+bitfinex,Gaussian process,training_witness_5pct,8,84,168,252,ok,65,3,165,19,0.7738095238095238,0.9558823529411765,0.017857142857142856,0.9370983043907699
+bitfinex,Gaussian process,default_classifier_cutoff,9,4,8,12,ok,4,0,8,0,1.0,1.0,0.0,1.0
+bitfinex,Gaussian process,training_witness_5pct,9,4,8,12,ok,4,0,8,0,1.0,1.0,0.0,1.0
+bitfinex,Gaussian process,default_classifier_cutoff,10,3,6,9,ok,3,0,6,0,1.0,1.0,0.0,1.0
+bitfinex,Gaussian process,training_witness_5pct,10,3,6,9,ok,3,0,6,0,1.0,1.0,0.0,1.0
+bitfinex,Gaussian process,default_classifier_cutoff,11,28,56,84,ok,23,3,53,5,0.8214285714285714,0.8846153846153846,0.05357142857142857,0.8539769475560995
+bitfinex,Gaussian process,training_witness_5pct,11,28,56,84,ok,23,3,53,5,0.8214285714285714,0.8846153846153846,0.05357142857142857,0.8539769475560995
+bitfinex,Gaussian process,default_classifier_cutoff,12,53,106,159,ok,47,7,99,6,0.8867924528301887,0.8703703703703703,0.0660377358490566,0.9330478522693044
+bitfinex,Gaussian process,training_witness_5pct,12,53,106,159,ok,47,7,99,6,0.8867924528301887,0.8703703703703703,0.0660377358490566,0.9330478522693044
+bitfinex,Gaussian process,default_classifier_cutoff,13,3,6,9,ok,2,0,6,1,0.6666666666666666,1.0,0.0,1.0
+bitfinex,Gaussian process,training_witness_5pct,13,3,6,9,ok,2,0,6,1,0.6666666666666666,1.0,0.0,1.0
+bitfinex,Gaussian process,default_classifier_cutoff,14,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,0.9166666666666666
+bitfinex,Gaussian process,training_witness_5pct,14,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,0.9166666666666666
+bitfinex,Gaussian process,default_classifier_cutoff,15,24,48,72,ok,24,2,46,0,1.0,0.9230769230769231,0.041666666666666664,1.0
+bitfinex,Gaussian process,training_witness_5pct,15,24,48,72,ok,24,2,46,0,1.0,0.9230769230769231,0.041666666666666664,1.0
+bitfinex,Gaussian process,default_classifier_cutoff,16,37,74,111,ok,29,4,70,8,0.7837837837837838,0.8787878787878788,0.05405405405405406,0.8986770209756205
+bitfinex,Gaussian process,training_witness_5pct,16,37,74,111,ok,29,4,70,8,0.7837837837837838,0.8787878787878788,0.05405405405405406,0.8986770209756205
+bitfinex,Gaussian process,default_classifier_cutoff,17,59,118,177,ok,52,6,112,7,0.8813559322033898,0.896551724137931,0.05084745762711865,0.9294886536765464
+bitfinex,Gaussian process,training_witness_5pct,17,59,118,177,ok,52,6,112,7,0.8813559322033898,0.896551724137931,0.05084745762711865,0.9294886536765464
+bitfinex,Gaussian process,default_classifier_cutoff,18,140,280,420,ok,120,17,263,20,0.8571428571428571,0.8759124087591241,0.060714285714285714,0.9258356086110378
+bitfinex,Gaussian process,training_witness_5pct,18,140,280,420,ok,114,14,266,26,0.8142857142857143,0.890625,0.05,0.9258356086110378
+bitfinex,Gaussian process,default_classifier_cutoff,19,46,92,138,ok,42,0,92,4,0.9130434782608695,1.0,0.0,0.980417009840045
+bitfinex,Gaussian process,training_witness_5pct,19,46,92,138,ok,42,0,92,4,0.9130434782608695,1.0,0.0,0.980417009840045
+bitfinex,Gaussian process,default_classifier_cutoff,20,30,60,90,ok,28,2,58,2,0.9333333333333333,0.9333333333333333,0.03333333333333333,0.9515745403771096
+bitfinex,Gaussian process,training_witness_5pct,20,30,60,90,ok,28,2,58,2,0.9333333333333333,0.9333333333333333,0.03333333333333333,0.9515745403771096
+bitfinex,Decision tree,default_classifier_cutoff,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,Decision tree,training_witness_5pct,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,Decision tree,default_classifier_cutoff,2,26,52,78,ok,18,4,48,8,0.6923076923076923,0.8181818181818182,0.07692307692307693,0.668997668997669
+bitfinex,Decision tree,training_witness_5pct,2,26,52,0,no_valid_grouped_calibration,,,,,,,,
+bitfinex,Decision tree,default_classifier_cutoff,3,31,62,93,ok,26,7,55,5,0.8387096774193549,0.7878787878787878,0.11290322580645161,0.7145650048875856
+bitfinex,Decision tree,training_witness_5pct,3,31,62,93,ok,0,0,62,31,0.0,,0.0,0.7145650048875856
+bitfinex,Decision tree,default_classifier_cutoff,4,42,84,126,ok,36,14,70,6,0.8571428571428571,0.72,0.16666666666666666,0.7185049478841377
+bitfinex,Decision tree,training_witness_5pct,4,42,84,126,ok,0,0,84,42,0.0,,0.0,0.7185049478841377
+bitfinex,Decision tree,default_classifier_cutoff,5,62,124,186,ok,57,9,115,5,0.9193548387096774,0.8636363636363636,0.07258064516129033,0.8996012380052131
+bitfinex,Decision tree,training_witness_5pct,5,62,124,186,ok,0,0,124,62,0.0,,0.0,0.8996012380052131
+bitfinex,Decision tree,default_classifier_cutoff,6,4,8,12,ok,3,0,8,1,0.75,1.0,0.0,0.875
+bitfinex,Decision tree,training_witness_5pct,6,4,8,12,ok,0,0,8,4,0.0,,0.0,0.875
+bitfinex,Decision tree,default_classifier_cutoff,7,20,40,60,ok,17,5,35,3,0.85,0.7727272727272727,0.125,0.8122435897435898
+bitfinex,Decision tree,training_witness_5pct,7,20,40,60,ok,0,0,40,20,0.0,,0.0,0.8122435897435898
+bitfinex,Decision tree,default_classifier_cutoff,8,84,168,252,ok,73,11,157,11,0.8690476190476191,0.8690476190476191,0.06547619047619048,0.873192939042144
+bitfinex,Decision tree,training_witness_5pct,8,84,168,252,ok,73,11,157,11,0.8690476190476191,0.8690476190476191,0.06547619047619048,0.873192939042144
+bitfinex,Decision tree,default_classifier_cutoff,9,4,8,12,ok,4,0,8,0,1.0,1.0,0.0,1.0
+bitfinex,Decision tree,training_witness_5pct,9,4,8,12,ok,0,0,8,4,0.0,,0.0,1.0
+bitfinex,Decision tree,default_classifier_cutoff,10,3,6,9,ok,3,0,6,0,1.0,1.0,0.0,1.0
+bitfinex,Decision tree,training_witness_5pct,10,3,6,9,ok,0,0,6,3,0.0,,0.0,1.0
+bitfinex,Decision tree,default_classifier_cutoff,11,28,56,84,ok,23,2,54,5,0.8214285714285714,0.92,0.03571428571428571,0.8785008277231315
+bitfinex,Decision tree,training_witness_5pct,11,28,56,84,ok,0,0,56,28,0.0,,0.0,0.8785008277231315
+bitfinex,Decision tree,default_classifier_cutoff,12,53,106,159,ok,46,3,103,7,0.8679245283018868,0.9387755102040817,0.02830188679245283,0.9147960187094604
+bitfinex,Decision tree,training_witness_5pct,12,53,106,159,ok,0,0,106,53,0.0,,0.0,0.9147960187094604
+bitfinex,Decision tree,default_classifier_cutoff,13,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,0.5555555555555555
+bitfinex,Decision tree,training_witness_5pct,13,3,6,9,ok,0,0,6,3,0.0,,0.0,0.5555555555555555
+bitfinex,Decision tree,default_classifier_cutoff,14,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,0.9166666666666666
+bitfinex,Decision tree,training_witness_5pct,14,3,6,9,ok,0,0,6,3,0.0,,0.0,0.9166666666666666
+bitfinex,Decision tree,default_classifier_cutoff,15,24,48,72,ok,24,1,47,0,1.0,0.96,0.020833333333333332,1.0
+bitfinex,Decision tree,training_witness_5pct,15,24,48,72,ok,0,0,48,24,0.0,,0.0,1.0
+bitfinex,Decision tree,default_classifier_cutoff,16,37,74,111,ok,28,5,69,9,0.7567567567567568,0.8484848484848485,0.06756756756756757,0.8383886235859921
+bitfinex,Decision tree,training_witness_5pct,16,37,74,111,ok,0,0,74,37,0.0,,0.0,0.8383886235859921
+bitfinex,Decision tree,default_classifier_cutoff,17,59,118,177,ok,54,8,110,5,0.9152542372881356,0.8709677419354839,0.06779661016949153,0.8860309323394898
+bitfinex,Decision tree,training_witness_5pct,17,59,118,177,ok,0,0,118,59,0.0,,0.0,0.8860309323394898
+bitfinex,Decision tree,default_classifier_cutoff,18,140,280,420,ok,133,27,253,7,0.95,0.83125,0.09642857142857143,0.8681622677871517
+bitfinex,Decision tree,training_witness_5pct,18,140,280,420,ok,0,0,280,140,0.0,,0.0,0.8681622677871517
+bitfinex,Decision tree,default_classifier_cutoff,19,46,92,138,ok,43,3,89,3,0.9347826086956522,0.9347826086956522,0.03260869565217391,0.9892556707834959
+bitfinex,Decision tree,training_witness_5pct,19,46,92,138,ok,0,0,92,46,0.0,,0.0,0.9892556707834959
+bitfinex,Decision tree,default_classifier_cutoff,20,30,60,90,ok,24,1,59,6,0.8,0.96,0.016666666666666666,0.9097829650378669
+bitfinex,Decision tree,training_witness_5pct,20,30,60,90,ok,0,0,60,30,0.0,,0.0,0.9097829650378669
+bitfinex,Random forest,default_classifier_cutoff,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,Random forest,training_witness_5pct,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,Random forest,default_classifier_cutoff,2,26,52,78,ok,19,2,50,7,0.7307692307692307,0.9047619047619048,0.038461538461538464,0.8791677205999456
+bitfinex,Random forest,training_witness_5pct,2,26,52,0,no_valid_grouped_calibration,,,,,,,,
+bitfinex,Random forest,default_classifier_cutoff,3,31,62,93,ok,27,1,61,4,0.8709677419354839,0.9642857142857143,0.016129032258064516,0.9602196430191232
+bitfinex,Random forest,training_witness_5pct,3,31,62,93,ok,26,1,61,5,0.8387096774193549,0.9629629629629629,0.016129032258064516,0.9602196430191232
+bitfinex,Random forest,default_classifier_cutoff,4,42,84,126,ok,30,1,83,12,0.7142857142857143,0.967741935483871,0.011904761904761904,0.9494610324350539
+bitfinex,Random forest,training_witness_5pct,4,42,84,126,ok,30,1,83,12,0.7142857142857143,0.967741935483871,0.011904761904761904,0.9494610324350539
+bitfinex,Random forest,default_classifier_cutoff,5,62,124,186,ok,42,6,118,20,0.6774193548387096,0.875,0.04838709677419355,0.9164683847592222
+bitfinex,Random forest,training_witness_5pct,5,62,124,186,ok,48,8,116,14,0.7741935483870968,0.8571428571428571,0.06451612903225806,0.9164683847592222
+bitfinex,Random forest,default_classifier_cutoff,6,4,8,12,ok,3,1,7,1,0.75,0.75,0.125,0.7708333333333333
+bitfinex,Random forest,training_witness_5pct,6,4,8,12,ok,3,1,7,1,0.75,0.75,0.125,0.7708333333333333
+bitfinex,Random forest,default_classifier_cutoff,7,20,40,60,ok,14,0,40,6,0.7,1.0,0.0,0.9425067579479343
+bitfinex,Random forest,training_witness_5pct,7,20,40,60,ok,16,4,36,4,0.8,0.8,0.1,0.9425067579479343
+bitfinex,Random forest,default_classifier_cutoff,8,84,168,252,ok,66,2,166,18,0.7857142857142857,0.9705882352941176,0.011904761904761904,0.9634820431158408
+bitfinex,Random forest,training_witness_5pct,8,84,168,252,ok,66,2,166,18,0.7857142857142857,0.9705882352941176,0.011904761904761904,0.9634820431158408
+bitfinex,Random forest,default_classifier_cutoff,9,4,8,12,ok,3,0,8,1,0.75,1.0,0.0,1.0
+bitfinex,Random forest,training_witness_5pct,9,4,8,12,ok,4,0,8,0,1.0,1.0,0.0,1.0
+bitfinex,Random forest,default_classifier_cutoff,10,3,6,9,ok,2,0,6,1,0.6666666666666666,1.0,0.0,1.0
+bitfinex,Random forest,training_witness_5pct,10,3,6,9,ok,2,0,6,1,0.6666666666666666,1.0,0.0,1.0
+bitfinex,Random forest,default_classifier_cutoff,11,28,56,84,ok,13,6,50,15,0.4642857142857143,0.6842105263157895,0.10714285714285714,0.7495337965904526
+bitfinex,Random forest,training_witness_5pct,11,28,56,84,ok,18,8,48,10,0.6428571428571429,0.6923076923076923,0.14285714285714285,0.7495337965904526
+bitfinex,Random forest,default_classifier_cutoff,12,53,106,159,ok,39,6,100,14,0.7358490566037735,0.8666666666666667,0.05660377358490566,0.9051484993036786
+bitfinex,Random forest,training_witness_5pct,12,53,106,159,ok,40,12,94,13,0.7547169811320755,0.7692307692307693,0.11320754716981132,0.9051484993036786
+bitfinex,Random forest,default_classifier_cutoff,13,3,6,9,ok,2,0,6,1,0.6666666666666666,1.0,0.0,1.0
+bitfinex,Random forest,training_witness_5pct,13,3,6,9,ok,2,0,6,1,0.6666666666666666,1.0,0.0,1.0
+bitfinex,Random forest,default_classifier_cutoff,14,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,1.0
+bitfinex,Random forest,training_witness_5pct,14,3,6,9,ok,3,0,6,0,1.0,1.0,0.0,1.0
+bitfinex,Random forest,default_classifier_cutoff,15,24,48,72,ok,23,2,46,1,0.9583333333333334,0.92,0.041666666666666664,0.9869002525252526
+bitfinex,Random forest,training_witness_5pct,15,24,48,72,ok,23,1,47,1,0.9583333333333334,0.9583333333333334,0.020833333333333332,0.9869002525252526
+bitfinex,Random forest,default_classifier_cutoff,16,37,74,111,ok,19,3,71,18,0.5135135135135135,0.8636363636363636,0.04054054054054054,0.8408298175877423
+bitfinex,Random forest,training_witness_5pct,16,37,74,111,ok,19,3,71,18,0.5135135135135135,0.8636363636363636,0.04054054054054054,0.8408298175877423
+bitfinex,Random forest,default_classifier_cutoff,17,59,118,177,ok,35,2,116,24,0.5932203389830508,0.9459459459459459,0.01694915254237288,0.9133723521196455
+bitfinex,Random forest,training_witness_5pct,17,59,118,177,ok,34,2,116,25,0.576271186440678,0.9444444444444444,0.01694915254237288,0.9133723521196455
+bitfinex,Random forest,default_classifier_cutoff,18,140,280,420,ok,111,15,265,29,0.7928571428571428,0.8809523809523809,0.05357142857142857,0.9414781649172207
+bitfinex,Random forest,training_witness_5pct,18,140,280,420,ok,111,14,266,29,0.7928571428571428,0.888,0.05,0.9414781649172207
+bitfinex,Random forest,default_classifier_cutoff,19,46,92,138,ok,38,0,92,8,0.8260869565217391,1.0,0.0,0.9784740351449364
+bitfinex,Random forest,training_witness_5pct,19,46,92,138,ok,37,0,92,9,0.8043478260869565,1.0,0.0,0.9784740351449364
+bitfinex,Random forest,default_classifier_cutoff,20,30,60,90,ok,22,2,58,8,0.7333333333333333,0.9166666666666666,0.03333333333333333,0.9495416244189036
+bitfinex,Random forest,training_witness_5pct,20,30,60,90,ok,21,0,60,9,0.7,1.0,0.0,0.9495416244189036
+bitfinex,MLP,default_classifier_cutoff,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,MLP,training_witness_5pct,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,MLP,default_classifier_cutoff,2,26,52,78,ok,24,3,49,2,0.9230769230769231,0.8888888888888888,0.057692307692307696,0.972041226747109
+bitfinex,MLP,training_witness_5pct,2,26,52,0,no_valid_grouped_calibration,,,,,,,,
+bitfinex,MLP,default_classifier_cutoff,3,31,62,93,ok,26,2,60,5,0.8387096774193549,0.9285714285714286,0.03225806451612903,0.9444719944028269
+bitfinex,MLP,training_witness_5pct,3,31,62,93,ok,26,3,59,5,0.8387096774193549,0.896551724137931,0.04838709677419355,0.9444719944028269
+bitfinex,MLP,default_classifier_cutoff,4,42,84,126,ok,33,5,79,9,0.7857142857142857,0.868421052631579,0.05952380952380952,0.9520795303995936
+bitfinex,MLP,training_witness_5pct,4,42,84,126,ok,39,6,78,3,0.9285714285714286,0.8666666666666667,0.07142857142857142,0.9520795303995936
+bitfinex,MLP,default_classifier_cutoff,5,62,124,186,ok,53,4,120,9,0.8548387096774194,0.9298245614035088,0.03225806451612903,0.9701979579030771
+bitfinex,MLP,training_witness_5pct,5,62,124,186,ok,56,6,118,6,0.9032258064516129,0.9032258064516129,0.04838709677419355,0.9701979579030771
+bitfinex,MLP,default_classifier_cutoff,6,4,8,12,ok,3,1,7,1,0.75,0.75,0.125,0.9166666666666666
+bitfinex,MLP,training_witness_5pct,6,4,8,12,ok,3,2,6,1,0.75,0.6,0.25,0.9166666666666666
+bitfinex,MLP,default_classifier_cutoff,7,20,40,60,ok,16,3,37,4,0.8,0.8421052631578947,0.075,0.9365933583959901
+bitfinex,MLP,training_witness_5pct,7,20,40,60,ok,17,3,37,3,0.85,0.85,0.075,0.9365933583959901
+bitfinex,MLP,default_classifier_cutoff,8,84,168,252,ok,74,4,164,10,0.8809523809523809,0.9487179487179487,0.023809523809523808,0.9854169578849149
+bitfinex,MLP,training_witness_5pct,8,84,168,252,ok,72,3,165,12,0.8571428571428571,0.96,0.017857142857142856,0.9854169578849149
+bitfinex,MLP,default_classifier_cutoff,9,4,8,12,ok,3,0,8,1,0.75,1.0,0.0,1.0
+bitfinex,MLP,training_witness_5pct,9,4,8,12,ok,3,0,8,1,0.75,1.0,0.0,1.0
+bitfinex,MLP,default_classifier_cutoff,10,3,6,9,ok,3,0,6,0,1.0,1.0,0.0,1.0
+bitfinex,MLP,training_witness_5pct,10,3,6,9,ok,3,0,6,0,1.0,1.0,0.0,1.0
+bitfinex,MLP,default_classifier_cutoff,11,28,56,84,ok,22,3,53,6,0.7857142857142857,0.88,0.05357142857142857,0.9168554422600058
+bitfinex,MLP,training_witness_5pct,11,28,56,84,ok,23,3,53,5,0.8214285714285714,0.8846153846153846,0.05357142857142857,0.9168554422600058
+bitfinex,MLP,default_classifier_cutoff,12,53,106,159,ok,50,3,103,3,0.9433962264150944,0.9433962264150944,0.02830188679245283,0.9791432879659246
+bitfinex,MLP,training_witness_5pct,12,53,106,159,ok,50,5,101,3,0.9433962264150944,0.9090909090909091,0.04716981132075472,0.9791432879659246
+bitfinex,MLP,default_classifier_cutoff,13,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,0.8333333333333334
+bitfinex,MLP,training_witness_5pct,13,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,0.8333333333333334
+bitfinex,MLP,default_classifier_cutoff,14,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,1.0
+bitfinex,MLP,training_witness_5pct,14,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,1.0
+bitfinex,MLP,default_classifier_cutoff,15,24,48,72,ok,24,1,47,0,1.0,0.96,0.020833333333333332,1.0
+bitfinex,MLP,training_witness_5pct,15,24,48,72,ok,24,1,47,0,1.0,0.96,0.020833333333333332,1.0
+bitfinex,MLP,default_classifier_cutoff,16,37,74,111,ok,31,4,70,6,0.8378378378378378,0.8857142857142857,0.05405405405405406,0.9406959337015468
+bitfinex,MLP,training_witness_5pct,16,37,74,111,ok,30,4,70,7,0.8108108108108109,0.8823529411764706,0.05405405405405406,0.9406959337015468
+bitfinex,MLP,default_classifier_cutoff,17,59,118,177,ok,52,5,113,7,0.8813559322033898,0.9122807017543859,0.0423728813559322,0.9613991862230649
+bitfinex,MLP,training_witness_5pct,17,59,118,177,ok,52,5,113,7,0.8813559322033898,0.9122807017543859,0.0423728813559322,0.9613991862230649
+bitfinex,MLP,default_classifier_cutoff,18,140,280,420,ok,117,13,267,23,0.8357142857142857,0.9,0.04642857142857143,0.9584426540199885
+bitfinex,MLP,training_witness_5pct,18,140,280,420,ok,107,10,270,33,0.7642857142857142,0.9145299145299145,0.03571428571428571,0.9584426540199885
+bitfinex,MLP,default_classifier_cutoff,19,46,92,138,ok,42,0,92,4,0.9130434782608695,1.0,0.0,0.9909018975360803
+bitfinex,MLP,training_witness_5pct,19,46,92,138,ok,42,0,92,4,0.9130434782608695,1.0,0.0,0.9909018975360803
+bitfinex,MLP,default_classifier_cutoff,20,30,60,90,ok,24,2,58,6,0.8,0.9230769230769231,0.03333333333333333,0.9397897498073404
+bitfinex,MLP,training_witness_5pct,20,30,60,90,ok,24,2,58,6,0.8,0.9230769230769231,0.03333333333333333,0.9397897498073404
+bitfinex,AdaBoost,default_classifier_cutoff,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,AdaBoost,training_witness_5pct,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,AdaBoost,default_classifier_cutoff,2,26,52,78,ok,18,1,51,8,0.6923076923076923,0.9473684210526315,0.019230769230769232,0.9458027683200343
+bitfinex,AdaBoost,training_witness_5pct,2,26,52,0,no_valid_grouped_calibration,,,,,,,,
+bitfinex,AdaBoost,default_classifier_cutoff,3,31,62,93,ok,24,1,61,7,0.7741935483870968,0.96,0.016129032258064516,0.9388986175483484
+bitfinex,AdaBoost,training_witness_5pct,3,31,62,93,ok,25,2,60,6,0.8064516129032258,0.9259259259259259,0.03225806451612903,0.9388986175483484
+bitfinex,AdaBoost,default_classifier_cutoff,4,42,84,126,ok,25,0,84,17,0.5952380952380952,1.0,0.0,0.9470152120103124
+bitfinex,AdaBoost,training_witness_5pct,4,42,84,126,ok,37,10,74,5,0.8809523809523809,0.7872340425531915,0.11904761904761904,0.9470152120103124
+bitfinex,AdaBoost,default_classifier_cutoff,5,62,124,186,ok,37,0,124,25,0.5967741935483871,1.0,0.0,0.9817760199535447
+bitfinex,AdaBoost,training_witness_5pct,5,62,124,186,ok,56,3,121,6,0.9032258064516129,0.9491525423728814,0.024193548387096774,0.9817760199535447
+bitfinex,AdaBoost,default_classifier_cutoff,6,4,8,12,ok,2,0,8,2,0.5,1.0,0.0,0.9166666666666666
+bitfinex,AdaBoost,training_witness_5pct,6,4,8,12,ok,3,0,8,1,0.75,1.0,0.0,0.9166666666666666
+bitfinex,AdaBoost,default_classifier_cutoff,7,20,40,60,ok,13,0,40,7,0.65,1.0,0.0,0.9493192219679635
+bitfinex,AdaBoost,training_witness_5pct,7,20,40,60,ok,16,3,37,4,0.8,0.8421052631578947,0.075,0.9493192219679635
+bitfinex,AdaBoost,default_classifier_cutoff,8,84,168,252,ok,54,1,167,30,0.6428571428571429,0.9818181818181818,0.005952380952380952,0.968771609050332
+bitfinex,AdaBoost,training_witness_5pct,8,84,168,252,ok,69,4,164,15,0.8214285714285714,0.9452054794520548,0.023809523809523808,0.968771609050332
+bitfinex,AdaBoost,default_classifier_cutoff,9,4,8,12,ok,3,0,8,1,0.75,1.0,0.0,1.0
+bitfinex,AdaBoost,training_witness_5pct,9,4,8,12,ok,3,0,8,1,0.75,1.0,0.0,1.0
+bitfinex,AdaBoost,default_classifier_cutoff,10,3,6,9,ok,2,0,6,1,0.6666666666666666,1.0,0.0,1.0
+bitfinex,AdaBoost,training_witness_5pct,10,3,6,9,ok,3,0,6,0,1.0,1.0,0.0,1.0
+bitfinex,AdaBoost,default_classifier_cutoff,11,28,56,84,ok,9,1,55,19,0.32142857142857145,0.9,0.017857142857142856,0.8817804649748053
+bitfinex,AdaBoost,training_witness_5pct,11,28,56,84,ok,13,1,55,15,0.4642857142857143,0.9285714285714286,0.017857142857142856,0.8817804649748053
+bitfinex,AdaBoost,default_classifier_cutoff,12,53,106,159,ok,24,1,105,29,0.4528301886792453,0.96,0.009433962264150943,0.9438883519702521
+bitfinex,AdaBoost,training_witness_5pct,12,53,106,159,ok,39,1,105,14,0.7358490566037735,0.975,0.009433962264150943,0.9438883519702521
+bitfinex,AdaBoost,default_classifier_cutoff,13,3,6,9,ok,0,0,6,3,0.0,,0.0,0.8333333333333334
+bitfinex,AdaBoost,training_witness_5pct,13,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,0.8333333333333334
+bitfinex,AdaBoost,default_classifier_cutoff,14,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,1.0
+bitfinex,AdaBoost,training_witness_5pct,14,3,6,9,ok,2,0,6,1,0.6666666666666666,1.0,0.0,1.0
+bitfinex,AdaBoost,default_classifier_cutoff,15,24,48,72,ok,24,0,48,0,1.0,1.0,0.0,1.0
+bitfinex,AdaBoost,training_witness_5pct,15,24,48,72,ok,24,0,48,0,1.0,1.0,0.0,1.0
+bitfinex,AdaBoost,default_classifier_cutoff,16,37,74,111,ok,13,0,74,24,0.35135135135135137,1.0,0.0,0.9404353450439442
+bitfinex,AdaBoost,training_witness_5pct,16,37,74,111,ok,24,2,72,13,0.6486486486486487,0.9230769230769231,0.02702702702702703,0.9404353450439442
+bitfinex,AdaBoost,default_classifier_cutoff,17,59,118,177,ok,27,0,118,32,0.4576271186440678,1.0,0.0,0.9532319026871039
+bitfinex,AdaBoost,training_witness_5pct,17,59,118,177,ok,35,0,118,24,0.5932203389830508,1.0,0.0,0.9532319026871039
+bitfinex,AdaBoost,default_classifier_cutoff,18,140,280,420,ok,75,0,280,65,0.5357142857142857,1.0,0.0,0.9619992008663543
+bitfinex,AdaBoost,training_witness_5pct,18,140,280,420,ok,112,6,274,28,0.8,0.9491525423728814,0.02142857142857143,0.9619992008663543
+bitfinex,AdaBoost,default_classifier_cutoff,19,46,92,138,ok,32,0,92,14,0.6956521739130435,1.0,0.0,0.9820783770850423
+bitfinex,AdaBoost,training_witness_5pct,19,46,92,138,ok,33,0,92,13,0.717391304347826,1.0,0.0,0.9820783770850423
+bitfinex,AdaBoost,default_classifier_cutoff,20,30,60,90,ok,18,0,60,12,0.6,1.0,0.0,0.9686890695511384
+bitfinex,AdaBoost,training_witness_5pct,20,30,60,90,ok,18,0,60,12,0.6,1.0,0.0,0.9686890695511384
+bitfinex,Gaussian NB,default_classifier_cutoff,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,Gaussian NB,training_witness_5pct,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,Gaussian NB,default_classifier_cutoff,2,26,52,78,ok,18,33,19,8,0.6923076923076923,0.35294117647058826,0.6346153846153846,0.3469079939668175
+bitfinex,Gaussian NB,training_witness_5pct,2,26,52,0,no_valid_grouped_calibration,,,,,,,,
+bitfinex,Gaussian NB,default_classifier_cutoff,3,31,62,93,ok,30,41,21,1,0.967741935483871,0.4225352112676056,0.6612903225806451,0.7368165231369721
+bitfinex,Gaussian NB,training_witness_5pct,3,31,62,93,ok,0,0,62,31,0.0,,0.0,0.7368165231369721
+bitfinex,Gaussian NB,default_classifier_cutoff,4,42,84,126,ok,41,57,27,1,0.9761904761904762,0.41836734693877553,0.6785714285714286,0.7168670078477511
+bitfinex,Gaussian NB,training_witness_5pct,4,42,84,126,ok,0,0,84,42,0.0,,0.0,0.7168670078477511
+bitfinex,Gaussian NB,default_classifier_cutoff,5,62,124,186,ok,58,87,37,4,0.9354838709677419,0.4,0.7016129032258065,0.6804989766335994
+bitfinex,Gaussian NB,training_witness_5pct,5,62,124,186,ok,0,0,124,62,0.0,,0.0,0.6804989766335994
+bitfinex,Gaussian NB,default_classifier_cutoff,6,4,8,12,ok,4,6,2,0,1.0,0.4,0.75,0.8
+bitfinex,Gaussian NB,training_witness_5pct,6,4,8,12,ok,0,0,8,4,0.0,,0.0,0.8
+bitfinex,Gaussian NB,default_classifier_cutoff,7,20,40,60,ok,19,22,18,1,0.95,0.4634146341463415,0.55,0.7661533816425121
+bitfinex,Gaussian NB,training_witness_5pct,7,20,40,60,ok,0,0,40,20,0.0,,0.0,0.7661533816425121
+bitfinex,Gaussian NB,default_classifier_cutoff,8,84,168,252,ok,80,92,76,4,0.9523809523809523,0.46511627906976744,0.5476190476190477,0.714554164214003
+bitfinex,Gaussian NB,training_witness_5pct,8,84,168,252,ok,0,0,168,84,0.0,,0.0,0.714554164214003
+bitfinex,Gaussian NB,default_classifier_cutoff,9,4,8,12,ok,4,3,5,0,1.0,0.5714285714285714,0.375,0.7625
+bitfinex,Gaussian NB,training_witness_5pct,9,4,8,12,ok,0,0,8,4,0.0,,0.0,0.7625
+bitfinex,Gaussian NB,default_classifier_cutoff,10,3,6,9,ok,3,4,2,0,1.0,0.42857142857142855,0.6666666666666666,0.5
+bitfinex,Gaussian NB,training_witness_5pct,10,3,6,9,ok,0,0,6,3,0.0,,0.0,0.5
+bitfinex,Gaussian NB,default_classifier_cutoff,11,28,56,84,ok,27,39,17,1,0.9642857142857143,0.4090909090909091,0.6964285714285714,0.6536604969207633
+bitfinex,Gaussian NB,training_witness_5pct,11,28,56,84,ok,0,0,56,28,0.0,,0.0,0.6536604969207633
+bitfinex,Gaussian NB,default_classifier_cutoff,12,53,106,159,ok,49,79,27,4,0.9245283018867925,0.3828125,0.7452830188679245,0.6149881862890456
+bitfinex,Gaussian NB,training_witness_5pct,12,53,106,159,ok,0,0,106,53,0.0,,0.0,0.6149881862890456
+bitfinex,Gaussian NB,default_classifier_cutoff,13,3,6,9,ok,2,4,2,1,0.6666666666666666,0.3333333333333333,0.6666666666666666,0.42063492063492064
+bitfinex,Gaussian NB,training_witness_5pct,13,3,6,9,ok,0,0,6,3,0.0,,0.0,0.42063492063492064
+bitfinex,Gaussian NB,default_classifier_cutoff,14,3,6,9,ok,3,4,2,0,1.0,0.42857142857142855,0.6666666666666666,1.0
+bitfinex,Gaussian NB,training_witness_5pct,14,3,6,9,ok,0,0,6,3,0.0,,0.0,1.0
+bitfinex,Gaussian NB,default_classifier_cutoff,15,24,48,72,ok,24,29,19,0,1.0,0.4528301886792453,0.6041666666666666,0.6675057450411224
+bitfinex,Gaussian NB,training_witness_5pct,15,24,48,72,ok,0,0,48,24,0.0,,0.0,0.6675057450411224
+bitfinex,Gaussian NB,default_classifier_cutoff,16,37,74,111,ok,33,50,24,4,0.8918918918918919,0.39759036144578314,0.6756756756756757,0.5998805157083655
+bitfinex,Gaussian NB,training_witness_5pct,16,37,74,111,ok,0,0,74,37,0.0,,0.0,0.5998805157083655
+bitfinex,Gaussian NB,default_classifier_cutoff,17,59,118,177,ok,55,83,35,4,0.9322033898305084,0.39855072463768115,0.7033898305084746,0.6949291068901642
+bitfinex,Gaussian NB,training_witness_5pct,17,59,118,177,ok,0,0,118,59,0.0,,0.0,0.6949291068901642
+bitfinex,Gaussian NB,default_classifier_cutoff,18,140,280,420,ok,130,169,111,10,0.9285714285714286,0.43478260869565216,0.6035714285714285,0.6537101671709721
+bitfinex,Gaussian NB,training_witness_5pct,18,140,280,420,ok,0,0,280,140,0.0,,0.0,0.6537101671709721
+bitfinex,Gaussian NB,default_classifier_cutoff,19,46,92,138,ok,43,63,29,3,0.9347826086956522,0.4056603773584906,0.6847826086956522,0.7057184262460857
+bitfinex,Gaussian NB,training_witness_5pct,19,46,92,138,ok,0,0,92,46,0.0,,0.0,0.7057184262460857
+bitfinex,Gaussian NB,default_classifier_cutoff,20,30,60,90,ok,30,43,17,0,1.0,0.410958904109589,0.7166666666666667,0.6974050184945375
+bitfinex,Gaussian NB,training_witness_5pct,20,30,60,90,ok,0,0,60,30,0.0,,0.0,0.6974050184945375
+bitfinex,QDA,default_classifier_cutoff,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,QDA,training_witness_5pct,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,QDA,default_classifier_cutoff,2,26,52,0,scoring_LinAlgError,,,,,,,,
+bitfinex,QDA,training_witness_5pct,2,26,52,0,no_valid_grouped_calibration,,,,,,,,
+bitfinex,QDA,default_classifier_cutoff,3,31,62,0,scoring_LinAlgError,,,,,,,,
+bitfinex,QDA,training_witness_5pct,3,31,62,0,calibration_LinAlgError,,,,,,,,
+bitfinex,QDA,default_classifier_cutoff,4,42,84,0,scoring_LinAlgError,,,,,,,,
+bitfinex,QDA,training_witness_5pct,4,42,84,0,calibration_LinAlgError,,,,,,,,
+bitfinex,QDA,default_classifier_cutoff,5,62,124,0,scoring_LinAlgError,,,,,,,,
+bitfinex,QDA,training_witness_5pct,5,62,124,0,calibration_LinAlgError,,,,,,,,
+bitfinex,QDA,default_classifier_cutoff,6,4,8,0,scoring_LinAlgError,,,,,,,,
+bitfinex,QDA,training_witness_5pct,6,4,8,0,calibration_LinAlgError,,,,,,,,
+bitfinex,QDA,default_classifier_cutoff,7,20,40,0,scoring_LinAlgError,,,,,,,,
+bitfinex,QDA,training_witness_5pct,7,20,40,0,calibration_LinAlgError,,,,,,,,
+bitfinex,QDA,default_classifier_cutoff,8,84,168,0,scoring_LinAlgError,,,,,,,,
+bitfinex,QDA,training_witness_5pct,8,84,168,0,calibration_LinAlgError,,,,,,,,
+bitfinex,QDA,default_classifier_cutoff,9,4,8,0,scoring_LinAlgError,,,,,,,,
+bitfinex,QDA,training_witness_5pct,9,4,8,0,calibration_LinAlgError,,,,,,,,
+bitfinex,QDA,default_classifier_cutoff,10,3,6,0,scoring_LinAlgError,,,,,,,,
+bitfinex,QDA,training_witness_5pct,10,3,6,0,calibration_LinAlgError,,,,,,,,
+bitfinex,QDA,default_classifier_cutoff,11,28,56,0,scoring_LinAlgError,,,,,,,,
+bitfinex,QDA,training_witness_5pct,11,28,56,0,calibration_LinAlgError,,,,,,,,
+bitfinex,QDA,default_classifier_cutoff,12,53,106,0,scoring_LinAlgError,,,,,,,,
+bitfinex,QDA,training_witness_5pct,12,53,106,0,calibration_LinAlgError,,,,,,,,
+bitfinex,QDA,default_classifier_cutoff,13,3,6,0,scoring_LinAlgError,,,,,,,,
+bitfinex,QDA,training_witness_5pct,13,3,6,0,calibration_LinAlgError,,,,,,,,
+bitfinex,QDA,default_classifier_cutoff,14,3,6,0,scoring_LinAlgError,,,,,,,,
+bitfinex,QDA,training_witness_5pct,14,3,6,0,calibration_LinAlgError,,,,,,,,
+bitfinex,QDA,default_classifier_cutoff,15,24,48,0,scoring_LinAlgError,,,,,,,,
+bitfinex,QDA,training_witness_5pct,15,24,48,0,calibration_LinAlgError,,,,,,,,
+bitfinex,QDA,default_classifier_cutoff,16,37,74,0,scoring_LinAlgError,,,,,,,,
+bitfinex,QDA,training_witness_5pct,16,37,74,0,calibration_LinAlgError,,,,,,,,
+bitfinex,QDA,default_classifier_cutoff,17,59,118,0,scoring_LinAlgError,,,,,,,,
+bitfinex,QDA,training_witness_5pct,17,59,118,0,calibration_LinAlgError,,,,,,,,
+bitfinex,QDA,default_classifier_cutoff,18,140,280,0,scoring_LinAlgError,,,,,,,,
+bitfinex,QDA,training_witness_5pct,18,140,280,0,calibration_LinAlgError,,,,,,,,
+bitfinex,QDA,default_classifier_cutoff,19,46,92,0,scoring_LinAlgError,,,,,,,,
+bitfinex,QDA,training_witness_5pct,19,46,92,0,calibration_LinAlgError,,,,,,,,
+bitfinex,QDA,default_classifier_cutoff,20,30,60,0,scoring_LinAlgError,,,,,,,,
+bitfinex,QDA,training_witness_5pct,20,30,60,0,calibration_LinAlgError,,,,,,,,
+bitfinex,Inactivity,default_classifier_cutoff,1,7,14,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,Inactivity,default_classifier_cutoff,2,26,52,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,2,26,52,0,no_valid_grouped_calibration,,,,,,,,
+bitfinex,Inactivity,default_classifier_cutoff,3,31,62,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,3,31,62,93,ok,18,0,62,13,0.5806451612903226,1.0,0.0,0.9029662844851977
+bitfinex,Inactivity,default_classifier_cutoff,4,42,84,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,4,42,84,126,ok,34,13,71,8,0.8095238095238095,0.723404255319149,0.15476190476190477,0.8780227560051257
+bitfinex,Inactivity,default_classifier_cutoff,5,62,124,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,5,62,124,186,ok,38,2,122,24,0.6129032258064516,0.95,0.016129032258064516,0.8965788028287546
+bitfinex,Inactivity,default_classifier_cutoff,6,4,8,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,6,4,8,12,ok,3,0,8,1,0.75,1.0,0.0,0.95
+bitfinex,Inactivity,default_classifier_cutoff,7,20,40,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,7,20,40,60,ok,10,4,36,10,0.5,0.7142857142857143,0.1,0.6976362474763451
+bitfinex,Inactivity,default_classifier_cutoff,8,84,168,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,8,84,168,252,ok,61,11,157,23,0.7261904761904762,0.8472222222222222,0.06547619047619048,0.8343595702886475
+bitfinex,Inactivity,default_classifier_cutoff,9,4,8,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,9,4,8,12,ok,4,1,7,0,1.0,0.8,0.125,1.0
+bitfinex,Inactivity,default_classifier_cutoff,10,3,6,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,10,3,6,9,ok,2,0,6,1,0.6666666666666666,1.0,0.0,1.0
+bitfinex,Inactivity,default_classifier_cutoff,11,28,56,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,11,28,56,84,ok,20,2,54,8,0.7142857142857143,0.9090909090909091,0.03571428571428571,0.9195589502312193
+bitfinex,Inactivity,default_classifier_cutoff,12,53,106,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,12,53,106,159,ok,38,4,102,15,0.7169811320754716,0.9047619047619048,0.03773584905660377,0.8811649008783489
+bitfinex,Inactivity,default_classifier_cutoff,13,3,6,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,13,3,6,9,ok,0,0,6,3,0.0,,0.0,0.273015873015873
+bitfinex,Inactivity,default_classifier_cutoff,14,3,6,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,14,3,6,9,ok,2,0,6,1,0.6666666666666666,1.0,0.0,0.9166666666666666
+bitfinex,Inactivity,default_classifier_cutoff,15,24,48,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,15,24,48,72,ok,24,2,46,0,1.0,0.9230769230769231,0.041666666666666664,1.0
+bitfinex,Inactivity,default_classifier_cutoff,16,37,74,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,16,37,74,111,ok,28,3,71,9,0.7567567567567568,0.9032258064516129,0.04054054054054054,0.9339177044808622
+bitfinex,Inactivity,default_classifier_cutoff,17,59,118,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,17,59,118,177,ok,43,7,111,16,0.7288135593220338,0.86,0.059322033898305086,0.8824427780784935
+bitfinex,Inactivity,default_classifier_cutoff,18,140,280,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,18,140,280,420,ok,92,18,262,48,0.6571428571428571,0.8363636363636363,0.06428571428571428,0.8431114996580216
+bitfinex,Inactivity,default_classifier_cutoff,19,46,92,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,19,46,92,138,ok,32,3,89,14,0.6956521739130435,0.9142857142857143,0.03260869565217391,0.9210456694356703
+bitfinex,Inactivity,default_classifier_cutoff,20,30,60,0,no_default_threshold,,,,,,,,
+bitfinex,Inactivity,training_witness_5pct,20,30,60,90,ok,21,4,56,9,0.7,0.84,0.06666666666666667,0.8234341310351785
+bitfinex,Inactivity + balance,default_classifier_cutoff,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,Inactivity + balance,training_witness_5pct,1,7,14,0,training_missing_class_or_empty,,,,,,,,
+bitfinex,Inactivity + balance,default_classifier_cutoff,2,26,52,78,ok,24,3,49,2,0.9230769230769231,0.8888888888888888,0.057692307692307696,0.9763808139534884
+bitfinex,Inactivity + balance,training_witness_5pct,2,26,52,0,no_valid_grouped_calibration,,,,,,,,
+bitfinex,Inactivity + balance,default_classifier_cutoff,3,31,62,93,ok,26,4,58,5,0.8387096774193549,0.8666666666666667,0.06451612903225806,0.9388874329339224
+bitfinex,Inactivity + balance,training_witness_5pct,3,31,62,93,ok,25,3,59,6,0.8064516129032258,0.8928571428571429,0.04838709677419355,0.9388874329339224
+bitfinex,Inactivity + balance,default_classifier_cutoff,4,42,84,126,ok,38,11,73,4,0.9047619047619048,0.7755102040816326,0.13095238095238096,0.9397562751573983
+bitfinex,Inactivity + balance,training_witness_5pct,4,42,84,126,ok,34,8,76,8,0.8095238095238095,0.8095238095238095,0.09523809523809523,0.9397562751573983
+bitfinex,Inactivity + balance,default_classifier_cutoff,5,62,124,186,ok,56,12,112,6,0.9032258064516129,0.8235294117647058,0.0967741935483871,0.9573167200152637
+bitfinex,Inactivity + balance,training_witness_5pct,5,62,124,186,ok,52,8,116,10,0.8387096774193549,0.8666666666666667,0.06451612903225806,0.9573167200152637
+bitfinex,Inactivity + balance,default_classifier_cutoff,6,4,8,12,ok,3,1,7,1,0.75,0.75,0.125,0.9166666666666666
+bitfinex,Inactivity + balance,training_witness_5pct,6,4,8,12,ok,3,0,8,1,0.75,1.0,0.0,0.9166666666666666
+bitfinex,Inactivity + balance,default_classifier_cutoff,7,20,40,60,ok,19,5,35,1,0.95,0.7916666666666666,0.125,0.9005679891573856
+bitfinex,Inactivity + balance,training_witness_5pct,7,20,40,60,ok,15,3,37,5,0.75,0.8333333333333334,0.075,0.9005679891573856
+bitfinex,Inactivity + balance,default_classifier_cutoff,8,84,168,252,ok,78,15,153,6,0.9285714285714286,0.8387096774193549,0.08928571428571429,0.9532808697148457
+bitfinex,Inactivity + balance,training_witness_5pct,8,84,168,252,ok,70,10,158,14,0.8333333333333334,0.875,0.05952380952380952,0.9532808697148457
+bitfinex,Inactivity + balance,default_classifier_cutoff,9,4,8,12,ok,3,0,8,1,0.75,1.0,0.0,0.95
+bitfinex,Inactivity + balance,training_witness_5pct,9,4,8,12,ok,3,0,8,1,0.75,1.0,0.0,0.95
+bitfinex,Inactivity + balance,default_classifier_cutoff,10,3,6,9,ok,3,0,6,0,1.0,1.0,0.0,1.0
+bitfinex,Inactivity + balance,training_witness_5pct,10,3,6,9,ok,3,0,6,0,1.0,1.0,0.0,1.0
+bitfinex,Inactivity + balance,default_classifier_cutoff,11,28,56,84,ok,24,4,52,4,0.8571428571428571,0.8571428571428571,0.07142857142857142,0.9211841754520975
+bitfinex,Inactivity + balance,training_witness_5pct,11,28,56,84,ok,22,3,53,6,0.7857142857142857,0.88,0.05357142857142857,0.9211841754520975
+bitfinex,Inactivity + balance,default_classifier_cutoff,12,53,106,159,ok,50,8,98,3,0.9433962264150944,0.8620689655172413,0.07547169811320754,0.9732472626914385
+bitfinex,Inactivity + balance,training_witness_5pct,12,53,106,159,ok,47,1,105,6,0.8867924528301887,0.9791666666666666,0.009433962264150943,0.9732472626914385
+bitfinex,Inactivity + balance,default_classifier_cutoff,13,3,6,9,ok,1,0,6,2,0.3333333333333333,1.0,0.0,0.7555555555555555
+bitfinex,Inactivity + balance,training_witness_5pct,13,3,6,9,ok,0,0,6,3,0.0,,0.0,0.7555555555555555
+bitfinex,Inactivity + balance,default_classifier_cutoff,14,3,6,9,ok,2,0,6,1,0.6666666666666666,1.0,0.0,1.0
+bitfinex,Inactivity + balance,training_witness_5pct,14,3,6,9,ok,2,0,6,1,0.6666666666666666,1.0,0.0,1.0
+bitfinex,Inactivity + balance,default_classifier_cutoff,15,24,48,72,ok,24,6,42,0,1.0,0.8,0.125,1.0
+bitfinex,Inactivity + balance,training_witness_5pct,15,24,48,72,ok,24,1,47,0,1.0,0.96,0.020833333333333332,1.0
+bitfinex,Inactivity + balance,default_classifier_cutoff,16,37,74,111,ok,35,7,67,2,0.9459459459459459,0.8333333333333334,0.0945945945945946,0.9489609270932088
+bitfinex,Inactivity + balance,training_witness_5pct,16,37,74,111,ok,32,5,69,5,0.8648648648648649,0.8648648648648649,0.06756756756756757,0.9489609270932088
+bitfinex,Inactivity + balance,default_classifier_cutoff,17,59,118,177,ok,54,12,106,5,0.9152542372881356,0.8181818181818182,0.1016949152542373,0.9318052913867549
+bitfinex,Inactivity + balance,training_witness_5pct,17,59,118,177,ok,48,7,111,11,0.8135593220338984,0.8727272727272727,0.059322033898305086,0.9318052913867549
+bitfinex,Inactivity + balance,default_classifier_cutoff,18,140,280,420,ok,125,25,255,15,0.8928571428571429,0.8333333333333334,0.08928571428571429,0.9440361881378897
+bitfinex,Inactivity + balance,training_witness_5pct,18,140,280,420,ok,102,12,268,38,0.7285714285714285,0.8947368421052632,0.04285714285714286,0.9440361881378897
+bitfinex,Inactivity + balance,default_classifier_cutoff,19,46,92,138,ok,42,4,88,4,0.9130434782608695,0.9130434782608695,0.043478260869565216,0.9722469187536545
+bitfinex,Inactivity + balance,training_witness_5pct,19,46,92,138,ok,41,2,90,5,0.8913043478260869,0.9534883720930233,0.021739130434782608,0.9722469187536545
+bitfinex,Inactivity + balance,default_classifier_cutoff,20,30,60,90,ok,27,7,53,3,0.9,0.7941176470588235,0.11666666666666667,0.9241578809642685
+bitfinex,Inactivity + balance,training_witness_5pct,20,30,60,90,ok,24,5,55,6,0.8,0.8275862068965517,0.08333333333333333,0.9241578809642685
+btcpay,kNN,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,kNN,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,kNN,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,kNN,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,kNN,default_classifier_cutoff,3,7,14,21,ok,0,0,14,7,0.0,,0.0,0.33333333333333337
+btcpay,kNN,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+btcpay,kNN,default_classifier_cutoff,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.3333333333333333
+btcpay,kNN,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.3333333333333333
+btcpay,kNN,default_classifier_cutoff,5,1,2,3,ok,0,0,2,1,0.0,,0.0,0.3333333333333333
+btcpay,kNN,training_witness_5pct,5,1,2,3,ok,0,0,2,1,0.0,,0.0,0.3333333333333333
+btcpay,kNN,default_classifier_cutoff,6,61,120,181,ok,3,0,120,58,0.04918032786885246,1.0,0.0,0.3696223168191287
+btcpay,kNN,training_witness_5pct,6,61,120,181,ok,3,0,120,58,0.04918032786885246,1.0,0.0,0.3696223168191287
+btcpay,kNN,default_classifier_cutoff,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3333333333333333
+btcpay,kNN,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3333333333333333
+btcpay,kNN,default_classifier_cutoff,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.41666666666666663
+btcpay,kNN,training_witness_5pct,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.41666666666666663
+btcpay,kNN,default_classifier_cutoff,9,19,38,57,ok,2,1,37,17,0.10526315789473684,0.6666666666666666,0.02631578947368421,0.39473684210526316
+btcpay,kNN,training_witness_5pct,9,19,38,57,ok,2,1,37,17,0.10526315789473684,0.6666666666666666,0.02631578947368421,0.39473684210526316
+btcpay,kNN,default_classifier_cutoff,10,3,6,9,ok,3,0,6,0,1.0,1.0,0.0,1.0
+btcpay,kNN,training_witness_5pct,10,3,6,9,ok,0,0,6,3,0.0,,0.0,1.0
+btcpay,kNN,default_classifier_cutoff,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.375
+btcpay,kNN,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.375
+btcpay,kNN,default_classifier_cutoff,12,1282,610,1892,ok,503,5,605,779,0.3923556942277691,0.9901574803149606,0.00819672131147541,0.8372014892698001
+btcpay,kNN,training_witness_5pct,12,1282,610,1892,ok,503,5,605,779,0.3923556942277691,0.9901574803149606,0.00819672131147541,0.8372014892698001
+btcpay,kNN,default_classifier_cutoff,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.3333333333333333
+btcpay,kNN,training_witness_5pct,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.3333333333333333
+btcpay,kNN,default_classifier_cutoff,14,69,134,203,ok,4,0,134,65,0.057971014492753624,1.0,0.0,0.49446705218819165
+btcpay,kNN,training_witness_5pct,14,69,134,203,ok,4,0,134,65,0.057971014492753624,1.0,0.0,0.49446705218819165
+btcpay,kNN,default_classifier_cutoff,15,410,778,1188,ok,0,7,771,410,0.0,0.0,0.008997429305912597,0.344360198565413
+btcpay,kNN,training_witness_5pct,15,410,778,1188,ok,0,7,771,410,0.0,0.0,0.008997429305912597,0.344360198565413
+btcpay,kNN,default_classifier_cutoff,16,6,12,18,ok,0,1,11,6,0.0,0.0,0.08333333333333333,0.3333333333333333
+btcpay,kNN,training_witness_5pct,16,6,12,18,ok,0,1,11,6,0.0,0.0,0.08333333333333333,0.3333333333333333
+btcpay,Linear SVM,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Linear SVM,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Linear SVM,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Linear SVM,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Linear SVM,default_classifier_cutoff,3,7,14,21,ok,0,0,14,7,0.0,,0.0,0.708390022675737
+btcpay,Linear SVM,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+btcpay,Linear SVM,default_classifier_cutoff,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.5081860269360269
+btcpay,Linear SVM,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.5081860269360269
+btcpay,Linear SVM,default_classifier_cutoff,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+btcpay,Linear SVM,training_witness_5pct,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+btcpay,Linear SVM,default_classifier_cutoff,6,61,120,181,ok,0,0,120,61,0.0,,0.0,0.6246871144586218
+btcpay,Linear SVM,training_witness_5pct,6,61,120,181,ok,0,0,120,61,0.0,,0.0,0.6246871144586218
+btcpay,Linear SVM,default_classifier_cutoff,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3047619047619048
+btcpay,Linear SVM,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3047619047619048
+btcpay,Linear SVM,default_classifier_cutoff,8,2,4,6,ok,0,0,4,2,0.0,,0.0,0.75
+btcpay,Linear SVM,training_witness_5pct,8,2,4,6,ok,0,0,4,2,0.0,,0.0,0.75
+btcpay,Linear SVM,default_classifier_cutoff,9,19,38,57,ok,0,0,38,19,0.0,,0.0,0.6108813115647492
+btcpay,Linear SVM,training_witness_5pct,9,19,38,57,ok,0,0,38,19,0.0,,0.0,0.6108813115647492
+btcpay,Linear SVM,default_classifier_cutoff,10,3,6,9,ok,0,0,6,3,0.0,,0.0,1.0
+btcpay,Linear SVM,training_witness_5pct,10,3,6,9,ok,0,0,6,3,0.0,,0.0,1.0
+btcpay,Linear SVM,default_classifier_cutoff,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.6458333333333333
+btcpay,Linear SVM,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.6458333333333333
+btcpay,Linear SVM,default_classifier_cutoff,12,1282,610,1892,ok,0,0,610,1282,0.0,,0.0,0.926152107101171
+btcpay,Linear SVM,training_witness_5pct,12,1282,610,1892,ok,0,0,610,1282,0.0,,0.0,0.926152107101171
+btcpay,Linear SVM,default_classifier_cutoff,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.4010996719330053
+btcpay,Linear SVM,training_witness_5pct,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.4010996719330053
+btcpay,Linear SVM,default_classifier_cutoff,14,69,134,203,ok,0,0,134,69,0.0,,0.0,0.7808835086402433
+btcpay,Linear SVM,training_witness_5pct,14,69,134,203,ok,0,0,134,69,0.0,,0.0,0.7808835086402433
+btcpay,Linear SVM,default_classifier_cutoff,15,410,778,1188,ok,0,0,778,410,0.0,,0.0,0.5961519623987108
+btcpay,Linear SVM,training_witness_5pct,15,410,778,1188,ok,0,0,778,410,0.0,,0.0,0.5961519623987108
+btcpay,Linear SVM,default_classifier_cutoff,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.26610889110889113
+btcpay,Linear SVM,training_witness_5pct,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.26610889110889113
+btcpay,RBF SVM,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,RBF SVM,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,RBF SVM,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,RBF SVM,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,RBF SVM,default_classifier_cutoff,3,7,14,21,ok,0,0,14,7,0.0,,0.0,0.27059390189642285
+btcpay,RBF SVM,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+btcpay,RBF SVM,default_classifier_cutoff,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.2526007383329115
+btcpay,RBF SVM,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.2526007383329115
+btcpay,RBF SVM,default_classifier_cutoff,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+btcpay,RBF SVM,training_witness_5pct,5,1,2,3,ok,1,0,2,0,1.0,1.0,0.0,1.0
+btcpay,RBF SVM,default_classifier_cutoff,6,61,120,181,ok,2,0,120,59,0.03278688524590164,1.0,0.0,0.4100435141983361
+btcpay,RBF SVM,training_witness_5pct,6,61,120,181,ok,3,0,120,58,0.04918032786885246,1.0,0.0,0.4100435141983361
+btcpay,RBF SVM,default_classifier_cutoff,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3081709956709957
+btcpay,RBF SVM,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3081709956709957
+btcpay,RBF SVM,default_classifier_cutoff,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.45
+btcpay,RBF SVM,training_witness_5pct,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.45
+btcpay,RBF SVM,default_classifier_cutoff,9,19,38,57,ok,3,1,37,16,0.15789473684210525,0.75,0.02631578947368421,0.3847316050213912
+btcpay,RBF SVM,training_witness_5pct,9,19,38,57,ok,3,1,37,16,0.15789473684210525,0.75,0.02631578947368421,0.3847316050213912
+btcpay,RBF SVM,default_classifier_cutoff,10,3,6,9,ok,0,0,6,3,0.0,,0.0,0.27777777777777773
+btcpay,RBF SVM,training_witness_5pct,10,3,6,9,ok,0,1,5,3,0.0,0.0,0.16666666666666666,0.27777777777777773
+btcpay,RBF SVM,default_classifier_cutoff,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.3403790653790654
+btcpay,RBF SVM,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.3403790653790654
+btcpay,RBF SVM,default_classifier_cutoff,12,1282,610,1892,ok,0,4,606,1282,0.0,0.0,0.006557377049180328,0.8367937747531724
+btcpay,RBF SVM,training_witness_5pct,12,1282,610,1892,ok,559,8,602,723,0.4360374414976599,0.9858906525573192,0.013114754098360656,0.8367937747531724
+btcpay,RBF SVM,default_classifier_cutoff,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.2722913905598879
+btcpay,RBF SVM,training_witness_5pct,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.2722913905598879
+btcpay,RBF SVM,default_classifier_cutoff,14,69,134,203,ok,0,0,134,69,0.0,,0.0,0.4226177057187691
+btcpay,RBF SVM,training_witness_5pct,14,69,134,203,ok,14,2,132,55,0.2028985507246377,0.875,0.014925373134328358,0.4226177057187691
+btcpay,RBF SVM,default_classifier_cutoff,15,410,778,1188,ok,0,3,775,410,0.0,0.0,0.0038560411311053984,0.2054481796802719
+btcpay,RBF SVM,training_witness_5pct,15,410,778,1188,ok,1,12,766,409,0.0024390243902439024,0.07692307692307693,0.015424164524421594,0.2054481796802719
+btcpay,RBF SVM,default_classifier_cutoff,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.3862133237133237
+btcpay,RBF SVM,training_witness_5pct,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.3862133237133237
+btcpay,Gaussian process,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Gaussian process,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Gaussian process,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Gaussian process,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Gaussian process,default_classifier_cutoff,3,7,14,21,ok,0,0,14,7,0.0,,0.0,0.3631820560391989
+btcpay,Gaussian process,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+btcpay,Gaussian process,default_classifier_cutoff,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.26716728413668495
+btcpay,Gaussian process,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.26716728413668495
+btcpay,Gaussian process,default_classifier_cutoff,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+btcpay,Gaussian process,training_witness_5pct,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+btcpay,Gaussian process,default_classifier_cutoff,6,61,120,181,ok,3,0,120,58,0.04918032786885246,1.0,0.0,0.4895363768653476
+btcpay,Gaussian process,training_witness_5pct,6,61,120,181,ok,3,0,120,58,0.04918032786885246,1.0,0.0,0.4895363768653476
+btcpay,Gaussian process,default_classifier_cutoff,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.2901785714285714
+btcpay,Gaussian process,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.2901785714285714
+btcpay,Gaussian process,default_classifier_cutoff,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.7
+btcpay,Gaussian process,training_witness_5pct,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.7
+btcpay,Gaussian process,default_classifier_cutoff,9,19,38,57,ok,3,1,37,16,0.15789473684210525,0.75,0.02631578947368421,0.3840088832478017
+btcpay,Gaussian process,training_witness_5pct,9,19,38,57,ok,3,1,37,16,0.15789473684210525,0.75,0.02631578947368421,0.3840088832478017
+btcpay,Gaussian process,default_classifier_cutoff,10,3,6,9,ok,0,0,6,3,0.0,,0.0,0.5111111111111111
+btcpay,Gaussian process,training_witness_5pct,10,3,6,9,ok,0,0,6,3,0.0,,0.0,0.5111111111111111
+btcpay,Gaussian process,default_classifier_cutoff,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.3467893217893218
+btcpay,Gaussian process,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.3467893217893218
+btcpay,Gaussian process,default_classifier_cutoff,12,1282,610,1892,ok,0,5,605,1282,0.0,0.0,0.00819672131147541,0.6616457037959581
+btcpay,Gaussian process,training_witness_5pct,12,1282,610,1892,ok,0,11,599,1282,0.0,0.0,0.018032786885245903,0.6616457037959581
+btcpay,Gaussian process,default_classifier_cutoff,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.2117675157568369
+btcpay,Gaussian process,training_witness_5pct,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.2117675157568369
+btcpay,Gaussian process,default_classifier_cutoff,14,69,134,203,ok,0,1,133,69,0.0,0.0,0.007462686567164179,0.3052202105184279
+btcpay,Gaussian process,training_witness_5pct,14,69,134,203,ok,0,1,133,69,0.0,0.0,0.007462686567164179,0.3052202105184279
+btcpay,Gaussian process,default_classifier_cutoff,15,410,778,1188,ok,0,6,772,410,0.0,0.0,0.007712082262210797,0.2605317158707863
+btcpay,Gaussian process,training_witness_5pct,15,410,778,1188,ok,0,11,767,410,0.0,0.0,0.014138817480719794,0.2605317158707863
+btcpay,Gaussian process,default_classifier_cutoff,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.3040584415584416
+btcpay,Gaussian process,training_witness_5pct,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.3040584415584416
+btcpay,Decision tree,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Decision tree,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Decision tree,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Decision tree,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Decision tree,default_classifier_cutoff,3,7,14,21,ok,0,0,14,7,0.0,,0.0,0.33333333333333337
+btcpay,Decision tree,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+btcpay,Decision tree,default_classifier_cutoff,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.3333333333333333
+btcpay,Decision tree,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.3333333333333333
+btcpay,Decision tree,default_classifier_cutoff,5,1,2,3,ok,0,0,2,1,0.0,,0.0,0.3333333333333333
+btcpay,Decision tree,training_witness_5pct,5,1,2,3,ok,0,0,2,1,0.0,,0.0,0.3333333333333333
+btcpay,Decision tree,default_classifier_cutoff,6,61,120,181,ok,0,0,120,61,0.0,,0.0,0.33701657458563533
+btcpay,Decision tree,training_witness_5pct,6,61,120,181,ok,0,0,120,61,0.0,,0.0,0.33701657458563533
+btcpay,Decision tree,default_classifier_cutoff,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3333333333333333
+btcpay,Decision tree,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3333333333333333
+btcpay,Decision tree,default_classifier_cutoff,8,2,4,6,ok,0,1,3,2,0.0,0.0,0.25,0.29166666666666663
+btcpay,Decision tree,training_witness_5pct,8,2,4,6,ok,0,0,4,2,0.0,,0.0,0.29166666666666663
+btcpay,Decision tree,default_classifier_cutoff,9,19,38,57,ok,1,2,36,18,0.05263157894736842,0.3333333333333333,0.05263157894736842,0.33811802232854865
+btcpay,Decision tree,training_witness_5pct,9,19,38,57,ok,0,0,38,19,0.0,,0.0,0.33811802232854865
+btcpay,Decision tree,default_classifier_cutoff,10,3,6,9,ok,0,0,6,3,0.0,,0.0,1.0
+btcpay,Decision tree,training_witness_5pct,10,3,6,9,ok,0,0,6,3,0.0,,0.0,1.0
+btcpay,Decision tree,default_classifier_cutoff,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.8958333333333334
+btcpay,Decision tree,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.8958333333333334
+btcpay,Decision tree,default_classifier_cutoff,12,1282,610,1892,ok,405,5,605,877,0.3159126365054602,0.9878048780487805,0.00819672131147541,0.7961133972206422
+btcpay,Decision tree,training_witness_5pct,12,1282,610,1892,ok,405,4,606,877,0.3159126365054602,0.9902200488997555,0.006557377049180328,0.7961133972206422
+btcpay,Decision tree,default_classifier_cutoff,13,9,18,27,ok,1,0,18,8,0.1111111111111111,1.0,0.0,0.42592592592592593
+btcpay,Decision tree,training_witness_5pct,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.42592592592592593
+btcpay,Decision tree,default_classifier_cutoff,14,69,134,203,ok,2,2,132,67,0.028985507246376812,0.5,0.014925373134328358,0.49941644084789905
+btcpay,Decision tree,training_witness_5pct,14,69,134,203,ok,2,2,132,67,0.028985507246376812,0.5,0.014925373134328358,0.49941644084789905
+btcpay,Decision tree,default_classifier_cutoff,15,410,778,1188,ok,0,10,768,410,0.0,0.0,0.012853470437017995,0.34511784511784516
+btcpay,Decision tree,training_witness_5pct,15,410,778,1188,ok,0,7,771,410,0.0,0.0,0.008997429305912597,0.34511784511784516
+btcpay,Decision tree,default_classifier_cutoff,16,6,12,18,ok,0,1,11,6,0.0,0.0,0.08333333333333333,0.4074074074074074
+btcpay,Decision tree,training_witness_5pct,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.4074074074074074
+btcpay,Random forest,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Random forest,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Random forest,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Random forest,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Random forest,default_classifier_cutoff,3,7,14,21,ok,0,0,14,7,0.0,,0.0,0.33333333333333337
+btcpay,Random forest,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+btcpay,Random forest,default_classifier_cutoff,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.9114219114219115
+btcpay,Random forest,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.9114219114219115
+btcpay,Random forest,default_classifier_cutoff,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+btcpay,Random forest,training_witness_5pct,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+btcpay,Random forest,default_classifier_cutoff,6,61,120,181,ok,1,0,120,60,0.01639344262295082,1.0,0.0,0.5379384051862147
+btcpay,Random forest,training_witness_5pct,6,61,120,181,ok,2,0,120,59,0.03278688524590164,1.0,0.0,0.5379384051862147
+btcpay,Random forest,default_classifier_cutoff,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.46590909090909094
+btcpay,Random forest,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.46590909090909094
+btcpay,Random forest,default_classifier_cutoff,8,2,4,6,ok,0,0,4,2,0.0,,0.0,0.75
+btcpay,Random forest,training_witness_5pct,8,2,4,6,ok,0,0,4,2,0.0,,0.0,0.75
+btcpay,Random forest,default_classifier_cutoff,9,19,38,57,ok,0,1,37,19,0.0,0.0,0.02631578947368421,0.6468231425325246
+btcpay,Random forest,training_witness_5pct,9,19,38,57,ok,0,1,37,19,0.0,0.0,0.02631578947368421,0.6468231425325246
+btcpay,Random forest,default_classifier_cutoff,10,3,6,9,ok,0,0,6,3,0.0,,0.0,0.5333333333333333
+btcpay,Random forest,training_witness_5pct,10,3,6,9,ok,0,0,6,3,0.0,,0.0,0.5333333333333333
+btcpay,Random forest,default_classifier_cutoff,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.9761904761904762
+btcpay,Random forest,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.9761904761904762
+btcpay,Random forest,default_classifier_cutoff,12,1282,610,1892,ok,0,0,610,1282,0.0,,0.0,0.9068242536697012
+btcpay,Random forest,training_witness_5pct,12,1282,610,1892,ok,0,1,609,1282,0.0,0.0,0.001639344262295082,0.9068242536697012
+btcpay,Random forest,default_classifier_cutoff,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.49209401709401707
+btcpay,Random forest,training_witness_5pct,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.49209401709401707
+btcpay,Random forest,default_classifier_cutoff,14,69,134,203,ok,0,0,134,69,0.0,,0.0,0.6582400433462574
+btcpay,Random forest,training_witness_5pct,14,69,134,203,ok,0,0,134,69,0.0,,0.0,0.6582400433462574
+btcpay,Random forest,default_classifier_cutoff,15,410,778,1188,ok,0,0,778,410,0.0,,0.0,0.6879009384400065
+btcpay,Random forest,training_witness_5pct,15,410,778,1188,ok,0,2,776,410,0.0,0.0,0.002570694087403599,0.6879009384400065
+btcpay,Random forest,default_classifier_cutoff,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.4871794871794872
+btcpay,Random forest,training_witness_5pct,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.4871794871794872
+btcpay,MLP,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,MLP,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,MLP,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,MLP,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,MLP,default_classifier_cutoff,3,7,14,21,ok,0,0,14,7,0.0,,0.0,1.0
+btcpay,MLP,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+btcpay,MLP,default_classifier_cutoff,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.4353265563985378
+btcpay,MLP,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.4353265563985378
+btcpay,MLP,default_classifier_cutoff,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+btcpay,MLP,training_witness_5pct,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+btcpay,MLP,default_classifier_cutoff,6,61,120,181,ok,0,0,120,61,0.0,,0.0,0.7704824797120642
+btcpay,MLP,training_witness_5pct,6,61,120,181,ok,0,0,120,61,0.0,,0.0,0.7704824797120642
+btcpay,MLP,default_classifier_cutoff,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.28733766233766234
+btcpay,MLP,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.28733766233766234
+btcpay,MLP,default_classifier_cutoff,8,2,4,6,ok,1,0,4,1,0.5,1.0,0.0,0.75
+btcpay,MLP,training_witness_5pct,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.75
+btcpay,MLP,default_classifier_cutoff,9,19,38,57,ok,1,1,37,18,0.05263157894736842,0.5,0.02631578947368421,0.6513229437090449
+btcpay,MLP,training_witness_5pct,9,19,38,57,ok,3,2,36,16,0.15789473684210525,0.6,0.05263157894736842,0.6513229437090449
+btcpay,MLP,default_classifier_cutoff,10,3,6,9,ok,0,0,6,3,0.0,,0.0,1.0
+btcpay,MLP,training_witness_5pct,10,3,6,9,ok,3,0,6,0,1.0,1.0,0.0,1.0
+btcpay,MLP,default_classifier_cutoff,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.7345238095238095
+btcpay,MLP,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.7345238095238095
+btcpay,MLP,default_classifier_cutoff,12,1282,610,1892,ok,0,0,610,1282,0.0,,0.0,0.9326114473860296
+btcpay,MLP,training_witness_5pct,12,1282,610,1892,ok,0,0,610,1282,0.0,,0.0,0.9326114473860296
+btcpay,MLP,default_classifier_cutoff,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.42468596218596216
+btcpay,MLP,training_witness_5pct,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.42468596218596216
+btcpay,MLP,default_classifier_cutoff,14,69,134,203,ok,0,0,134,69,0.0,,0.0,0.764536882879759
+btcpay,MLP,training_witness_5pct,14,69,134,203,ok,0,2,132,69,0.0,0.0,0.014925373134328358,0.764536882879759
+btcpay,MLP,default_classifier_cutoff,15,410,778,1188,ok,0,3,775,410,0.0,0.0,0.0038560411311053984,0.6204349990474659
+btcpay,MLP,training_witness_5pct,15,410,778,1188,ok,1,11,767,409,0.0024390243902439024,0.08333333333333333,0.014138817480719794,0.6204349990474659
+btcpay,MLP,default_classifier_cutoff,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.24706543456543453
+btcpay,MLP,training_witness_5pct,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.24706543456543453
+btcpay,AdaBoost,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,AdaBoost,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,AdaBoost,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,AdaBoost,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,AdaBoost,default_classifier_cutoff,3,7,14,21,ok,0,0,14,7,0.0,,0.0,0.7777777777777778
+btcpay,AdaBoost,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+btcpay,AdaBoost,default_classifier_cutoff,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.9871794871794872
+btcpay,AdaBoost,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.9871794871794872
+btcpay,AdaBoost,default_classifier_cutoff,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+btcpay,AdaBoost,training_witness_5pct,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+btcpay,AdaBoost,default_classifier_cutoff,6,61,120,181,ok,0,0,120,61,0.0,,0.0,0.6709939950769457
+btcpay,AdaBoost,training_witness_5pct,6,61,120,181,ok,3,1,119,58,0.04918032786885246,0.75,0.008333333333333333,0.6709939950769457
+btcpay,AdaBoost,default_classifier_cutoff,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3472222222222222
+btcpay,AdaBoost,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3472222222222222
+btcpay,AdaBoost,default_classifier_cutoff,8,2,4,6,ok,0,0,4,2,0.0,,0.0,0.41666666666666663
+btcpay,AdaBoost,training_witness_5pct,8,2,4,6,ok,0,1,3,2,0.0,0.0,0.25,0.41666666666666663
+btcpay,AdaBoost,default_classifier_cutoff,9,19,38,57,ok,0,0,38,19,0.0,,0.0,0.5930474638754484
+btcpay,AdaBoost,training_witness_5pct,9,19,38,57,ok,2,1,37,17,0.10526315789473684,0.6666666666666666,0.02631578947368421,0.5930474638754484
+btcpay,AdaBoost,default_classifier_cutoff,10,3,6,9,ok,0,0,6,3,0.0,,0.0,0.6944444444444443
+btcpay,AdaBoost,training_witness_5pct,10,3,6,9,ok,0,0,6,3,0.0,,0.0,0.6944444444444443
+btcpay,AdaBoost,default_classifier_cutoff,11,6,10,16,ok,0,0,10,6,0.0,,0.0,1.0
+btcpay,AdaBoost,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,1.0
+btcpay,AdaBoost,default_classifier_cutoff,12,1282,610,1892,ok,0,0,610,1282,0.0,,0.0,0.9430794185523442
+btcpay,AdaBoost,training_witness_5pct,12,1282,610,1892,ok,0,1,609,1282,0.0,0.0,0.001639344262295082,0.9430794185523442
+btcpay,AdaBoost,default_classifier_cutoff,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.46924603174603174
+btcpay,AdaBoost,training_witness_5pct,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.46924603174603174
+btcpay,AdaBoost,default_classifier_cutoff,14,69,134,203,ok,0,0,134,69,0.0,,0.0,0.6431609618677052
+btcpay,AdaBoost,training_witness_5pct,14,69,134,203,ok,0,0,134,69,0.0,,0.0,0.6431609618677052
+btcpay,AdaBoost,default_classifier_cutoff,15,410,778,1188,ok,0,0,778,410,0.0,,0.0,0.6274359655686137
+btcpay,AdaBoost,training_witness_5pct,15,410,778,1188,ok,0,2,776,410,0.0,0.0,0.002570694087403599,0.6274359655686137
+btcpay,AdaBoost,default_classifier_cutoff,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.6444444444444444
+btcpay,AdaBoost,training_witness_5pct,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.6444444444444444
+btcpay,Gaussian NB,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Gaussian NB,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Gaussian NB,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Gaussian NB,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Gaussian NB,default_classifier_cutoff,3,7,14,21,ok,0,0,14,7,0.0,,0.0,0.33333333333333337
+btcpay,Gaussian NB,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+btcpay,Gaussian NB,default_classifier_cutoff,4,12,24,36,ok,12,13,11,0,1.0,0.48,0.5416666666666666,0.5
+btcpay,Gaussian NB,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.5
+btcpay,Gaussian NB,default_classifier_cutoff,5,1,2,3,ok,1,0,2,0,1.0,1.0,0.0,1.0
+btcpay,Gaussian NB,training_witness_5pct,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+btcpay,Gaussian NB,default_classifier_cutoff,6,61,120,181,ok,44,64,56,17,0.7213114754098361,0.4074074074074074,0.5333333333333333,0.3905367165882137
+btcpay,Gaussian NB,training_witness_5pct,6,61,120,181,ok,0,0,120,61,0.0,,0.0,0.3905367165882137
+btcpay,Gaussian NB,default_classifier_cutoff,7,4,8,12,ok,4,7,1,0,1.0,0.36363636363636365,0.875,0.35
+btcpay,Gaussian NB,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.35
+btcpay,Gaussian NB,default_classifier_cutoff,8,2,4,6,ok,2,3,1,0,1.0,0.4,0.75,0.4
+btcpay,Gaussian NB,training_witness_5pct,8,2,4,6,ok,0,0,4,2,0.0,,0.0,0.4
+btcpay,Gaussian NB,default_classifier_cutoff,9,19,38,57,ok,18,24,14,1,0.9473684210526315,0.42857142857142855,0.631578947368421,0.433461703038083
+btcpay,Gaussian NB,training_witness_5pct,9,19,38,57,ok,0,0,38,19,0.0,,0.0,0.433461703038083
+btcpay,Gaussian NB,default_classifier_cutoff,10,3,6,9,ok,3,4,2,0,1.0,0.42857142857142855,0.6666666666666666,0.4285714285714286
+btcpay,Gaussian NB,training_witness_5pct,10,3,6,9,ok,0,0,6,3,0.0,,0.0,0.4285714285714286
+btcpay,Gaussian NB,default_classifier_cutoff,11,6,10,16,ok,6,3,7,0,1.0,0.6666666666666666,0.3,0.6666666666666666
+btcpay,Gaussian NB,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.6666666666666666
+btcpay,Gaussian NB,default_classifier_cutoff,12,1282,610,1892,ok,1280,311,299,2,0.9984399375975039,0.8045254556882464,0.5098360655737705,0.8372873427934714
+btcpay,Gaussian NB,training_witness_5pct,12,1282,610,1892,ok,0,0,610,1282,0.0,,0.0,0.8372873427934714
+btcpay,Gaussian NB,default_classifier_cutoff,13,9,18,27,ok,9,9,9,0,1.0,0.5,0.5,0.5625
+btcpay,Gaussian NB,training_witness_5pct,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.5625
+btcpay,Gaussian NB,default_classifier_cutoff,14,69,134,203,ok,69,68,66,0,1.0,0.5036496350364964,0.5074626865671642,0.5655737704918032
+btcpay,Gaussian NB,training_witness_5pct,14,69,134,203,ok,0,0,134,69,0.0,,0.0,0.5655737704918032
+btcpay,Gaussian NB,default_classifier_cutoff,15,410,778,1188,ok,409,424,354,1,0.9975609756097561,0.4909963985594238,0.5449871465295629,0.5403932501958125
+btcpay,Gaussian NB,training_witness_5pct,15,410,778,1188,ok,0,0,778,410,0.0,,0.0,0.5403932501958125
+btcpay,Gaussian NB,default_classifier_cutoff,16,6,12,18,ok,6,11,1,0,1.0,0.35294117647058826,0.9166666666666666,0.375
+btcpay,Gaussian NB,training_witness_5pct,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.375
+btcpay,QDA,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,QDA,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,QDA,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,QDA,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,QDA,default_classifier_cutoff,3,7,14,0,scoring_LinAlgError,,,,,,,,
+btcpay,QDA,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+btcpay,QDA,default_classifier_cutoff,4,12,24,0,scoring_LinAlgError,,,,,,,,
+btcpay,QDA,training_witness_5pct,4,12,24,0,calibration_LinAlgError,,,,,,,,
+btcpay,QDA,default_classifier_cutoff,5,1,2,0,scoring_LinAlgError,,,,,,,,
+btcpay,QDA,training_witness_5pct,5,1,2,0,calibration_LinAlgError,,,,,,,,
+btcpay,QDA,default_classifier_cutoff,6,61,120,0,scoring_LinAlgError,,,,,,,,
+btcpay,QDA,training_witness_5pct,6,61,120,0,calibration_LinAlgError,,,,,,,,
+btcpay,QDA,default_classifier_cutoff,7,4,8,0,scoring_LinAlgError,,,,,,,,
+btcpay,QDA,training_witness_5pct,7,4,8,0,calibration_LinAlgError,,,,,,,,
+btcpay,QDA,default_classifier_cutoff,8,2,4,0,scoring_LinAlgError,,,,,,,,
+btcpay,QDA,training_witness_5pct,8,2,4,0,calibration_LinAlgError,,,,,,,,
+btcpay,QDA,default_classifier_cutoff,9,19,38,0,scoring_LinAlgError,,,,,,,,
+btcpay,QDA,training_witness_5pct,9,19,38,0,calibration_LinAlgError,,,,,,,,
+btcpay,QDA,default_classifier_cutoff,10,3,6,0,scoring_LinAlgError,,,,,,,,
+btcpay,QDA,training_witness_5pct,10,3,6,0,calibration_LinAlgError,,,,,,,,
+btcpay,QDA,default_classifier_cutoff,11,6,10,0,scoring_LinAlgError,,,,,,,,
+btcpay,QDA,training_witness_5pct,11,6,10,0,calibration_LinAlgError,,,,,,,,
+btcpay,QDA,default_classifier_cutoff,12,1282,610,0,scoring_LinAlgError,,,,,,,,
+btcpay,QDA,training_witness_5pct,12,1282,610,0,calibration_LinAlgError,,,,,,,,
+btcpay,QDA,default_classifier_cutoff,13,9,18,0,scoring_LinAlgError,,,,,,,,
+btcpay,QDA,training_witness_5pct,13,9,18,0,calibration_LinAlgError,,,,,,,,
+btcpay,QDA,default_classifier_cutoff,14,69,134,0,scoring_LinAlgError,,,,,,,,
+btcpay,QDA,training_witness_5pct,14,69,134,0,calibration_LinAlgError,,,,,,,,
+btcpay,QDA,default_classifier_cutoff,15,410,778,0,scoring_LinAlgError,,,,,,,,
+btcpay,QDA,training_witness_5pct,15,410,778,0,calibration_LinAlgError,,,,,,,,
+btcpay,QDA,default_classifier_cutoff,16,6,12,0,scoring_LinAlgError,,,,,,,,
+btcpay,QDA,training_witness_5pct,16,6,12,0,calibration_LinAlgError,,,,,,,,
+btcpay,Inactivity,default_classifier_cutoff,1,1129,444,0,no_default_threshold,,,,,,,,
+btcpay,Inactivity,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Inactivity,default_classifier_cutoff,2,8,15,0,no_default_threshold,,,,,,,,
+btcpay,Inactivity,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Inactivity,default_classifier_cutoff,3,7,14,0,no_default_threshold,,,,,,,,
+btcpay,Inactivity,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+btcpay,Inactivity,default_classifier_cutoff,4,12,24,0,no_default_threshold,,,,,,,,
+btcpay,Inactivity,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.24177821838734026
+btcpay,Inactivity,default_classifier_cutoff,5,1,2,0,no_default_threshold,,,,,,,,
+btcpay,Inactivity,training_witness_5pct,5,1,2,3,ok,1,0,2,0,1.0,1.0,0.0,1.0
+btcpay,Inactivity,default_classifier_cutoff,6,61,120,0,no_default_threshold,,,,,,,,
+btcpay,Inactivity,training_witness_5pct,6,61,120,181,ok,4,7,113,57,0.06557377049180328,0.36363636363636365,0.058333333333333334,0.6953538867995096
+btcpay,Inactivity,default_classifier_cutoff,7,4,8,0,no_default_threshold,,,,,,,,
+btcpay,Inactivity,training_witness_5pct,7,4,8,12,ok,0,1,7,4,0.0,0.0,0.125,0.2765151515151515
+btcpay,Inactivity,default_classifier_cutoff,8,2,4,0,no_default_threshold,,,,,,,,
+btcpay,Inactivity,training_witness_5pct,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.41666666666666663
+btcpay,Inactivity,default_classifier_cutoff,9,19,38,0,no_default_threshold,,,,,,,,
+btcpay,Inactivity,training_witness_5pct,9,19,38,57,ok,4,3,35,15,0.21052631578947367,0.5714285714285714,0.07894736842105263,0.42708116590480777
+btcpay,Inactivity,default_classifier_cutoff,10,3,6,0,no_default_threshold,,,,,,,,
+btcpay,Inactivity,training_witness_5pct,10,3,6,9,ok,0,1,5,3,0.0,0.0,0.16666666666666666,0.75
+btcpay,Inactivity,default_classifier_cutoff,11,6,10,0,no_default_threshold,,,,,,,,
+btcpay,Inactivity,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.34027777777777785
+btcpay,Inactivity,default_classifier_cutoff,12,1282,610,0,no_default_threshold,,,,,,,,
+btcpay,Inactivity,training_witness_5pct,12,1282,610,1892,ok,0,18,592,1282,0.0,0.0,0.029508196721311476,0.8942534652911819
+btcpay,Inactivity,default_classifier_cutoff,13,9,18,0,no_default_threshold,,,,,,,,
+btcpay,Inactivity,training_witness_5pct,13,9,18,27,ok,0,2,16,9,0.0,0.0,0.1111111111111111,0.30428864345531015
+btcpay,Inactivity,default_classifier_cutoff,14,69,134,0,no_default_threshold,,,,,,,,
+btcpay,Inactivity,training_witness_5pct,14,69,134,203,ok,0,9,125,69,0.0,0.0,0.06716417910447761,0.5986288465384775
+btcpay,Inactivity,default_classifier_cutoff,15,410,778,0,no_default_threshold,,,,,,,,
+btcpay,Inactivity,training_witness_5pct,15,410,778,1188,ok,0,47,731,410,0.0,0.0,0.060411311053984576,0.5178747391910622
+btcpay,Inactivity,default_classifier_cutoff,16,6,12,0,no_default_threshold,,,,,,,,
+btcpay,Inactivity,training_witness_5pct,16,6,12,18,ok,0,2,10,6,0.0,0.0,0.16666666666666666,0.2741147741147741
+btcpay,Inactivity + balance,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Inactivity + balance,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Inactivity + balance,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Inactivity + balance,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+btcpay,Inactivity + balance,default_classifier_cutoff,3,7,14,21,ok,7,2,12,0,1.0,0.7777777777777778,0.14285714285714285,0.9821428571428571
+btcpay,Inactivity + balance,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+btcpay,Inactivity + balance,default_classifier_cutoff,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.45425978139793927
+btcpay,Inactivity + balance,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.45425978139793927
+btcpay,Inactivity + balance,default_classifier_cutoff,5,1,2,3,ok,1,0,2,0,1.0,1.0,0.0,1.0
+btcpay,Inactivity + balance,training_witness_5pct,5,1,2,3,ok,1,0,2,0,1.0,1.0,0.0,1.0
+btcpay,Inactivity + balance,default_classifier_cutoff,6,61,120,181,ok,33,11,109,28,0.5409836065573771,0.75,0.09166666666666666,0.762473907684603
+btcpay,Inactivity + balance,training_witness_5pct,6,61,120,181,ok,5,3,117,56,0.08196721311475409,0.625,0.025,0.762473907684603
+btcpay,Inactivity + balance,default_classifier_cutoff,7,4,8,12,ok,0,2,6,4,0.0,0.0,0.25,0.27840909090909094
+btcpay,Inactivity + balance,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.27840909090909094
+btcpay,Inactivity + balance,default_classifier_cutoff,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.7
+btcpay,Inactivity + balance,training_witness_5pct,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.7
+btcpay,Inactivity + balance,default_classifier_cutoff,9,19,38,57,ok,8,9,29,11,0.42105263157894735,0.47058823529411764,0.23684210526315788,0.5631141655303246
+btcpay,Inactivity + balance,training_witness_5pct,9,19,38,57,ok,6,3,35,13,0.3157894736842105,0.6666666666666666,0.07894736842105263,0.5631141655303246
+btcpay,Inactivity + balance,default_classifier_cutoff,10,3,6,9,ok,3,4,2,0,1.0,0.42857142857142855,0.6666666666666666,1.0
+btcpay,Inactivity + balance,training_witness_5pct,10,3,6,9,ok,3,1,5,0,1.0,0.75,0.16666666666666666,1.0
+btcpay,Inactivity + balance,default_classifier_cutoff,11,6,10,16,ok,0,2,8,6,0.0,0.0,0.2,0.5652777777777778
+btcpay,Inactivity + balance,training_witness_5pct,11,6,10,16,ok,0,2,8,6,0.0,0.0,0.2,0.5652777777777778
+btcpay,Inactivity + balance,default_classifier_cutoff,12,1282,610,1892,ok,1133,82,528,149,0.8837753510140406,0.9325102880658436,0.13442622950819672,0.9038698233750206
+btcpay,Inactivity + balance,training_witness_5pct,12,1282,610,1892,ok,459,31,579,823,0.3580343213728549,0.936734693877551,0.05081967213114754,0.9038698233750206
+btcpay,Inactivity + balance,default_classifier_cutoff,13,9,18,27,ok,1,4,14,8,0.1111111111111111,0.2,0.2222222222222222,0.34854143677673094
+btcpay,Inactivity + balance,training_witness_5pct,13,9,18,27,ok,0,1,17,9,0.0,0.0,0.05555555555555555,0.34854143677673094
+btcpay,Inactivity + balance,default_classifier_cutoff,14,69,134,203,ok,64,26,108,5,0.927536231884058,0.7111111111111111,0.19402985074626866,0.6343002977688441
+btcpay,Inactivity + balance,training_witness_5pct,14,69,134,203,ok,15,10,124,54,0.21739130434782608,0.6,0.07462686567164178,0.6343002977688441
+btcpay,Inactivity + balance,default_classifier_cutoff,15,410,778,1188,ok,293,148,630,117,0.7146341463414634,0.6643990929705216,0.19023136246786632,0.5299126424335995
+btcpay,Inactivity + balance,training_witness_5pct,15,410,778,1188,ok,3,64,714,407,0.007317073170731708,0.04477611940298507,0.08226221079691516,0.5299126424335995
+btcpay,Inactivity + balance,default_classifier_cutoff,16,6,12,18,ok,0,7,5,6,0.0,0.0,0.5833333333333334,0.2688746438746439
+btcpay,Inactivity + balance,training_witness_5pct,16,6,12,18,ok,0,3,9,6,0.0,0.0,0.25,0.2688746438746439
