@@ -1,0 +1,385 @@
+method,operating_point,block_order,n_source,n_witness,n_scored,status,tp,fp,tn,fn,recall,precision,false_alert_rate,ap
+kNN,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+kNN,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+kNN,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+kNN,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+kNN,default_classifier_cutoff,3,7,14,21,ok,0,0,14,7,0.0,,0.0,0.33333333333333337
+kNN,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+kNN,default_classifier_cutoff,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.3333333333333333
+kNN,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.3333333333333333
+kNN,default_classifier_cutoff,5,1,2,3,ok,0,0,2,1,0.0,,0.0,0.3333333333333333
+kNN,training_witness_5pct,5,1,2,3,ok,0,0,2,1,0.0,,0.0,0.3333333333333333
+kNN,default_classifier_cutoff,6,61,120,181,ok,3,0,120,58,0.04918032786885246,1.0,0.0,0.3696223168191287
+kNN,training_witness_5pct,6,61,120,181,ok,3,0,120,58,0.04918032786885246,1.0,0.0,0.3696223168191287
+kNN,default_classifier_cutoff,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3333333333333333
+kNN,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3333333333333333
+kNN,default_classifier_cutoff,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.41666666666666663
+kNN,training_witness_5pct,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.41666666666666663
+kNN,default_classifier_cutoff,9,19,38,57,ok,2,1,37,17,0.10526315789473684,0.6666666666666666,0.02631578947368421,0.39473684210526316
+kNN,training_witness_5pct,9,19,38,57,ok,2,1,37,17,0.10526315789473684,0.6666666666666666,0.02631578947368421,0.39473684210526316
+kNN,default_classifier_cutoff,10,3,6,9,ok,3,0,6,0,1.0,1.0,0.0,1.0
+kNN,training_witness_5pct,10,3,6,9,ok,0,0,6,3,0.0,,0.0,1.0
+kNN,default_classifier_cutoff,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.375
+kNN,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.375
+kNN,default_classifier_cutoff,12,1282,610,1892,ok,503,5,605,779,0.3923556942277691,0.9901574803149606,0.00819672131147541,0.8372014892698001
+kNN,training_witness_5pct,12,1282,610,1892,ok,503,5,605,779,0.3923556942277691,0.9901574803149606,0.00819672131147541,0.8372014892698001
+kNN,default_classifier_cutoff,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.3333333333333333
+kNN,training_witness_5pct,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.3333333333333333
+kNN,default_classifier_cutoff,14,69,134,203,ok,4,0,134,65,0.057971014492753624,1.0,0.0,0.49446705218819165
+kNN,training_witness_5pct,14,69,134,203,ok,4,0,134,65,0.057971014492753624,1.0,0.0,0.49446705218819165
+kNN,default_classifier_cutoff,15,410,778,1188,ok,0,7,771,410,0.0,0.0,0.008997429305912597,0.344360198565413
+kNN,training_witness_5pct,15,410,778,1188,ok,0,7,771,410,0.0,0.0,0.008997429305912597,0.344360198565413
+kNN,default_classifier_cutoff,16,6,12,18,ok,0,1,11,6,0.0,0.0,0.08333333333333333,0.3333333333333333
+kNN,training_witness_5pct,16,6,12,18,ok,0,1,11,6,0.0,0.0,0.08333333333333333,0.3333333333333333
+Linear SVM,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+Linear SVM,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+Linear SVM,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+Linear SVM,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+Linear SVM,default_classifier_cutoff,3,7,14,21,ok,0,0,14,7,0.0,,0.0,0.708390022675737
+Linear SVM,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+Linear SVM,default_classifier_cutoff,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.5081860269360269
+Linear SVM,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.5081860269360269
+Linear SVM,default_classifier_cutoff,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+Linear SVM,training_witness_5pct,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+Linear SVM,default_classifier_cutoff,6,61,120,181,ok,0,0,120,61,0.0,,0.0,0.6246871144586218
+Linear SVM,training_witness_5pct,6,61,120,181,ok,0,0,120,61,0.0,,0.0,0.6246871144586218
+Linear SVM,default_classifier_cutoff,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3047619047619048
+Linear SVM,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3047619047619048
+Linear SVM,default_classifier_cutoff,8,2,4,6,ok,0,0,4,2,0.0,,0.0,0.75
+Linear SVM,training_witness_5pct,8,2,4,6,ok,0,0,4,2,0.0,,0.0,0.75
+Linear SVM,default_classifier_cutoff,9,19,38,57,ok,0,0,38,19,0.0,,0.0,0.6108813115647492
+Linear SVM,training_witness_5pct,9,19,38,57,ok,0,0,38,19,0.0,,0.0,0.6108813115647492
+Linear SVM,default_classifier_cutoff,10,3,6,9,ok,0,0,6,3,0.0,,0.0,1.0
+Linear SVM,training_witness_5pct,10,3,6,9,ok,0,0,6,3,0.0,,0.0,1.0
+Linear SVM,default_classifier_cutoff,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.6458333333333333
+Linear SVM,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.6458333333333333
+Linear SVM,default_classifier_cutoff,12,1282,610,1892,ok,0,0,610,1282,0.0,,0.0,0.926152107101171
+Linear SVM,training_witness_5pct,12,1282,610,1892,ok,0,0,610,1282,0.0,,0.0,0.926152107101171
+Linear SVM,default_classifier_cutoff,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.4010996719330053
+Linear SVM,training_witness_5pct,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.4010996719330053
+Linear SVM,default_classifier_cutoff,14,69,134,203,ok,0,0,134,69,0.0,,0.0,0.7808835086402433
+Linear SVM,training_witness_5pct,14,69,134,203,ok,0,0,134,69,0.0,,0.0,0.7808835086402433
+Linear SVM,default_classifier_cutoff,15,410,778,1188,ok,0,0,778,410,0.0,,0.0,0.5961519623987108
+Linear SVM,training_witness_5pct,15,410,778,1188,ok,0,0,778,410,0.0,,0.0,0.5961519623987108
+Linear SVM,default_classifier_cutoff,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.26610889110889113
+Linear SVM,training_witness_5pct,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.26610889110889113
+RBF SVM,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+RBF SVM,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+RBF SVM,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+RBF SVM,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+RBF SVM,default_classifier_cutoff,3,7,14,21,ok,0,0,14,7,0.0,,0.0,0.27059390189642285
+RBF SVM,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+RBF SVM,default_classifier_cutoff,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.2526007383329115
+RBF SVM,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.2526007383329115
+RBF SVM,default_classifier_cutoff,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+RBF SVM,training_witness_5pct,5,1,2,3,ok,1,0,2,0,1.0,1.0,0.0,1.0
+RBF SVM,default_classifier_cutoff,6,61,120,181,ok,2,0,120,59,0.03278688524590164,1.0,0.0,0.4100435141983361
+RBF SVM,training_witness_5pct,6,61,120,181,ok,3,0,120,58,0.04918032786885246,1.0,0.0,0.4100435141983361
+RBF SVM,default_classifier_cutoff,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3081709956709957
+RBF SVM,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3081709956709957
+RBF SVM,default_classifier_cutoff,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.45
+RBF SVM,training_witness_5pct,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.45
+RBF SVM,default_classifier_cutoff,9,19,38,57,ok,3,1,37,16,0.15789473684210525,0.75,0.02631578947368421,0.3847316050213912
+RBF SVM,training_witness_5pct,9,19,38,57,ok,3,1,37,16,0.15789473684210525,0.75,0.02631578947368421,0.3847316050213912
+RBF SVM,default_classifier_cutoff,10,3,6,9,ok,0,0,6,3,0.0,,0.0,0.27777777777777773
+RBF SVM,training_witness_5pct,10,3,6,9,ok,0,1,5,3,0.0,0.0,0.16666666666666666,0.27777777777777773
+RBF SVM,default_classifier_cutoff,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.3403790653790654
+RBF SVM,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.3403790653790654
+RBF SVM,default_classifier_cutoff,12,1282,610,1892,ok,0,4,606,1282,0.0,0.0,0.006557377049180328,0.8367937747531724
+RBF SVM,training_witness_5pct,12,1282,610,1892,ok,559,8,602,723,0.4360374414976599,0.9858906525573192,0.013114754098360656,0.8367937747531724
+RBF SVM,default_classifier_cutoff,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.2722913905598879
+RBF SVM,training_witness_5pct,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.2722913905598879
+RBF SVM,default_classifier_cutoff,14,69,134,203,ok,0,0,134,69,0.0,,0.0,0.4226177057187691
+RBF SVM,training_witness_5pct,14,69,134,203,ok,14,2,132,55,0.2028985507246377,0.875,0.014925373134328358,0.4226177057187691
+RBF SVM,default_classifier_cutoff,15,410,778,1188,ok,0,3,775,410,0.0,0.0,0.0038560411311053984,0.2054481796802719
+RBF SVM,training_witness_5pct,15,410,778,1188,ok,1,12,766,409,0.0024390243902439024,0.07692307692307693,0.015424164524421594,0.2054481796802719
+RBF SVM,default_classifier_cutoff,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.3862133237133237
+RBF SVM,training_witness_5pct,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.3862133237133237
+Gaussian process,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+Gaussian process,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+Gaussian process,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+Gaussian process,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+Gaussian process,default_classifier_cutoff,3,7,14,21,ok,0,0,14,7,0.0,,0.0,0.3631820560391989
+Gaussian process,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+Gaussian process,default_classifier_cutoff,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.26716728413668495
+Gaussian process,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.26716728413668495
+Gaussian process,default_classifier_cutoff,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+Gaussian process,training_witness_5pct,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+Gaussian process,default_classifier_cutoff,6,61,120,181,ok,3,0,120,58,0.04918032786885246,1.0,0.0,0.4895363768653476
+Gaussian process,training_witness_5pct,6,61,120,181,ok,3,0,120,58,0.04918032786885246,1.0,0.0,0.4895363768653476
+Gaussian process,default_classifier_cutoff,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.2901785714285714
+Gaussian process,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.2901785714285714
+Gaussian process,default_classifier_cutoff,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.7
+Gaussian process,training_witness_5pct,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.7
+Gaussian process,default_classifier_cutoff,9,19,38,57,ok,3,1,37,16,0.15789473684210525,0.75,0.02631578947368421,0.3840088832478017
+Gaussian process,training_witness_5pct,9,19,38,57,ok,3,1,37,16,0.15789473684210525,0.75,0.02631578947368421,0.3840088832478017
+Gaussian process,default_classifier_cutoff,10,3,6,9,ok,0,0,6,3,0.0,,0.0,0.5111111111111111
+Gaussian process,training_witness_5pct,10,3,6,9,ok,0,0,6,3,0.0,,0.0,0.5111111111111111
+Gaussian process,default_classifier_cutoff,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.3467893217893218
+Gaussian process,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.3467893217893218
+Gaussian process,default_classifier_cutoff,12,1282,610,1892,ok,0,5,605,1282,0.0,0.0,0.00819672131147541,0.6616457037959581
+Gaussian process,training_witness_5pct,12,1282,610,1892,ok,0,11,599,1282,0.0,0.0,0.018032786885245903,0.6616457037959581
+Gaussian process,default_classifier_cutoff,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.2117675157568369
+Gaussian process,training_witness_5pct,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.2117675157568369
+Gaussian process,default_classifier_cutoff,14,69,134,203,ok,0,1,133,69,0.0,0.0,0.007462686567164179,0.3052202105184279
+Gaussian process,training_witness_5pct,14,69,134,203,ok,0,1,133,69,0.0,0.0,0.007462686567164179,0.3052202105184279
+Gaussian process,default_classifier_cutoff,15,410,778,1188,ok,0,6,772,410,0.0,0.0,0.007712082262210797,0.2605317158707863
+Gaussian process,training_witness_5pct,15,410,778,1188,ok,0,11,767,410,0.0,0.0,0.014138817480719794,0.2605317158707863
+Gaussian process,default_classifier_cutoff,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.3040584415584416
+Gaussian process,training_witness_5pct,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.3040584415584416
+Decision tree,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+Decision tree,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+Decision tree,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+Decision tree,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+Decision tree,default_classifier_cutoff,3,7,14,21,ok,0,0,14,7,0.0,,0.0,0.33333333333333337
+Decision tree,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+Decision tree,default_classifier_cutoff,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.3333333333333333
+Decision tree,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.3333333333333333
+Decision tree,default_classifier_cutoff,5,1,2,3,ok,0,0,2,1,0.0,,0.0,0.3333333333333333
+Decision tree,training_witness_5pct,5,1,2,3,ok,0,0,2,1,0.0,,0.0,0.3333333333333333
+Decision tree,default_classifier_cutoff,6,61,120,181,ok,0,0,120,61,0.0,,0.0,0.33701657458563533
+Decision tree,training_witness_5pct,6,61,120,181,ok,0,0,120,61,0.0,,0.0,0.33701657458563533
+Decision tree,default_classifier_cutoff,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3333333333333333
+Decision tree,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3333333333333333
+Decision tree,default_classifier_cutoff,8,2,4,6,ok,0,1,3,2,0.0,0.0,0.25,0.29166666666666663
+Decision tree,training_witness_5pct,8,2,4,6,ok,0,0,4,2,0.0,,0.0,0.29166666666666663
+Decision tree,default_classifier_cutoff,9,19,38,57,ok,1,2,36,18,0.05263157894736842,0.3333333333333333,0.05263157894736842,0.33811802232854865
+Decision tree,training_witness_5pct,9,19,38,57,ok,0,0,38,19,0.0,,0.0,0.33811802232854865
+Decision tree,default_classifier_cutoff,10,3,6,9,ok,0,0,6,3,0.0,,0.0,1.0
+Decision tree,training_witness_5pct,10,3,6,9,ok,0,0,6,3,0.0,,0.0,1.0
+Decision tree,default_classifier_cutoff,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.8958333333333334
+Decision tree,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.8958333333333334
+Decision tree,default_classifier_cutoff,12,1282,610,1892,ok,405,5,605,877,0.3159126365054602,0.9878048780487805,0.00819672131147541,0.7961133972206422
+Decision tree,training_witness_5pct,12,1282,610,1892,ok,405,4,606,877,0.3159126365054602,0.9902200488997555,0.006557377049180328,0.7961133972206422
+Decision tree,default_classifier_cutoff,13,9,18,27,ok,1,0,18,8,0.1111111111111111,1.0,0.0,0.42592592592592593
+Decision tree,training_witness_5pct,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.42592592592592593
+Decision tree,default_classifier_cutoff,14,69,134,203,ok,2,2,132,67,0.028985507246376812,0.5,0.014925373134328358,0.49941644084789905
+Decision tree,training_witness_5pct,14,69,134,203,ok,2,2,132,67,0.028985507246376812,0.5,0.014925373134328358,0.49941644084789905
+Decision tree,default_classifier_cutoff,15,410,778,1188,ok,0,10,768,410,0.0,0.0,0.012853470437017995,0.34511784511784516
+Decision tree,training_witness_5pct,15,410,778,1188,ok,0,7,771,410,0.0,0.0,0.008997429305912597,0.34511784511784516
+Decision tree,default_classifier_cutoff,16,6,12,18,ok,0,1,11,6,0.0,0.0,0.08333333333333333,0.4074074074074074
+Decision tree,training_witness_5pct,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.4074074074074074
+Random forest,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+Random forest,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+Random forest,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+Random forest,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+Random forest,default_classifier_cutoff,3,7,14,21,ok,0,0,14,7,0.0,,0.0,0.33333333333333337
+Random forest,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+Random forest,default_classifier_cutoff,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.9114219114219115
+Random forest,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.9114219114219115
+Random forest,default_classifier_cutoff,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+Random forest,training_witness_5pct,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+Random forest,default_classifier_cutoff,6,61,120,181,ok,1,0,120,60,0.01639344262295082,1.0,0.0,0.5379384051862147
+Random forest,training_witness_5pct,6,61,120,181,ok,2,0,120,59,0.03278688524590164,1.0,0.0,0.5379384051862147
+Random forest,default_classifier_cutoff,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.46590909090909094
+Random forest,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.46590909090909094
+Random forest,default_classifier_cutoff,8,2,4,6,ok,0,0,4,2,0.0,,0.0,0.75
+Random forest,training_witness_5pct,8,2,4,6,ok,0,0,4,2,0.0,,0.0,0.75
+Random forest,default_classifier_cutoff,9,19,38,57,ok,0,1,37,19,0.0,0.0,0.02631578947368421,0.6468231425325246
+Random forest,training_witness_5pct,9,19,38,57,ok,0,1,37,19,0.0,0.0,0.02631578947368421,0.6468231425325246
+Random forest,default_classifier_cutoff,10,3,6,9,ok,0,0,6,3,0.0,,0.0,0.5333333333333333
+Random forest,training_witness_5pct,10,3,6,9,ok,0,0,6,3,0.0,,0.0,0.5333333333333333
+Random forest,default_classifier_cutoff,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.9761904761904762
+Random forest,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.9761904761904762
+Random forest,default_classifier_cutoff,12,1282,610,1892,ok,0,0,610,1282,0.0,,0.0,0.9068242536697012
+Random forest,training_witness_5pct,12,1282,610,1892,ok,0,1,609,1282,0.0,0.0,0.001639344262295082,0.9068242536697012
+Random forest,default_classifier_cutoff,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.49209401709401707
+Random forest,training_witness_5pct,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.49209401709401707
+Random forest,default_classifier_cutoff,14,69,134,203,ok,0,0,134,69,0.0,,0.0,0.6582400433462574
+Random forest,training_witness_5pct,14,69,134,203,ok,0,0,134,69,0.0,,0.0,0.6582400433462574
+Random forest,default_classifier_cutoff,15,410,778,1188,ok,0,0,778,410,0.0,,0.0,0.6879009384400065
+Random forest,training_witness_5pct,15,410,778,1188,ok,0,2,776,410,0.0,0.0,0.002570694087403599,0.6879009384400065
+Random forest,default_classifier_cutoff,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.4871794871794872
+Random forest,training_witness_5pct,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.4871794871794872
+MLP,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+MLP,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+MLP,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+MLP,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+MLP,default_classifier_cutoff,3,7,14,21,ok,0,0,14,7,0.0,,0.0,1.0
+MLP,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+MLP,default_classifier_cutoff,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.4353265563985378
+MLP,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.4353265563985378
+MLP,default_classifier_cutoff,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+MLP,training_witness_5pct,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+MLP,default_classifier_cutoff,6,61,120,181,ok,0,0,120,61,0.0,,0.0,0.7704824797120642
+MLP,training_witness_5pct,6,61,120,181,ok,0,0,120,61,0.0,,0.0,0.7704824797120642
+MLP,default_classifier_cutoff,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.28733766233766234
+MLP,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.28733766233766234
+MLP,default_classifier_cutoff,8,2,4,6,ok,1,0,4,1,0.5,1.0,0.0,0.75
+MLP,training_witness_5pct,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.75
+MLP,default_classifier_cutoff,9,19,38,57,ok,1,1,37,18,0.05263157894736842,0.5,0.02631578947368421,0.6513229437090449
+MLP,training_witness_5pct,9,19,38,57,ok,3,2,36,16,0.15789473684210525,0.6,0.05263157894736842,0.6513229437090449
+MLP,default_classifier_cutoff,10,3,6,9,ok,0,0,6,3,0.0,,0.0,1.0
+MLP,training_witness_5pct,10,3,6,9,ok,3,0,6,0,1.0,1.0,0.0,1.0
+MLP,default_classifier_cutoff,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.7345238095238095
+MLP,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.7345238095238095
+MLP,default_classifier_cutoff,12,1282,610,1892,ok,0,0,610,1282,0.0,,0.0,0.9326114473860296
+MLP,training_witness_5pct,12,1282,610,1892,ok,0,0,610,1282,0.0,,0.0,0.9326114473860296
+MLP,default_classifier_cutoff,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.42468596218596216
+MLP,training_witness_5pct,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.42468596218596216
+MLP,default_classifier_cutoff,14,69,134,203,ok,0,0,134,69,0.0,,0.0,0.764536882879759
+MLP,training_witness_5pct,14,69,134,203,ok,0,2,132,69,0.0,0.0,0.014925373134328358,0.764536882879759
+MLP,default_classifier_cutoff,15,410,778,1188,ok,0,3,775,410,0.0,0.0,0.0038560411311053984,0.6204349990474659
+MLP,training_witness_5pct,15,410,778,1188,ok,1,11,767,409,0.0024390243902439024,0.08333333333333333,0.014138817480719794,0.6204349990474659
+MLP,default_classifier_cutoff,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.24706543456543453
+MLP,training_witness_5pct,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.24706543456543453
+AdaBoost,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+AdaBoost,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+AdaBoost,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+AdaBoost,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+AdaBoost,default_classifier_cutoff,3,7,14,21,ok,0,0,14,7,0.0,,0.0,0.7777777777777778
+AdaBoost,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+AdaBoost,default_classifier_cutoff,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.9871794871794872
+AdaBoost,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.9871794871794872
+AdaBoost,default_classifier_cutoff,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+AdaBoost,training_witness_5pct,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+AdaBoost,default_classifier_cutoff,6,61,120,181,ok,0,0,120,61,0.0,,0.0,0.6709939950769457
+AdaBoost,training_witness_5pct,6,61,120,181,ok,3,1,119,58,0.04918032786885246,0.75,0.008333333333333333,0.6709939950769457
+AdaBoost,default_classifier_cutoff,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3472222222222222
+AdaBoost,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.3472222222222222
+AdaBoost,default_classifier_cutoff,8,2,4,6,ok,0,0,4,2,0.0,,0.0,0.41666666666666663
+AdaBoost,training_witness_5pct,8,2,4,6,ok,0,1,3,2,0.0,0.0,0.25,0.41666666666666663
+AdaBoost,default_classifier_cutoff,9,19,38,57,ok,0,0,38,19,0.0,,0.0,0.5930474638754484
+AdaBoost,training_witness_5pct,9,19,38,57,ok,2,1,37,17,0.10526315789473684,0.6666666666666666,0.02631578947368421,0.5930474638754484
+AdaBoost,default_classifier_cutoff,10,3,6,9,ok,0,0,6,3,0.0,,0.0,0.6944444444444443
+AdaBoost,training_witness_5pct,10,3,6,9,ok,0,0,6,3,0.0,,0.0,0.6944444444444443
+AdaBoost,default_classifier_cutoff,11,6,10,16,ok,0,0,10,6,0.0,,0.0,1.0
+AdaBoost,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,1.0
+AdaBoost,default_classifier_cutoff,12,1282,610,1892,ok,0,0,610,1282,0.0,,0.0,0.9430794185523442
+AdaBoost,training_witness_5pct,12,1282,610,1892,ok,0,1,609,1282,0.0,0.0,0.001639344262295082,0.9430794185523442
+AdaBoost,default_classifier_cutoff,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.46924603174603174
+AdaBoost,training_witness_5pct,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.46924603174603174
+AdaBoost,default_classifier_cutoff,14,69,134,203,ok,0,0,134,69,0.0,,0.0,0.6431609618677052
+AdaBoost,training_witness_5pct,14,69,134,203,ok,0,0,134,69,0.0,,0.0,0.6431609618677052
+AdaBoost,default_classifier_cutoff,15,410,778,1188,ok,0,0,778,410,0.0,,0.0,0.6274359655686137
+AdaBoost,training_witness_5pct,15,410,778,1188,ok,0,2,776,410,0.0,0.0,0.002570694087403599,0.6274359655686137
+AdaBoost,default_classifier_cutoff,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.6444444444444444
+AdaBoost,training_witness_5pct,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.6444444444444444
+Gaussian NB,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+Gaussian NB,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+Gaussian NB,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+Gaussian NB,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+Gaussian NB,default_classifier_cutoff,3,7,14,21,ok,0,0,14,7,0.0,,0.0,0.33333333333333337
+Gaussian NB,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+Gaussian NB,default_classifier_cutoff,4,12,24,36,ok,12,13,11,0,1.0,0.48,0.5416666666666666,0.5
+Gaussian NB,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.5
+Gaussian NB,default_classifier_cutoff,5,1,2,3,ok,1,0,2,0,1.0,1.0,0.0,1.0
+Gaussian NB,training_witness_5pct,5,1,2,3,ok,0,0,2,1,0.0,,0.0,1.0
+Gaussian NB,default_classifier_cutoff,6,61,120,181,ok,44,64,56,17,0.7213114754098361,0.4074074074074074,0.5333333333333333,0.3905367165882137
+Gaussian NB,training_witness_5pct,6,61,120,181,ok,0,0,120,61,0.0,,0.0,0.3905367165882137
+Gaussian NB,default_classifier_cutoff,7,4,8,12,ok,4,7,1,0,1.0,0.36363636363636365,0.875,0.35
+Gaussian NB,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.35
+Gaussian NB,default_classifier_cutoff,8,2,4,6,ok,2,3,1,0,1.0,0.4,0.75,0.4
+Gaussian NB,training_witness_5pct,8,2,4,6,ok,0,0,4,2,0.0,,0.0,0.4
+Gaussian NB,default_classifier_cutoff,9,19,38,57,ok,18,24,14,1,0.9473684210526315,0.42857142857142855,0.631578947368421,0.433461703038083
+Gaussian NB,training_witness_5pct,9,19,38,57,ok,0,0,38,19,0.0,,0.0,0.433461703038083
+Gaussian NB,default_classifier_cutoff,10,3,6,9,ok,3,4,2,0,1.0,0.42857142857142855,0.6666666666666666,0.4285714285714286
+Gaussian NB,training_witness_5pct,10,3,6,9,ok,0,0,6,3,0.0,,0.0,0.4285714285714286
+Gaussian NB,default_classifier_cutoff,11,6,10,16,ok,6,3,7,0,1.0,0.6666666666666666,0.3,0.6666666666666666
+Gaussian NB,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.6666666666666666
+Gaussian NB,default_classifier_cutoff,12,1282,610,1892,ok,1280,311,299,2,0.9984399375975039,0.8045254556882464,0.5098360655737705,0.8372873427934714
+Gaussian NB,training_witness_5pct,12,1282,610,1892,ok,0,0,610,1282,0.0,,0.0,0.8372873427934714
+Gaussian NB,default_classifier_cutoff,13,9,18,27,ok,9,9,9,0,1.0,0.5,0.5,0.5625
+Gaussian NB,training_witness_5pct,13,9,18,27,ok,0,0,18,9,0.0,,0.0,0.5625
+Gaussian NB,default_classifier_cutoff,14,69,134,203,ok,69,68,66,0,1.0,0.5036496350364964,0.5074626865671642,0.5655737704918032
+Gaussian NB,training_witness_5pct,14,69,134,203,ok,0,0,134,69,0.0,,0.0,0.5655737704918032
+Gaussian NB,default_classifier_cutoff,15,410,778,1188,ok,409,424,354,1,0.9975609756097561,0.4909963985594238,0.5449871465295629,0.5403932501958125
+Gaussian NB,training_witness_5pct,15,410,778,1188,ok,0,0,778,410,0.0,,0.0,0.5403932501958125
+Gaussian NB,default_classifier_cutoff,16,6,12,18,ok,6,11,1,0,1.0,0.35294117647058826,0.9166666666666666,0.375
+Gaussian NB,training_witness_5pct,16,6,12,18,ok,0,0,12,6,0.0,,0.0,0.375
+QDA,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+QDA,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+QDA,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+QDA,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+QDA,default_classifier_cutoff,3,7,14,0,scoring_LinAlgError,,,,,,,,
+QDA,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+QDA,default_classifier_cutoff,4,12,24,0,scoring_LinAlgError,,,,,,,,
+QDA,training_witness_5pct,4,12,24,0,calibration_LinAlgError,,,,,,,,
+QDA,default_classifier_cutoff,5,1,2,0,scoring_LinAlgError,,,,,,,,
+QDA,training_witness_5pct,5,1,2,0,calibration_LinAlgError,,,,,,,,
+QDA,default_classifier_cutoff,6,61,120,0,scoring_LinAlgError,,,,,,,,
+QDA,training_witness_5pct,6,61,120,0,calibration_LinAlgError,,,,,,,,
+QDA,default_classifier_cutoff,7,4,8,0,scoring_LinAlgError,,,,,,,,
+QDA,training_witness_5pct,7,4,8,0,calibration_LinAlgError,,,,,,,,
+QDA,default_classifier_cutoff,8,2,4,0,scoring_LinAlgError,,,,,,,,
+QDA,training_witness_5pct,8,2,4,0,calibration_LinAlgError,,,,,,,,
+QDA,default_classifier_cutoff,9,19,38,0,scoring_LinAlgError,,,,,,,,
+QDA,training_witness_5pct,9,19,38,0,calibration_LinAlgError,,,,,,,,
+QDA,default_classifier_cutoff,10,3,6,0,scoring_LinAlgError,,,,,,,,
+QDA,training_witness_5pct,10,3,6,0,calibration_LinAlgError,,,,,,,,
+QDA,default_classifier_cutoff,11,6,10,0,scoring_LinAlgError,,,,,,,,
+QDA,training_witness_5pct,11,6,10,0,calibration_LinAlgError,,,,,,,,
+QDA,default_classifier_cutoff,12,1282,610,0,scoring_LinAlgError,,,,,,,,
+QDA,training_witness_5pct,12,1282,610,0,calibration_LinAlgError,,,,,,,,
+QDA,default_classifier_cutoff,13,9,18,0,scoring_LinAlgError,,,,,,,,
+QDA,training_witness_5pct,13,9,18,0,calibration_LinAlgError,,,,,,,,
+QDA,default_classifier_cutoff,14,69,134,0,scoring_LinAlgError,,,,,,,,
+QDA,training_witness_5pct,14,69,134,0,calibration_LinAlgError,,,,,,,,
+QDA,default_classifier_cutoff,15,410,778,0,scoring_LinAlgError,,,,,,,,
+QDA,training_witness_5pct,15,410,778,0,calibration_LinAlgError,,,,,,,,
+QDA,default_classifier_cutoff,16,6,12,0,scoring_LinAlgError,,,,,,,,
+QDA,training_witness_5pct,16,6,12,0,calibration_LinAlgError,,,,,,,,
+Inactivity,default_classifier_cutoff,1,1129,444,0,no_default_threshold,,,,,,,,
+Inactivity,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+Inactivity,default_classifier_cutoff,2,8,15,0,no_default_threshold,,,,,,,,
+Inactivity,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+Inactivity,default_classifier_cutoff,3,7,14,0,no_default_threshold,,,,,,,,
+Inactivity,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+Inactivity,default_classifier_cutoff,4,12,24,0,no_default_threshold,,,,,,,,
+Inactivity,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.24177821838734026
+Inactivity,default_classifier_cutoff,5,1,2,0,no_default_threshold,,,,,,,,
+Inactivity,training_witness_5pct,5,1,2,3,ok,1,0,2,0,1.0,1.0,0.0,1.0
+Inactivity,default_classifier_cutoff,6,61,120,0,no_default_threshold,,,,,,,,
+Inactivity,training_witness_5pct,6,61,120,181,ok,4,7,113,57,0.06557377049180328,0.36363636363636365,0.058333333333333334,0.6953538867995096
+Inactivity,default_classifier_cutoff,7,4,8,0,no_default_threshold,,,,,,,,
+Inactivity,training_witness_5pct,7,4,8,12,ok,0,1,7,4,0.0,0.0,0.125,0.2765151515151515
+Inactivity,default_classifier_cutoff,8,2,4,0,no_default_threshold,,,,,,,,
+Inactivity,training_witness_5pct,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.41666666666666663
+Inactivity,default_classifier_cutoff,9,19,38,0,no_default_threshold,,,,,,,,
+Inactivity,training_witness_5pct,9,19,38,57,ok,4,3,35,15,0.21052631578947367,0.5714285714285714,0.07894736842105263,0.42708116590480777
+Inactivity,default_classifier_cutoff,10,3,6,0,no_default_threshold,,,,,,,,
+Inactivity,training_witness_5pct,10,3,6,9,ok,0,1,5,3,0.0,0.0,0.16666666666666666,0.75
+Inactivity,default_classifier_cutoff,11,6,10,0,no_default_threshold,,,,,,,,
+Inactivity,training_witness_5pct,11,6,10,16,ok,0,0,10,6,0.0,,0.0,0.34027777777777785
+Inactivity,default_classifier_cutoff,12,1282,610,0,no_default_threshold,,,,,,,,
+Inactivity,training_witness_5pct,12,1282,610,1892,ok,0,18,592,1282,0.0,0.0,0.029508196721311476,0.8942534652911819
+Inactivity,default_classifier_cutoff,13,9,18,0,no_default_threshold,,,,,,,,
+Inactivity,training_witness_5pct,13,9,18,27,ok,0,2,16,9,0.0,0.0,0.1111111111111111,0.30428864345531015
+Inactivity,default_classifier_cutoff,14,69,134,0,no_default_threshold,,,,,,,,
+Inactivity,training_witness_5pct,14,69,134,203,ok,0,9,125,69,0.0,0.0,0.06716417910447761,0.5986288465384775
+Inactivity,default_classifier_cutoff,15,410,778,0,no_default_threshold,,,,,,,,
+Inactivity,training_witness_5pct,15,410,778,1188,ok,0,47,731,410,0.0,0.0,0.060411311053984576,0.5178747391910622
+Inactivity,default_classifier_cutoff,16,6,12,0,no_default_threshold,,,,,,,,
+Inactivity,training_witness_5pct,16,6,12,18,ok,0,2,10,6,0.0,0.0,0.16666666666666666,0.2741147741147741
+Inactivity + balance,default_classifier_cutoff,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+Inactivity + balance,training_witness_5pct,1,1129,444,0,training_missing_class_or_empty,,,,,,,,
+Inactivity + balance,default_classifier_cutoff,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+Inactivity + balance,training_witness_5pct,2,8,15,0,training_missing_class_or_empty,,,,,,,,
+Inactivity + balance,default_classifier_cutoff,3,7,14,21,ok,7,2,12,0,1.0,0.7777777777777778,0.14285714285714285,0.9821428571428571
+Inactivity + balance,training_witness_5pct,3,7,14,0,no_valid_grouped_calibration,,,,,,,,
+Inactivity + balance,default_classifier_cutoff,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.45425978139793927
+Inactivity + balance,training_witness_5pct,4,12,24,36,ok,0,0,24,12,0.0,,0.0,0.45425978139793927
+Inactivity + balance,default_classifier_cutoff,5,1,2,3,ok,1,0,2,0,1.0,1.0,0.0,1.0
+Inactivity + balance,training_witness_5pct,5,1,2,3,ok,1,0,2,0,1.0,1.0,0.0,1.0
+Inactivity + balance,default_classifier_cutoff,6,61,120,181,ok,33,11,109,28,0.5409836065573771,0.75,0.09166666666666666,0.762473907684603
+Inactivity + balance,training_witness_5pct,6,61,120,181,ok,5,3,117,56,0.08196721311475409,0.625,0.025,0.762473907684603
+Inactivity + balance,default_classifier_cutoff,7,4,8,12,ok,0,2,6,4,0.0,0.0,0.25,0.27840909090909094
+Inactivity + balance,training_witness_5pct,7,4,8,12,ok,0,0,8,4,0.0,,0.0,0.27840909090909094
+Inactivity + balance,default_classifier_cutoff,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.7
+Inactivity + balance,training_witness_5pct,8,2,4,6,ok,1,1,3,1,0.5,0.5,0.25,0.7
+Inactivity + balance,default_classifier_cutoff,9,19,38,57,ok,8,9,29,11,0.42105263157894735,0.47058823529411764,0.23684210526315788,0.5631141655303246
+Inactivity + balance,training_witness_5pct,9,19,38,57,ok,6,3,35,13,0.3157894736842105,0.6666666666666666,0.07894736842105263,0.5631141655303246
+Inactivity + balance,default_classifier_cutoff,10,3,6,9,ok,3,4,2,0,1.0,0.42857142857142855,0.6666666666666666,1.0
+Inactivity + balance,training_witness_5pct,10,3,6,9,ok,3,1,5,0,1.0,0.75,0.16666666666666666,1.0
+Inactivity + balance,default_classifier_cutoff,11,6,10,16,ok,0,2,8,6,0.0,0.0,0.2,0.5652777777777778
+Inactivity + balance,training_witness_5pct,11,6,10,16,ok,0,2,8,6,0.0,0.0,0.2,0.5652777777777778
+Inactivity + balance,default_classifier_cutoff,12,1282,610,1892,ok,1133,82,528,149,0.8837753510140406,0.9325102880658436,0.13442622950819672,0.9038698233750206
+Inactivity + balance,training_witness_5pct,12,1282,610,1892,ok,459,31,579,823,0.3580343213728549,0.936734693877551,0.05081967213114754,0.9038698233750206
+Inactivity + balance,default_classifier_cutoff,13,9,18,27,ok,1,4,14,8,0.1111111111111111,0.2,0.2222222222222222,0.34854143677673094
+Inactivity + balance,training_witness_5pct,13,9,18,27,ok,0,1,17,9,0.0,0.0,0.05555555555555555,0.34854143677673094
+Inactivity + balance,default_classifier_cutoff,14,69,134,203,ok,64,26,108,5,0.927536231884058,0.7111111111111111,0.19402985074626866,0.6343002977688441
+Inactivity + balance,training_witness_5pct,14,69,134,203,ok,15,10,124,54,0.21739130434782608,0.6,0.07462686567164178,0.6343002977688441
+Inactivity + balance,default_classifier_cutoff,15,410,778,1188,ok,293,148,630,117,0.7146341463414634,0.6643990929705216,0.19023136246786632,0.5299126424335995
+Inactivity + balance,training_witness_5pct,15,410,778,1188,ok,3,64,714,407,0.007317073170731708,0.04477611940298507,0.08226221079691516,0.5299126424335995
+Inactivity + balance,default_classifier_cutoff,16,6,12,18,ok,0,7,5,6,0.0,0.0,0.5833333333333334,0.2688746438746439
+Inactivity + balance,training_witness_5pct,16,6,12,18,ok,0,3,9,6,0.0,0.0,0.25,0.2688746438746439

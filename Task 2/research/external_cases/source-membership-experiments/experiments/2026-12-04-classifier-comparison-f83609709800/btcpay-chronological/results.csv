@@ -1,0 +1,37 @@
+method,window,operating_point,blocks,n_source,n_witness,blocks_scored,status,tp,fp,tn,fn,recall,precision,false_alert_rate
+kNN,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,516,15,1763,1375,0.27287149656266524,0.9717514124293786,0.00843644544431946
+kNN,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,516,15,1749,1368,0.27388535031847133,0.9717514124293786,0.008503401360544218
+kNN,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,513,15,1749,1371,0.27229299363057324,0.9715909090909091,0.008503401360544218
+Linear SVM,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,0,0,1778,1891,0.0,,0.0
+Linear SVM,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,0,0,1764,1884,0.0,,0.0
+Linear SVM,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,0,0,1764,1884,0.0,,0.0
+RBF SVM,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,6,9,1769,1885,0.0031729243786356425,0.4,0.005061867266591676
+RBF SVM,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,6,9,1755,1878,0.0031847133757961785,0.4,0.00510204081632653
+RBF SVM,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,582,25,1739,1302,0.3089171974522293,0.9588138385502472,0.01417233560090703
+Gaussian process,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,7,14,1764,1884,0.0037017451084082496,0.3333333333333333,0.007874015748031496
+Gaussian process,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,7,14,1750,1877,0.0037154989384288748,0.3333333333333333,0.007936507936507936
+Gaussian process,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,7,25,1739,1877,0.0037154989384288748,0.21875,0.01417233560090703
+Decision tree,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,409,21,1757,1482,0.2162876784769963,0.9511627906976744,0.011811023622047244
+Decision tree,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,409,21,1743,1475,0.21709129511677283,0.9511627906976744,0.011904761904761904
+Decision tree,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,407,13,1751,1477,0.21602972399150744,0.969047619047619,0.007369614512471655
+Random forest,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,1,1,1777,1890,0.0005288207297726071,0.5,0.0005624296962879641
+Random forest,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,1,1,1763,1883,0.0005307855626326964,0.5,0.0005668934240362812
+Random forest,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,2,4,1760,1882,0.0010615711252653928,0.3333333333333333,0.0022675736961451248
+MLP,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,2,4,1774,1889,0.0010576414595452142,0.3333333333333333,0.0022497187851518562
+MLP,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,2,4,1760,1882,0.0010615711252653928,0.3333333333333333,0.0022675736961451248
+MLP,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,8,16,1748,1876,0.004246284501061571,0.3333333333333333,0.009070294784580499
+AdaBoost,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,0,0,1778,1891,0.0,,0.0
+AdaBoost,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,0,0,1764,1884,0.0,,0.0
+AdaBoost,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,5,6,1758,1879,0.002653927813163482,0.45454545454545453,0.003401360544217687
+Gaussian NB,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,1863,941,837,28,0.985193019566367,0.6644079885877318,0.5292463442069741
+Gaussian NB,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,1863,941,823,21,0.9888535031847133,0.6644079885877318,0.5334467120181405
+Gaussian NB,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,0,0,1764,1884,0.0,,0.0
+QDA,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,0,scoring_LinAlgError,,,,,,,
+QDA,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,0,scoring_LinAlgError,,,,,,,
+QDA,common_calibratable_blocks,training_witness_5pct,13,1884,1764,0,calibration_LinAlgError,,,,,,,
+Inactivity,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,0,no_default_threshold,,,,,,,
+Inactivity,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,0,no_default_threshold,,,,,,,
+Inactivity,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,10,91,1673,1874,0.005307855626326964,0.09900990099009901,0.051587301587301584
+Inactivity + balance,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,1544,298,1480,347,0.8164992067689053,0.8382193268186754,0.16760404949381327
+Inactivity + balance,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,1537,296,1468,347,0.8158174097664543,0.8385160938352427,0.16780045351473924
+Inactivity + balance,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,493,119,1645,1391,0.2616772823779193,0.8055555555555556,0.06746031746031746
