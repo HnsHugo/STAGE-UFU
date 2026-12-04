@@ -19,6 +19,35 @@ The matrix retains unavailable outcomes, including insufficient group support an
 
 [Full aggregate matrix](matrix.csv) · [Matrix overview](matrix-overview.png) · [Twelve direct-transfer charts](external-transfers.pdf)
 
+## Direct-transfer charts
+
+Each chart shows recall and observed false alerts at the model's default decision threshold. Bitfinex-trained comparisons also show the threshold calibrated on held-out training groups. The dashed line marks 5% false alerts on the test population. A dash marks an unavailable score. The observed test rate at the default threshold is descriptive.
+
+| Training → test | Figure | Grouped 5% calibration |
+| --- | --- | --- |
+| Coldcard → CryptoBilis | [PNG](transfer-charts/coldcard-to-cryptobilis.png) | Unavailable |
+| Coldcard → BTCPay | [PNG](transfer-charts/coldcard-to-btcpay.png) | Unavailable |
+| Coldcard → Bitfinex | [PNG](transfer-charts/coldcard-to-bitfinex.png) | Unavailable |
+| CryptoBilis → Coldcard | [PNG](transfer-charts/cryptobilis-to-coldcard.png) | Unavailable |
+| CryptoBilis → BTCPay | [PNG](transfer-charts/cryptobilis-to-btcpay.png) | Unavailable |
+| CryptoBilis → Bitfinex | [PNG](transfer-charts/cryptobilis-to-bitfinex.png) | Unavailable |
+| BTCPay → Coldcard | [PNG](transfer-charts/btcpay-to-coldcard.png) | Unavailable |
+| BTCPay → CryptoBilis | [PNG](transfer-charts/btcpay-to-cryptobilis.png) | Unavailable |
+| BTCPay → Bitfinex | [PNG](transfer-charts/btcpay-to-bitfinex.png) | Unavailable |
+| Bitfinex → Coldcard | [PNG](transfer-charts/bitfinex-to-coldcard.png) | Available |
+| Bitfinex → CryptoBilis | [PNG](transfer-charts/bitfinex-to-cryptobilis.png) | Available |
+| Bitfinex → BTCPay | [PNG](transfer-charts/bitfinex-to-btcpay.png) | Available |
+
+In the matrix overview, a gray cell on the right indicates that a pooled score at the grouped calibration threshold is unavailable. A colored cell at 0% means a pooled score exists, but no method found a source while meeting the observed 5% cap. The left panel reports average precision over the available rankings. Average precision depends in part on the fraction of sources in the evaluation population.
+
+## How to read BTCPay
+
+The 5,265 audited histories represent one evaluation group when observations linked by physical dependencies or a reference block are kept together. The 16 distinct reference blocks are connected through those links. Training on BTCPay alone therefore supports external scoring at default thresholds, while group-held-out calibration and an internal BTCPay split are unavailable.
+
+When Coldcard is the training cohort, the cross-incident physical-overlap rule excludes 2,989 of BTCPay's 3,028 sources and 398 of its 2,237 witnesses. With CryptoBilis as training cohort, the same number of sources and 376 witnesses are excluded. Those two evaluations cover 39 BTCPay sources each. Bitfinex training retains all 5,265 BTCPay histories in one test group.
+
+On the full Bitfinex → BTCPay test population, the SVM RBF at its default threshold finds 1,073 of 3,028 sources with 98 of 2,237 false alerts (4.38%). At its individually calibrated threshold, the SVM RBF finds 1,482 sources with 118 false alerts (5.27%), while kNN finds 447 sources with 62 false alerts (2.77%). Both thresholds and the single-group evaluation should be considered when comparing these figures.
+
 ## Direct Bitfinex to BTCPay transfer
 
 All methods use the same 5,265 BTCPay observations in one test group. This is a chronological comparison by reference block. The evaluation remains exploratory.
