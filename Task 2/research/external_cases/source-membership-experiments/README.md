@@ -22,6 +22,7 @@ This registry follows the experiments that classify documented Bitcoin source-co
 | 2026-11-25 | Bitfinex 2016 retrospective pilot | The frozen Coldcard inactivity rule retrieved 3 of 5 sources with zero false alerts. Five of the 14 methods retrieved 4 sources with 1 false alert. [Report](experiments/2026-11-25-bitfinex-retrospective.md) |
 | 2026-11-28 | Bitfinex 2016 model evaluation | Seven retrospective transfers and 225 exploratory matrix cells. The primary comparison excludes observations and groups exposed to the pilot. [Report](experiments/2026-11-28-bitfinex-model-evaluation-7f5f68b6bbde/README.md) |
 | 2026-12-04 | Expanded BTCPay and Bitfinex | Seven retrospective transfers and 225 exploratory matrix cells. The five-percent operating point could not be calibrated with independent training groups. [Report](experiments/2026-12-04-four-incident-expanded-matrix-dbdd930ede74/README.md) |
+| 2026-12-04 | Classifier comparison across four incidents | Ten gallery classifiers and two references across 225 exploratory matrix cells. Includes a matrix overview and direct-transfer charts. [Report](experiments/2026-12-04-classifier-comparison-f83609709800/README.md) |
 
 ## Maintaining the registry
 
