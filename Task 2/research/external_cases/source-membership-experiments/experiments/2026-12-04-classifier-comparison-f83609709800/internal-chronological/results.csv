@@ -1,0 +1,145 @@
+dataset,method,window,operating_point,blocks,n_source,n_witness,blocks_scored,status,tp,fp,tn,fn,recall,precision,false_alert_rate
+coldcard,kNN,all_forward_test_blocks,default_classifier_cutoff,3,437,850,3,ok,425,17,833,12,0.9725400457665904,0.9615384615384616,0.02
+coldcard,kNN,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,kNN,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,Linear SVM,all_forward_test_blocks,default_classifier_cutoff,3,437,850,3,ok,430,35,815,7,0.9839816933638444,0.9247311827956989,0.041176470588235294
+coldcard,Linear SVM,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,Linear SVM,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,RBF SVM,all_forward_test_blocks,default_classifier_cutoff,3,437,850,3,ok,384,4,846,53,0.8787185354691075,0.9896907216494846,0.004705882352941176
+coldcard,RBF SVM,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,RBF SVM,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,Gaussian process,all_forward_test_blocks,default_classifier_cutoff,3,437,850,3,ok,432,21,829,5,0.988558352402746,0.9536423841059603,0.024705882352941175
+coldcard,Gaussian process,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,Gaussian process,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,Decision tree,all_forward_test_blocks,default_classifier_cutoff,3,437,850,3,ok,144,3,847,293,0.3295194508009153,0.9795918367346939,0.0035294117647058825
+coldcard,Decision tree,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,Decision tree,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,Random forest,all_forward_test_blocks,default_classifier_cutoff,3,437,850,3,ok,120,5,845,317,0.2745995423340961,0.96,0.0058823529411764705
+coldcard,Random forest,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,Random forest,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,MLP,all_forward_test_blocks,default_classifier_cutoff,3,437,850,3,ok,428,29,821,9,0.9794050343249427,0.936542669584245,0.03411764705882353
+coldcard,MLP,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,MLP,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,AdaBoost,all_forward_test_blocks,default_classifier_cutoff,3,437,850,3,ok,31,0,850,406,0.07093821510297482,1.0,0.0
+coldcard,AdaBoost,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,AdaBoost,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,Gaussian NB,all_forward_test_blocks,default_classifier_cutoff,3,437,850,3,ok,407,8,842,30,0.931350114416476,0.980722891566265,0.009411764705882352
+coldcard,Gaussian NB,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,Gaussian NB,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,QDA,all_forward_test_blocks,default_classifier_cutoff,3,437,850,0,scoring_LinAlgError,,,,,,,
+coldcard,QDA,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,QDA,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,Inactivity,all_forward_test_blocks,default_classifier_cutoff,3,437,850,0,no_default_threshold,,,,,,,
+coldcard,Inactivity,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,Inactivity,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,Inactivity + balance,all_forward_test_blocks,default_classifier_cutoff,3,437,850,3,ok,429,36,814,8,0.9816933638443935,0.9225806451612903,0.042352941176470586
+coldcard,Inactivity + balance,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+coldcard,Inactivity + balance,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,kNN,all_forward_test_blocks,default_classifier_cutoff,1,11,21,1,ok,9,0,21,2,0.8181818181818182,1.0,0.0
+cryptobilis,kNN,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,kNN,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,Linear SVM,all_forward_test_blocks,default_classifier_cutoff,1,11,21,1,ok,9,1,20,2,0.8181818181818182,0.9,0.047619047619047616
+cryptobilis,Linear SVM,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,Linear SVM,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,RBF SVM,all_forward_test_blocks,default_classifier_cutoff,1,11,21,1,ok,9,0,21,2,0.8181818181818182,1.0,0.0
+cryptobilis,RBF SVM,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,RBF SVM,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,Gaussian process,all_forward_test_blocks,default_classifier_cutoff,1,11,21,1,ok,10,1,20,1,0.9090909090909091,0.9090909090909091,0.047619047619047616
+cryptobilis,Gaussian process,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,Gaussian process,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,Decision tree,all_forward_test_blocks,default_classifier_cutoff,1,11,21,1,ok,10,3,18,1,0.9090909090909091,0.7692307692307693,0.14285714285714285
+cryptobilis,Decision tree,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,Decision tree,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,Random forest,all_forward_test_blocks,default_classifier_cutoff,1,11,21,1,ok,9,1,20,2,0.8181818181818182,0.9,0.047619047619047616
+cryptobilis,Random forest,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,Random forest,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,MLP,all_forward_test_blocks,default_classifier_cutoff,1,11,21,1,ok,9,1,20,2,0.8181818181818182,0.9,0.047619047619047616
+cryptobilis,MLP,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,MLP,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,AdaBoost,all_forward_test_blocks,default_classifier_cutoff,1,11,21,1,ok,0,0,21,11,0.0,,0.0
+cryptobilis,AdaBoost,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,AdaBoost,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,Gaussian NB,all_forward_test_blocks,default_classifier_cutoff,1,11,21,1,ok,11,8,13,0,1.0,0.5789473684210527,0.38095238095238093
+cryptobilis,Gaussian NB,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,Gaussian NB,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,QDA,all_forward_test_blocks,default_classifier_cutoff,1,11,21,0,scoring_LinAlgError,,,,,,,
+cryptobilis,QDA,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,QDA,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,Inactivity,all_forward_test_blocks,default_classifier_cutoff,1,11,21,0,no_default_threshold,,,,,,,
+cryptobilis,Inactivity,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,Inactivity,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,Inactivity + balance,all_forward_test_blocks,default_classifier_cutoff,1,11,21,1,ok,8,1,20,3,0.7272727272727273,0.8888888888888888,0.047619047619047616
+cryptobilis,Inactivity + balance,common_calibratable_blocks,default_classifier_cutoff,0,0,0,0,no_calibratable_blocks,,,,,,,
+cryptobilis,Inactivity + balance,common_calibratable_blocks,training_witness_5pct,0,0,0,0,no_calibratable_blocks,,,,,,,
+bitfinex,kNN,all_forward_test_blocks,default_classifier_cutoff,19,699,1398,19,ok,598,66,1332,101,0.8555078683834049,0.9006024096385542,0.04721030042918455
+bitfinex,kNN,common_calibratable_blocks,default_classifier_cutoff,18,673,1346,18,ok,575,62,1284,98,0.8543833580980683,0.902668759811617,0.04606240713224369
+bitfinex,kNN,common_calibratable_blocks,training_witness_5pct,18,673,1346,18,ok,494,40,1306,179,0.7340267459138187,0.9250936329588015,0.029717682020802376
+bitfinex,Linear SVM,all_forward_test_blocks,default_classifier_cutoff,19,699,1398,19,ok,552,49,1349,147,0.7896995708154506,0.9184692179700499,0.035050071530758224
+bitfinex,Linear SVM,common_calibratable_blocks,default_classifier_cutoff,18,673,1346,18,ok,547,49,1297,126,0.812778603268945,0.9177852348993288,0.036404160475482915
+bitfinex,Linear SVM,common_calibratable_blocks,training_witness_5pct,18,673,1346,18,ok,568,63,1283,105,0.8439821693907875,0.9001584786053882,0.046805349182763745
+bitfinex,RBF SVM,all_forward_test_blocks,default_classifier_cutoff,19,699,1398,19,ok,506,48,1350,193,0.7238912732474965,0.9133574007220217,0.034334763948497854
+bitfinex,RBF SVM,common_calibratable_blocks,default_classifier_cutoff,18,673,1346,18,ok,498,47,1299,175,0.7399702823179792,0.9137614678899083,0.034918276374442794
+bitfinex,RBF SVM,common_calibratable_blocks,training_witness_5pct,18,673,1346,18,ok,527,77,1269,146,0.7830609212481426,0.8725165562913907,0.057206537890044575
+bitfinex,Gaussian process,all_forward_test_blocks,default_classifier_cutoff,19,699,1398,19,ok,592,60,1338,107,0.8469241773962805,0.9079754601226994,0.04291845493562232
+bitfinex,Gaussian process,common_calibratable_blocks,default_classifier_cutoff,18,673,1346,18,ok,572,59,1287,101,0.849925705794948,0.9064976228209192,0.043833580980683504
+bitfinex,Gaussian process,common_calibratable_blocks,training_witness_5pct,18,673,1346,18,ok,561,66,1280,112,0.8335809806835067,0.8947368421052632,0.04903417533432392
+bitfinex,Decision tree,all_forward_test_blocks,default_classifier_cutoff,19,699,1398,19,ok,614,100,1298,85,0.8783977110157367,0.8599439775910365,0.0715307582260372
+bitfinex,Decision tree,common_calibratable_blocks,default_classifier_cutoff,18,673,1346,18,ok,596,96,1250,77,0.8855869242199108,0.861271676300578,0.0713224368499257
+bitfinex,Decision tree,common_calibratable_blocks,training_witness_5pct,18,673,1346,18,ok,73,11,1335,600,0.10846953937592868,0.8690476190476191,0.008172362555720654
+bitfinex,Random forest,all_forward_test_blocks,default_classifier_cutoff,19,699,1398,19,ok,509,49,1349,190,0.7281831187410587,0.9121863799283154,0.035050071530758224
+bitfinex,Random forest,common_calibratable_blocks,default_classifier_cutoff,18,673,1346,18,ok,490,47,1299,183,0.7280832095096582,0.9124767225325885,0.034918276374442794
+bitfinex,Random forest,common_calibratable_blocks,training_witness_5pct,18,673,1346,18,ok,503,57,1289,170,0.7473997028231798,0.8982142857142857,0.04234769687964339
+bitfinex,MLP,all_forward_test_blocks,default_classifier_cutoff,19,699,1398,19,ok,599,53,1345,100,0.8569384835479256,0.9187116564417178,0.03791130185979971
+bitfinex,MLP,common_calibratable_blocks,default_classifier_cutoff,18,673,1346,18,ok,575,50,1296,98,0.8543833580980683,0.92,0.03714710252600297
+bitfinex,MLP,common_calibratable_blocks,training_witness_5pct,18,673,1346,18,ok,573,53,1293,100,0.8514115898959881,0.9153354632587859,0.03937592867756315
+bitfinex,AdaBoost,all_forward_test_blocks,default_classifier_cutoff,19,699,1398,19,ok,401,5,1393,298,0.5736766809728183,0.9876847290640394,0.00357653791130186
+bitfinex,AdaBoost,common_calibratable_blocks,default_classifier_cutoff,18,673,1346,18,ok,383,4,1342,290,0.5690936106983655,0.9896640826873385,0.0029717682020802376
+bitfinex,AdaBoost,common_calibratable_blocks,training_witness_5pct,18,673,1346,18,ok,513,32,1314,160,0.7622585438335809,0.9412844036697248,0.0237741456166419
+bitfinex,Gaussian NB,all_forward_test_blocks,default_classifier_cutoff,19,699,1398,19,ok,653,908,490,46,0.9341917024320457,0.41832158872517616,0.6494992846924177
+bitfinex,Gaussian NB,common_calibratable_blocks,default_classifier_cutoff,18,673,1346,18,ok,635,875,471,38,0.9435364041604755,0.4205298013245033,0.650074294205052
+bitfinex,Gaussian NB,common_calibratable_blocks,training_witness_5pct,18,673,1346,18,ok,0,0,1346,673,0.0,,0.0
+bitfinex,QDA,all_forward_test_blocks,default_classifier_cutoff,19,699,1398,0,scoring_LinAlgError,,,,,,,
+bitfinex,QDA,common_calibratable_blocks,default_classifier_cutoff,18,673,1346,0,scoring_LinAlgError,,,,,,,
+bitfinex,QDA,common_calibratable_blocks,training_witness_5pct,18,673,1346,0,calibration_LinAlgError,,,,,,,
+bitfinex,Inactivity,all_forward_test_blocks,default_classifier_cutoff,19,699,1398,0,no_default_threshold,,,,,,,
+bitfinex,Inactivity,common_calibratable_blocks,default_classifier_cutoff,18,673,1346,0,no_default_threshold,,,,,,,
+bitfinex,Inactivity,common_calibratable_blocks,training_witness_5pct,18,673,1346,18,ok,470,74,1272,203,0.6983655274888558,0.8639705882352942,0.0549777117384844
+bitfinex,Inactivity + balance,all_forward_test_blocks,default_classifier_cutoff,19,699,1398,19,ok,634,124,1274,65,0.9070100143061517,0.8364116094986808,0.08869814020028613
+bitfinex,Inactivity + balance,common_calibratable_blocks,default_classifier_cutoff,18,673,1346,18,ok,610,121,1225,63,0.9063893016344725,0.8344733242134063,0.08989598811292719
+bitfinex,Inactivity + balance,common_calibratable_blocks,training_witness_5pct,18,673,1346,18,ok,547,68,1278,126,0.812778603268945,0.8894308943089431,0.05052005943536404
+btcpay,kNN,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,516,15,1763,1375,0.27287149656266524,0.9717514124293786,0.00843644544431946
+btcpay,kNN,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,516,15,1749,1368,0.27388535031847133,0.9717514124293786,0.008503401360544218
+btcpay,kNN,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,513,15,1749,1371,0.27229299363057324,0.9715909090909091,0.008503401360544218
+btcpay,Linear SVM,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,0,0,1778,1891,0.0,,0.0
+btcpay,Linear SVM,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,0,0,1764,1884,0.0,,0.0
+btcpay,Linear SVM,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,0,0,1764,1884,0.0,,0.0
+btcpay,RBF SVM,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,6,9,1769,1885,0.0031729243786356425,0.4,0.005061867266591676
+btcpay,RBF SVM,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,6,9,1755,1878,0.0031847133757961785,0.4,0.00510204081632653
+btcpay,RBF SVM,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,582,25,1739,1302,0.3089171974522293,0.9588138385502472,0.01417233560090703
+btcpay,Gaussian process,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,7,14,1764,1884,0.0037017451084082496,0.3333333333333333,0.007874015748031496
+btcpay,Gaussian process,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,7,14,1750,1877,0.0037154989384288748,0.3333333333333333,0.007936507936507936
+btcpay,Gaussian process,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,7,25,1739,1877,0.0037154989384288748,0.21875,0.01417233560090703
+btcpay,Decision tree,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,409,21,1757,1482,0.2162876784769963,0.9511627906976744,0.011811023622047244
+btcpay,Decision tree,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,409,21,1743,1475,0.21709129511677283,0.9511627906976744,0.011904761904761904
+btcpay,Decision tree,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,407,13,1751,1477,0.21602972399150744,0.969047619047619,0.007369614512471655
+btcpay,Random forest,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,1,1,1777,1890,0.0005288207297726071,0.5,0.0005624296962879641
+btcpay,Random forest,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,1,1,1763,1883,0.0005307855626326964,0.5,0.0005668934240362812
+btcpay,Random forest,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,2,4,1760,1882,0.0010615711252653928,0.3333333333333333,0.0022675736961451248
+btcpay,MLP,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,2,4,1774,1889,0.0010576414595452142,0.3333333333333333,0.0022497187851518562
+btcpay,MLP,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,2,4,1760,1882,0.0010615711252653928,0.3333333333333333,0.0022675736961451248
+btcpay,MLP,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,8,16,1748,1876,0.004246284501061571,0.3333333333333333,0.009070294784580499
+btcpay,AdaBoost,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,0,0,1778,1891,0.0,,0.0
+btcpay,AdaBoost,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,0,0,1764,1884,0.0,,0.0
+btcpay,AdaBoost,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,5,6,1758,1879,0.002653927813163482,0.45454545454545453,0.003401360544217687
+btcpay,Gaussian NB,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,1863,941,837,28,0.985193019566367,0.6644079885877318,0.5292463442069741
+btcpay,Gaussian NB,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,1863,941,823,21,0.9888535031847133,0.6644079885877318,0.5334467120181405
+btcpay,Gaussian NB,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,0,0,1764,1884,0.0,,0.0
+btcpay,QDA,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,0,scoring_LinAlgError,,,,,,,
+btcpay,QDA,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,0,scoring_LinAlgError,,,,,,,
+btcpay,QDA,common_calibratable_blocks,training_witness_5pct,13,1884,1764,0,calibration_LinAlgError,,,,,,,
+btcpay,Inactivity,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,0,no_default_threshold,,,,,,,
+btcpay,Inactivity,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,0,no_default_threshold,,,,,,,
+btcpay,Inactivity,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,10,91,1673,1874,0.005307855626326964,0.09900990099009901,0.051587301587301584
+btcpay,Inactivity + balance,all_forward_test_blocks,default_classifier_cutoff,14,1891,1778,14,ok,1544,298,1480,347,0.8164992067689053,0.8382193268186754,0.16760404949381327
+btcpay,Inactivity + balance,common_calibratable_blocks,default_classifier_cutoff,13,1884,1764,13,ok,1537,296,1468,347,0.8158174097664543,0.8385160938352427,0.16780045351473924
+btcpay,Inactivity + balance,common_calibratable_blocks,training_witness_5pct,13,1884,1764,13,ok,493,119,1645,1391,0.2616772823779193,0.8055555555555556,0.06746031746031746

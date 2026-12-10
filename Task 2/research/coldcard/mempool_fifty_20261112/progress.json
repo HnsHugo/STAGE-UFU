@@ -1,0 +1,794 @@
+{
+  "active_scope": null,
+  "automation_enabled": false,
+  "available_coldcard_vectors": 1429,
+  "bounded_source_ids": [
+    "comparison_0541",
+    "comparison_0583",
+    "comparison_0617",
+    "comparison_0622",
+    "comparison_0630",
+    "comparison_0667",
+    "comparison_0680",
+    "comparison_0683",
+    "comparison_0693",
+    "comparison_0713",
+    "comparison_0730",
+    "comparison_0770",
+    "comparison_0800",
+    "comparison_0804",
+    "comparison_0826",
+    "comparison_0851",
+    "comparison_0853",
+    "comparison_0860",
+    "comparison_0868",
+    "comparison_0877",
+    "comparison_0892",
+    "comparison_0907",
+    "comparison_0912",
+    "comparison_0966",
+    "comparison_0970",
+    "comparison_0973",
+    "comparison_0982",
+    "comparison_0995",
+    "comparison_0351",
+    "comparison_0390",
+    "comparison_0391",
+    "comparison_0433",
+    "comparison_0476",
+    "comparison_0522"
+  ],
+  "completed_units": [
+    {
+      "failures": 0,
+      "finalized_source_ids": [
+        "comparison_0533",
+        "comparison_0541",
+        "comparison_0558",
+        "comparison_0562",
+        "comparison_0570"
+      ],
+      "http200": 130,
+      "new_complete_source_ids": [
+        "comparison_0533",
+        "comparison_0558",
+        "comparison_0562",
+        "comparison_0570"
+      ],
+      "private_evidence_saved": true,
+      "private_evidence_sha256": "1ddba3ada6486cb62c020905328ab358efc938b4b6d7b3e375441b10cc0be438",
+      "requests": 130,
+      "scope": "mempool_fifty_20261112_segment_20261113_01",
+      "segment": 1,
+      "selected_source_ids": [
+        "comparison_0533",
+        "comparison_0541",
+        "comparison_0558",
+        "comparison_0562",
+        "comparison_0570"
+      ]
+    },
+    {
+      "failures": 0,
+      "finalized_source_ids": [
+        "comparison_0583",
+        "comparison_0586",
+        "comparison_0593",
+        "comparison_0608",
+        "comparison_0617"
+      ],
+      "http200": 141,
+      "new_complete_source_ids": [
+        "comparison_0586",
+        "comparison_0593",
+        "comparison_0608"
+      ],
+      "private_evidence_saved": true,
+      "private_evidence_sha256": "d2953de0cbc08ea46297a40bc288f12c2081c90881b05679eda00e0bde216b35",
+      "requests": 141,
+      "scope": "mempool_fifty_20261112_segment_20261113_02",
+      "segment": 2,
+      "selected_source_ids": [
+        "comparison_0583",
+        "comparison_0586",
+        "comparison_0593",
+        "comparison_0608",
+        "comparison_0617"
+      ]
+    },
+    {
+      "failures": 0,
+      "finalized_source_ids": [
+        "comparison_0622",
+        "comparison_0630",
+        "comparison_0665",
+        "comparison_0667",
+        "comparison_0680"
+      ],
+      "http200": 156,
+      "new_complete_source_ids": [
+        "comparison_0665"
+      ],
+      "private_evidence_saved": true,
+      "private_evidence_sha256": "bc983d997181516119eda5b4e020be21a4860be9b97678bb3a20a00044805e21",
+      "requests": 156,
+      "scope": "mempool_fifty_20261112_segment_20261113_03",
+      "segment": 3,
+      "selected_source_ids": [
+        "comparison_0622",
+        "comparison_0630",
+        "comparison_0665",
+        "comparison_0667",
+        "comparison_0680"
+      ]
+    },
+    {
+      "failures": 0,
+      "finalized_source_ids": [
+        "comparison_0683",
+        "comparison_0684",
+        "comparison_0693",
+        "comparison_0703",
+        "comparison_0713"
+      ],
+      "http200": 152,
+      "new_complete_source_ids": [
+        "comparison_0684",
+        "comparison_0703"
+      ],
+      "private_evidence_saved": true,
+      "private_evidence_sha256": "697eace34bd52e92bc5c947330eb44227e12a62d8545db7848b07fd832ba079a",
+      "requests": 152,
+      "scope": "mempool_fifty_20261112_segment_20261113_04",
+      "segment": 4,
+      "selected_source_ids": [
+        "comparison_0683",
+        "comparison_0684",
+        "comparison_0693",
+        "comparison_0703",
+        "comparison_0713"
+      ]
+    },
+    {
+      "failures": 0,
+      "finalized_source_ids": [
+        "comparison_0730",
+        "comparison_0770",
+        "comparison_0800",
+        "comparison_0804",
+        "comparison_0826"
+      ],
+      "http200": 170,
+      "new_complete_source_ids": [],
+      "private_evidence_saved": true,
+      "private_evidence_sha256": "c2366674b1bc499faeae39417b6527ba6171b8aa9790d0d0723cb09ea379df62",
+      "requests": 170,
+      "scope": "mempool_fifty_20261112_segment_20261113_05",
+      "segment": 5,
+      "selected_source_ids": [
+        "comparison_0730",
+        "comparison_0770",
+        "comparison_0800",
+        "comparison_0804",
+        "comparison_0826"
+      ]
+    },
+    {
+      "failures": 0,
+      "finalized_source_ids": [
+        "comparison_0843",
+        "comparison_0851"
+      ],
+      "http200": 100,
+      "new_complete_source_ids": [
+        "comparison_0843"
+      ],
+      "private_evidence_saved": true,
+      "private_evidence_sha256": "15b8ae462986a44548e7e9c16ed912f013a902744e456a452d76bf96afc9f6f1",
+      "requests": 101,
+      "scope": "mempool_fifty_20261112_segment_20261113_06",
+      "segment": 6,
+      "selected_source_ids": [
+        "comparison_0843",
+        "comparison_0851",
+        "comparison_0853",
+        "comparison_0859",
+        "comparison_0860"
+      ],
+      "status": "stopped",
+      "unknown_response_outcomes": 1
+    },
+    {
+      "failures": 0,
+      "finalized_source_ids": [
+        "comparison_0853",
+        "comparison_0859",
+        "comparison_0860"
+      ],
+      "http200": 59,
+      "new_complete_source_ids": [
+        "comparison_0859"
+      ],
+      "private_evidence_saved": true,
+      "private_evidence_sha256": "d2da36dd8e3cebb1ed186aa1d5adb57d29012562dee2c874a7f1948e01c908da",
+      "requests": 59,
+      "scope": "mempool_fifty_20261112_tail_interrupted_three_20261113",
+      "segment": 6,
+      "selected_source_ids": [
+        "comparison_0853",
+        "comparison_0859",
+        "comparison_0860"
+      ]
+    },
+    {
+      "failures": 0,
+      "finalized_source_ids": [
+        "comparison_0868",
+        "comparison_0877",
+        "comparison_0880",
+        "comparison_0892",
+        "comparison_0907"
+      ],
+      "http200": 155,
+      "new_complete_source_ids": [
+        "comparison_0880"
+      ],
+      "private_evidence_saved": true,
+      "private_evidence_sha256": "688b7b28a3226046d7e6946f266a4e8bc79cb802029600dc4424458178692080",
+      "requests": 155,
+      "scope": "mempool_fifty_20261112_segment_20261113_07",
+      "segment": 7,
+      "selected_source_ids": [
+        "comparison_0868",
+        "comparison_0877",
+        "comparison_0880",
+        "comparison_0892",
+        "comparison_0907"
+      ]
+    },
+    {
+      "failures": 0,
+      "finalized_source_ids": [
+        "comparison_0912",
+        "comparison_0966",
+        "comparison_0970",
+        "comparison_0973",
+        "comparison_0982"
+      ],
+      "http200": 170,
+      "new_complete_source_ids": [],
+      "private_evidence_saved": true,
+      "private_evidence_sha256": "63668f767f4bfa30c811357034d8d171a49760f9f38c9a5f6276ee1d5b17fcb5",
+      "requests": 170,
+      "scope": "mempool_fifty_20261112_segment_20261113_08",
+      "segment": 8,
+      "selected_source_ids": [
+        "comparison_0912",
+        "comparison_0966",
+        "comparison_0970",
+        "comparison_0973",
+        "comparison_0982"
+      ]
+    },
+    {
+      "failures": 0,
+      "finalized_source_ids": [
+        "comparison_0995",
+        "comparison_1000"
+      ],
+      "http200": 65,
+      "new_complete_source_ids": [
+        "comparison_1000"
+      ],
+      "private_evidence_saved": true,
+      "private_evidence_sha256": "98fb2510197bba925f258f5ab4cae36079bf5ee5a8a1d999a18356211a01785c",
+      "requests": 65,
+      "scope": "mempool_fifty_20261112_tail_fresh_two_20261113",
+      "segment": 9,
+      "selected_source_ids": [
+        "comparison_0995",
+        "comparison_1000"
+      ]
+    },
+    {
+      "failures": 0,
+      "finalized_source_ids": [
+        "comparison_0351"
+      ],
+      "http200": 18,
+      "new_complete_source_ids": [],
+      "private_evidence_saved": true,
+      "private_evidence_sha256": "f426ed4a89f36bbfaeec5419892a2926854bb73fe9b1027390782892515f4c0e",
+      "requests": 18,
+      "scope": "mempool_fifty_20261112_tail_bridge_20261113",
+      "segment": 9,
+      "selected_source_ids": [
+        "comparison_0351"
+      ]
+    },
+    {
+      "failures": 0,
+      "finalized_source_ids": [
+        "comparison_0390",
+        "comparison_0391"
+      ],
+      "http200": 36,
+      "new_complete_source_ids": [],
+      "private_evidence_saved": true,
+      "private_evidence_sha256": "0674835680439358e818d4f94fc5bf23003f746bab35c216d9eb4e9709ee06f6",
+      "requests": 36,
+      "scope": "mempool_fifty_20261112_tail_native_pair_20261113",
+      "segment": 9,
+      "selected_source_ids": [
+        "comparison_0390",
+        "comparison_0391"
+      ]
+    },
+    {
+      "failures": 0,
+      "finalized_source_ids": [
+        "comparison_0433",
+        "comparison_0471",
+        "comparison_0476",
+        "comparison_0508",
+        "comparison_0522"
+      ],
+      "http200": 78,
+      "new_complete_source_ids": [
+        "comparison_0471",
+        "comparison_0508"
+      ],
+      "private_evidence_saved": true,
+      "private_evidence_sha256": "13e2df1b0eb4aff92faec33198b51dcceafa181d216ba7106009928e55692aff",
+      "requests": 78,
+      "scope": "mempool_fifty_20261112_tail_native_five_recovery_20261114",
+      "segment": 10,
+      "selected_source_ids": [
+        "comparison_0433",
+        "comparison_0471",
+        "comparison_0476",
+        "comparison_0508",
+        "comparison_0522"
+      ]
+    }
+  ],
+  "finalized_source_ids": [
+    "comparison_0533",
+    "comparison_0541",
+    "comparison_0558",
+    "comparison_0562",
+    "comparison_0570",
+    "comparison_0583",
+    "comparison_0586",
+    "comparison_0593",
+    "comparison_0608",
+    "comparison_0617",
+    "comparison_0622",
+    "comparison_0630",
+    "comparison_0665",
+    "comparison_0667",
+    "comparison_0680",
+    "comparison_0683",
+    "comparison_0684",
+    "comparison_0693",
+    "comparison_0703",
+    "comparison_0713",
+    "comparison_0730",
+    "comparison_0770",
+    "comparison_0800",
+    "comparison_0804",
+    "comparison_0826",
+    "comparison_0843",
+    "comparison_0851",
+    "comparison_0853",
+    "comparison_0859",
+    "comparison_0860",
+    "comparison_0868",
+    "comparison_0877",
+    "comparison_0880",
+    "comparison_0892",
+    "comparison_0907",
+    "comparison_0912",
+    "comparison_0966",
+    "comparison_0970",
+    "comparison_0973",
+    "comparison_0982",
+    "comparison_0995",
+    "comparison_1000",
+    "comparison_0351",
+    "comparison_0390",
+    "comparison_0391",
+    "comparison_0433",
+    "comparison_0471",
+    "comparison_0476",
+    "comparison_0508",
+    "comparison_0522"
+  ],
+  "latest_verified_scope": "mempool_fifty_20261112_tail_native_five_recovery_20261114",
+  "new_complete_source_ids": [
+    "comparison_0533",
+    "comparison_0558",
+    "comparison_0562",
+    "comparison_0570",
+    "comparison_0586",
+    "comparison_0593",
+    "comparison_0608",
+    "comparison_0665",
+    "comparison_0684",
+    "comparison_0703",
+    "comparison_0843",
+    "comparison_0859",
+    "comparison_0880",
+    "comparison_1000",
+    "comparison_0471",
+    "comparison_0508"
+  ],
+  "outcomes": {
+    "comparison_0351": {
+      "last_native_cursor_sha256": "fac54514716f1839261c5b6693cb648aba7f41284d9daee52778b62c8ccd6bd4",
+      "raw_sha256": "75a8d85fc1545192af32216777546684b3e37df7cb366eb60a8386e19ad32f65",
+      "saved_evidence_pages": 50,
+      "scope": "mempool_fifty_20261112_tail_bridge_20261113",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0390": {
+      "last_native_cursor_sha256": "734ca3a9803cff1bc6d05e2440e546c6cedc84970ce5f9be39349cebbdfbe658",
+      "raw_sha256": "3d66e2c592aad9874ccbe0a85f23ea2cf0618b1a7b9fc0be9839a9cfd266d4c8",
+      "saved_evidence_pages": 48,
+      "scope": "mempool_fifty_20261112_tail_native_pair_20261113",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0391": {
+      "last_native_cursor_sha256": "67583ead24d7c3b9231afda0dfdd440501299f05e05a6d5051a6ef045b3f70e5",
+      "raw_sha256": "e9ebfb5afa6db48cb2d3210b0ffed0cd9e46e1327d52bc20c5fb7b26d4ba9ebb",
+      "saved_evidence_pages": 48,
+      "scope": "mempool_fifty_20261112_tail_native_pair_20261113",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0433": {
+      "last_native_cursor_sha256": "ea37681205186059f4b1ea5ebbff764ab5f805f2f8e0fd7ade2cab46fdbbdf75",
+      "raw_sha256": "01f3e838be3f565956f8b12da3ff4b43c8f0c1b213ea119c187ea1dc6d59e6ba",
+      "saved_evidence_pages": 48,
+      "scope": "mempool_fifty_20261112_tail_native_five_recovery_20261114",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0471": {
+      "last_native_cursor_sha256": "a6e553f9a286ba79f095f699075f9b901a8023f515cdcf6cf763aabb0b9bf236",
+      "raw_sha256": "633ce0060fc0bcbfe37a20f2cfb932a09212367e30b6c4f0b2d5f3d0a6209169",
+      "saved_evidence_pages": 39,
+      "scope": "mempool_fifty_20261112_tail_native_five_recovery_20261114",
+      "status": "complete_prior_prefix"
+    },
+    "comparison_0476": {
+      "last_native_cursor_sha256": "af0236e674d31e9240f0dece15904b62b8481d50b5161fcbc7dceca104af77ef",
+      "raw_sha256": "1556b55adb77832c66d61c987fe4ad56fedd51da846b8108f63f65f94f1d535d",
+      "saved_evidence_pages": 48,
+      "scope": "mempool_fifty_20261112_tail_native_five_recovery_20261114",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0508": {
+      "last_native_cursor_sha256": "f268648681e5919fb1276f08c5b87c9db46cbaac4742905251cda525e227848c",
+      "raw_sha256": "6a0a023865e12b5c306ffd01d130bda4aecf3b3320f5760bfe75288b88b4e3a8",
+      "saved_evidence_pages": 45,
+      "scope": "mempool_fifty_20261112_tail_native_five_recovery_20261114",
+      "status": "complete_prior_prefix"
+    },
+    "comparison_0522": {
+      "last_native_cursor_sha256": "a59f9a8f839ea5b980ccb93f337caf46221ecbf7b182cb78ff52598acd18b4d3",
+      "raw_sha256": "dafdb0924e19e59f485d7ef79832bad800b89a364a4f21c23e4b34b4c7fb760b",
+      "saved_evidence_pages": 48,
+      "scope": "mempool_fifty_20261112_tail_native_five_recovery_20261114",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0533": {
+      "last_native_cursor_sha256": "332deaf4adc5ca191ee20d30f61f6803242ea580ca673a805604368c3fd57045",
+      "raw_sha256": "525a514ce6adde93edad41ae3ea1911e43203e1e5528bddfd2a642175f5a9071",
+      "saved_evidence_pages": 17,
+      "scope": "mempool_fifty_20261112_segment_20261113_01",
+      "status": "complete_prior_prefix"
+    },
+    "comparison_0541": {
+      "last_native_cursor_sha256": "0bfe8e14e832f9d409f926517a6ed5660f9a3ef17e55b90b0bbd6302ee74839a",
+      "raw_sha256": "2705c6eb8bbe89937a8440e0e83f105b2278c96ac85e5137c8c1e9c15870a42d",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_01",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0558": {
+      "last_native_cursor_sha256": "a2d057390d147054b212acdb58c4c74c5a624bee96b74ae63a582b9c435f1759",
+      "raw_sha256": "abc33aa96a201dae13182a08ceb1220c66250c957c0ba10c8be75ae96e806249",
+      "saved_evidence_pages": 24,
+      "scope": "mempool_fifty_20261112_segment_20261113_01",
+      "status": "complete_prior_prefix"
+    },
+    "comparison_0562": {
+      "last_native_cursor_sha256": "28704e621db867d5c8061420e9d42e4492028a02fd2df113a61afb321e463276",
+      "raw_sha256": "beb8c18f45ded21ccc95deb995dc9d5145379c3ed03a30abb8c4b9c5f85cdfde",
+      "saved_evidence_pages": 29,
+      "scope": "mempool_fifty_20261112_segment_20261113_01",
+      "status": "complete_prior_prefix"
+    },
+    "comparison_0570": {
+      "last_native_cursor_sha256": "51b9e68ef5ee34b7ea81844c929f4aa318d48547cfd5803c9fba59b2c8d01ae1",
+      "raw_sha256": "dabbe6bb53efa2c20a742668cf64e934963886e4cd5ce9ce663dd658f84ee336",
+      "saved_evidence_pages": 18,
+      "scope": "mempool_fifty_20261112_segment_20261113_01",
+      "status": "complete_prior_prefix"
+    },
+    "comparison_0583": {
+      "last_native_cursor_sha256": "e8a58fe27bab588a7c93a258bffeaf33ec57e999be7211cadc027e80deea5149",
+      "raw_sha256": "082e6d013f4f15de32baeb7d335fd618ffe475ea6a6b96f6742546f6eca3cd94",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_02",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0586": {
+      "last_native_cursor_sha256": "d7b8d24157e0da784722aec7f842269df8c4889ef39b1688f9b0b10c340e8dde",
+      "raw_sha256": "fe41df12711c4f969f5c9da28734c109b2ef5051acfd3e2a34f2c16f2da48c3e",
+      "saved_evidence_pages": 20,
+      "scope": "mempool_fifty_20261112_segment_20261113_02",
+      "status": "complete_prior_prefix"
+    },
+    "comparison_0593": {
+      "last_native_cursor_sha256": "908a159b481d8a671d57c6bd559f8c70cb3e62e9dc1a31c3315b435cc5fc9e54",
+      "raw_sha256": "390061d00090d816b04baf77ac6941196c3dfb546e10247ac562e2572bd52053",
+      "saved_evidence_pages": 21,
+      "scope": "mempool_fifty_20261112_segment_20261113_02",
+      "status": "complete_prior_prefix"
+    },
+    "comparison_0608": {
+      "last_native_cursor_sha256": "cc1ff79ba0d9df646d27dcf76ed1aa2701d5fa9f424d5774b879f72ee910f45b",
+      "raw_sha256": "aa4af413cc204c368b671ba88f47e864cbc3aa3783d3c897b3cbeadd99989097",
+      "saved_evidence_pages": 26,
+      "scope": "mempool_fifty_20261112_segment_20261113_02",
+      "status": "complete_prior_prefix"
+    },
+    "comparison_0617": {
+      "last_native_cursor_sha256": "19514c269007621f810b0592fc31afc0e85cb05aa00799190ddf1095673af597",
+      "raw_sha256": "51fd7b3be7d283a7b92ed15f194468362fd9a7b73ba1c3c2b6fc029d8c68ea68",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_02",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0622": {
+      "last_native_cursor_sha256": "1eaa2d0aecc62af2f46690629753537358b9b8ea8cff6b7af21f947facbb78e5",
+      "raw_sha256": "def7341596bf563e8bdb68777bbefaf552ae0205c2d6ca92ea8ff6680722cf23",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_03",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0630": {
+      "last_native_cursor_sha256": "5fff940763f25a52a878b0b919b5a97317501f95e5768540cdfeaa45bd3d14dc",
+      "raw_sha256": "26a8fa54e09a6fdd63800a02f7d6256ca61ef07580762b78eb02e0b73a19198c",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_03",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0665": {
+      "last_native_cursor_sha256": "b1c7592854dbabd50a42317d6050bad13efd2f73e3be70825ca5f90b60df2544",
+      "raw_sha256": "3c0ce792edb918be5c7bcfefe1987aa9cc681ceba83b06b0c1a847b0a355aa23",
+      "saved_evidence_pages": 18,
+      "scope": "mempool_fifty_20261112_segment_20261113_03",
+      "status": "complete_prior_prefix"
+    },
+    "comparison_0667": {
+      "last_native_cursor_sha256": "c4bee23c12b8055650c01549bb668e5db81e4a73493c7d4b34e99d607faecfce",
+      "raw_sha256": "ddcab0324551c22e51b993b8f69c3697842c05bd488da1297b8053d91ba3bac5",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_03",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0680": {
+      "last_native_cursor_sha256": "2be11e21685dd6e246ef98cba8038d6701deb432c1219f76551560f43989a8c4",
+      "raw_sha256": "266d2e10f7a364db292cb1ec49d92025c4d55903202275ab48f4586cf9ca832f",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_03",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0683": {
+      "last_native_cursor_sha256": "c19f978a942c7a6dcd72fb25b9efa704fe6e08eb5212d96e9d0fece4ad9feb58",
+      "raw_sha256": "5c6d9dc071c402b3e333df203363d4a711a164f166689f7ef3e7be939e090d62",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_04",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0684": {
+      "last_native_cursor_sha256": "e02b6966e3f6338297d87d77c07e595ac859c5ca40e407bc27c957dfb7189cb8",
+      "raw_sha256": "9b24444fe14b41e69b57a688400fbe6ade01534b3cfdd8b2cdc598e333ef6e19",
+      "saved_evidence_pages": 24,
+      "scope": "mempool_fifty_20261112_segment_20261113_04",
+      "status": "complete_prior_prefix"
+    },
+    "comparison_0693": {
+      "last_native_cursor_sha256": "783dca2dc34cc307b045c23f492c6493a38652ca294492851d5907ab3b87a1b0",
+      "raw_sha256": "0273a83be7730c10b0dc7ab9e094f204435a7bc00f95691b0ab07b4d4ecdf916",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_04",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0703": {
+      "last_native_cursor_sha256": "82cf7d6cad6e91494ca0807d91541dc6ef35e46b28169f384ee85aeb9f8a5a79",
+      "raw_sha256": "53436659a4466c9290a378c833a61d3e434694d59c1c136ce223477f2cab2100",
+      "saved_evidence_pages": 22,
+      "scope": "mempool_fifty_20261112_segment_20261113_04",
+      "status": "complete_prior_prefix"
+    },
+    "comparison_0713": {
+      "last_native_cursor_sha256": "690e91a3b7394e49e991696ff3acf9700deb393145cf82a8d075208cfb0a0f0b",
+      "raw_sha256": "f1d99945565723569e6ad39d9c3992277485dd8aaf25f7b6c023c20e143c8246",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_04",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0730": {
+      "last_native_cursor_sha256": "cd5ff65950762806a047bbb08eafe65bb47d0741f4191e34d49130edb2db851a",
+      "raw_sha256": "48ef97671ee1433850003513b33ae9e97adda9567548b5d612fd01d6923406dd",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_05",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0770": {
+      "last_native_cursor_sha256": "ac32a6062d67853433dfab3bb6809d8a4e9f97b72c6ec4f8fc3d1666ed2fb07c",
+      "raw_sha256": "aefa8a3b874293f7086386d75ec5dfa4feebe6ef7072a3f72a878cfdf4489a2d",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_05",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0800": {
+      "last_native_cursor_sha256": "4170818d51257863e68338229290a11f172a8085b3295e2622b42d16c41b848c",
+      "raw_sha256": "6aeea4c117d6fe81e2fd5a2c305bba60a9e4822f13e314d3c9f425e5c3234b97",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_05",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0804": {
+      "last_native_cursor_sha256": "88e0616cfde2e86c4aa0043cd940c3ff28c8d1e99e71d83ec1ad925d2b94fe45",
+      "raw_sha256": "0d688e80f26a8c2c07d48c0fc2cf7418a8b5a577ca36456fe023dc4578775cce",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_05",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0826": {
+      "last_native_cursor_sha256": "431944bc895cb90fef5932b8e2d53184c7ec6580c4de5b403786348e1bba5d8f",
+      "raw_sha256": "2277c1c32466d929f0a9a8f8f3e76090fda626148deec56f385a7f1be5bce486",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_05",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0843": {
+      "last_native_cursor_sha256": "06f12493d68bbf9a62a910c2e14d47f050a56ff9eb3bd696887449b172bfda35",
+      "raw_sha256": "3dfec10ba30a7f35cb988e4de375aaf2a77cedaa86010dddd24aa66fdb5da84b",
+      "saved_evidence_pages": 31,
+      "scope": "mempool_fifty_20261112_segment_20261113_06",
+      "status": "complete_prior_prefix"
+    },
+    "comparison_0851": {
+      "last_native_cursor_sha256": "9ebfa806715d249aa435c486d5d753b1d6be464c0b32aa716cde8a04e3ed88ab",
+      "raw_sha256": "a25206a60890f69c01ab87c455ba33a0dc7b0abaefe0de1e5692fcd5b2f3a8b3",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_06",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0853": {
+      "last_native_cursor_sha256": "41b8f34b16a50b6fc39992809a2b4f5e60161e115903fe7aa4b9b248e187cea9",
+      "raw_sha256": "1ae07ba0cd85e9f5d33103fe093d2c2cc16eab2a079e414bab2b6022bb6a71f4",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_tail_interrupted_three_20261113",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0859": {
+      "last_native_cursor_sha256": "dec70989790cb794db3ed112f9cd731ce440d9698ecbab3c0ca9e25401ffa485",
+      "raw_sha256": "79935368a92212c024ed9fd34f64ca29410620470d304a4e31d3b2ec4cf36d19",
+      "saved_evidence_pages": 21,
+      "scope": "mempool_fifty_20261112_tail_interrupted_three_20261113",
+      "status": "complete_prior_prefix"
+    },
+    "comparison_0860": {
+      "last_native_cursor_sha256": "4e987e339f2a12d9b07f47314bd6db70ab00e4860164bf591bcfbc4fb2e08b42",
+      "raw_sha256": "1f4d556fec64d24324561413d1503a239e8fb006552dfbc254185710a5898bfc",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_tail_interrupted_three_20261113",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0868": {
+      "last_native_cursor_sha256": "50c1a70887156932ac2afbe299b279a5ffc7a148f1faf56cc73ec602abef9f6e",
+      "raw_sha256": "bdb7bebdcd42d920cd4d456a238a789fed4a9129d29cfb15e4d3a57b33881b47",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_07",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0877": {
+      "last_native_cursor_sha256": "177552b19389858f2717181238c3bca96411211f26a9efc9fdb5ac18c98236a2",
+      "raw_sha256": "3e5e464bd0e7ed620b78923be8c9be62203e24484fac2f9fe3a6cb56f7abc1ca",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_07",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0880": {
+      "last_native_cursor_sha256": "701cd8e3e4daf4312f77fbb4952a5d5e40cdd69a4606002cdf761357e7568460",
+      "raw_sha256": "9e847972da6ae811095af6e098f86db39ad748c95951a9c4b7443c293d57c367",
+      "saved_evidence_pages": 17,
+      "scope": "mempool_fifty_20261112_segment_20261113_07",
+      "status": "complete_prior_prefix"
+    },
+    "comparison_0892": {
+      "last_native_cursor_sha256": "f11f6b73c0377b0b6dd90d0c3d5588ed0a559302fba18c0f6dff160091b821ee",
+      "raw_sha256": "51d5225703086e1d0e05eea6c44345b6e134e393a56c4f694b64a8cd71e2cb8b",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_07",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0907": {
+      "last_native_cursor_sha256": "f1a6c305d5e1a543ac977cba3595cc0b077d7b7d42a35071d08fb40d53766b6b",
+      "raw_sha256": "96a3da9cb8148c504fd6588638cbd02a226bf28025d6a784d204ccf139375c48",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_07",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0912": {
+      "last_native_cursor_sha256": "ee4875346c1086e9d0ec290303e6ac4b5a8d474ccc455a20ad9770fddce4bfa5",
+      "raw_sha256": "6592e7ad015935aedfe01f620f22da255d3520153ed3a5b154b9f195a99014c5",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_08",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0966": {
+      "last_native_cursor_sha256": "2fbb8a755b5d38688d6775b0a41bd27cce6a480ec029e13a5837dad456226cac",
+      "raw_sha256": "2907089cf637a004ed8c583854b0f139ffa5e526769161ea89060afaec80253e",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_08",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0970": {
+      "last_native_cursor_sha256": "ae84fe73418db4ed5975486d690ff36531d7e62e11e8f740ee083acd5b1c364b",
+      "raw_sha256": "ab7e60ccd54efe5dfc37df7e9c9229c750f660144d07300dcfdd783520135289",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_08",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0973": {
+      "last_native_cursor_sha256": "51b232ad707b1ab9cbb1792247b52cdcc4e698612f506876c7db7e86d18d9f5b",
+      "raw_sha256": "47ce7aa60f8554df03f7d1584c65645123c04aa189d4d11d3be9e68bddcefbc8",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_08",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0982": {
+      "last_native_cursor_sha256": "182b3a972f4de1a0cb352fdf4cd49a96d06f668fb830cd5e6e085002026c242d",
+      "raw_sha256": "36f36a57f50e13125090d58deb55d321a4ff1922f65ae7d2b116c14e729403ed",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_08",
+      "status": "bounded_incomplete"
+    },
+    "comparison_0995": {
+      "last_native_cursor_sha256": "83cb4ebc24b678e88a49b53fff6cfcfd96061eccf2f832cc6b15f5271740b308",
+      "raw_sha256": "1965a21934a60b553acf0c671681be03589fd9dcc307267b3ff2507fda43b9ea",
+      "saved_evidence_pages": 32,
+      "scope": "mempool_fifty_20261112_tail_fresh_two_20261113",
+      "status": "bounded_incomplete"
+    },
+    "comparison_1000": {
+      "last_native_cursor_sha256": "13e6c01c18f5e4a273c2a29b91d5889a362422f4b1d530be67474fab2c988402",
+      "raw_sha256": "56bf15a4993cfac6766a296b8bab96ee24d55f63ffbcc921d615b7ee4a64209f",
+      "saved_evidence_pages": 29,
+      "scope": "mempool_fifty_20261112_tail_fresh_two_20261113",
+      "status": "complete_prior_prefix"
+    }
+  },
+  "pending_native_evidence_saved": [],
+  "pending_source_ids": [],
+  "recovered_interrupted_native_evidence": [
+    {
+      "outcome": "bounded_incomplete",
+      "resolved_by_scope": "mempool_fifty_20261112_tail_interrupted_three_20261113",
+      "saved_native_pages": 32,
+      "scope": "mempool_fifty_20261112_segment_20261113_06",
+      "source_id": "comparison_0853",
+      "vector_promoted": false
+    }
+  ],
+  "requested_sources": 50,
+  "status": "all_fifty_saved",
+  "unknown_response_outcomes": 1,
+  "workspace_reset_evidence_file": "workspace_reset_20261113.json"
+}

@@ -1,0 +1,34 @@
+{
+  "attempted_sources": 142,
+  "by_reference_block": [
+    {
+      "complete": 53,
+      "errors": 0,
+      "height": 960190,
+      "incomplete": 10,
+      "pending": 0,
+      "selected": 63
+    },
+    {
+      "complete": 69,
+      "errors": 2,
+      "height": 960191,
+      "incomplete": 8,
+      "pending": 239,
+      "selected": 318
+    }
+  ],
+  "comparison_compromise_hardware_labels": "unknown",
+  "complete_sources": 122,
+  "error_sources": 2,
+  "error_types": {
+    "HTTPError": 2
+  },
+  "feature_count": 14,
+  "incomplete_sources": 18,
+  "pending_sources": 239,
+  "prior_transaction_observations": 3376,
+  "selected_sources": 381,
+  "sources_with_prior_spending": 52,
+  "training_performed": false
+}
