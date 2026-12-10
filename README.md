@@ -1,8 +1,9 @@
-# UFU — Blockchain Analysis research
+# UFU — Blockchain analysis research
 
 Student: Hugo. Supervisor: Ivan Sendin, FACOM/UFU.
 
-- [Task 1 — Bitcoin coursework](Task%201/)
-- [Task 2 — Start with the five numbered parts](Task%202/README.md)
-
-Task 2 work is maintained on the `task-2-wallet-analysis` branch. Its main path is the Coldcard case study; additional datasets and experiments are clearly separated as supplementary work.
+| Task | Start here |
+| --- | --- |
+| [Task 1](Task%201/) | Bitcoin coursework |
+| [Task 2](Task%202/README.md) | Incident reconstruction, source-address classification and transfer across cases |
+| [Task 3](Task%203/README.md) | Wallet-signature pilot and Bitcoin exchange flows around the Coldcard advisory |

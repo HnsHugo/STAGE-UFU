@@ -1,0 +1,7 @@
+case,family,provenance,template,input_index,input_count,output_count,input_script_type,tx_version,locktime,sequence,signature_der_bytes,r_bits,s_bits,sighash_type,verification
+singlesig_pkh_1to1,Coldcard,host_replay_of_firmware_routine,pkh(@0/**),0,1,1,p2pkh,2,1901594,4294967293,70,249,253,1,ecdsa_verified
+singlesig_sh_wpkh_1to2,Coldcard,host_replay_of_firmware_routine,sh(wpkh(@0/**)),0,1,2,p2sh,2,0,4294967293,70,255,254,1,ecdsa_verified
+singlesig_wpkh_1to2,Coldcard,host_replay_of_firmware_routine,wpkh(@0/**),0,1,2,p2wpkh,2,0,4294967293,70,253,254,1,ecdsa_verified
+singlesig_wpkh_2to2,Coldcard,host_replay_of_firmware_routine,wpkh(@0/**),0,2,2,p2wpkh,2,0,4294967293,70,255,253,1,ecdsa_verified
+singlesig_wpkh_2to2,Coldcard,host_replay_of_firmware_routine,wpkh(@0/**),1,2,2,p2wpkh,2,0,4294967293,70,254,255,1,ecdsa_verified
+multisig_wsh_2of2,Coldcard,host_replay_of_firmware_routine,"wsh(sortedmulti(2,@0/**,@1/**))",0,1,2,p2wsh,2,0,4294967293,70,255,254,1,ecdsa_verified

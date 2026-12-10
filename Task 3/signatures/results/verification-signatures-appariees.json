@@ -1,0 +1,25 @@
+{
+  "matched_inputs": 6,
+  "test_cases": 5,
+  "ecdsa_checks_passed": 24,
+  "equality_counts": {
+    "same_ledger_software_rfc6979": 6,
+    "same_coldcard_software_low_r": 6,
+    "same_coldcard_ledger": 3
+  },
+  "coldcard": "pinned firmware ECDSA routine replayed on host with pinned libsecp256k1",
+  "ledger": "expected public Speculos fixtures",
+  "software": "embit RFC6979 with low-R grinding disabled or enabled",
+  "broadcast": false,
+  "commits": {
+    "ledger": "25f1282beb63e862e6e3783f6f7a74ec22744602",
+    "coldcard": "182bcbcf5425afc5b2a2e4ca2af40fa75e0b2573",
+    "embit": "2b375a33bd8926caec7e53d7cfd41b165d196566",
+    "libngu": "4d9af8424ac9183cb3cbb546978c4d05190231e9",
+    "secp256k1": "6e2c8bc4ecdc6e71dbe7a368f360d8d453ce435d"
+  },
+  "files_sha256": {
+    "comparaison-signatures-appariees.csv": "3adb5971eef50ba0ef5fa5c6c084bdd9db0c6b77fef4601d13b19c00550e3c6e",
+    "exemples-coldcard.csv": "68e02d729e83a77fefd6b5518edf099d1ff7824fd066743b155b1ea99e7f94a0"
+  }
+}

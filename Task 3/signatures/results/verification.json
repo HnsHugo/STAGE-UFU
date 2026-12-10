@@ -1,0 +1,23 @@
+{
+  "input_signatures": {
+    "Ledger": 6,
+    "Trezor": 2,
+    "OpenSSL": 24
+  },
+  "test_cases": {
+    "OpenSSL": 16,
+    "Ledger": 5,
+    "Trezor": 2
+  },
+  "coldcard_status": "no_signer_output_verified",
+  "broadcast": false,
+  "raw_signatures_exported": false,
+  "commits": {
+    "ledger": "25f1282beb63e862e6e3783f6f7a74ec22744602",
+    "trezor": "a78232d711b16bae090315bd722284b4cb5fbdf7",
+    "embit": "2b375a33bd8926caec7e53d7cfd41b165d196566",
+    "hwi": "e63a0af2bf5c7c60b8cc71d99aba59068e8be0f0",
+    "coldcard": "182bcbcf5425afc5b2a2e4ca2af40fa75e0b2573"
+  },
+  "csv_sha256": "dd82081761be7d80cdbd88fa11d190e1406fa213cd0c23051ade1127d5b3ea86"
+}

@@ -1,0 +1,7 @@
+case,input_index,same_ledger_software_rfc6979,same_coldcard_software_low_r,same_coldcard_ledger,ledger_der_bytes,coldcard_der_bytes,cryptographic_checks_passed
+singlesig_pkh_1to1,0,True,True,False,71,70,4
+singlesig_sh_wpkh_1to2,0,True,True,True,70,70,4
+singlesig_wpkh_1to2,0,True,True,False,71,70,4
+singlesig_wpkh_2to2,0,True,True,True,70,70,4
+singlesig_wpkh_2to2,1,True,True,False,71,70,4
+multisig_wsh_2of2,0,True,True,True,70,70,4
