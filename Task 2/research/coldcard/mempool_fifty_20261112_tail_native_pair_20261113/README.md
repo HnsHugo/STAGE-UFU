@@ -16,3 +16,5 @@ operational flags or automatically rotate provider/account/IP/proxy/TLS. The clo
 Blockstream gate is unchanged. Audit, save and publish before the next unit.
 
 Verified result: [RESULTS.md](RESULTS.md). All private evidence is saved.
+
+[Fresh-pair results](../mempool_fifty_20261112_tail_fresh_two_20261113/RESULTS.md) for the separate run under this protocol.
