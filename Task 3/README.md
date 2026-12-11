@@ -13,7 +13,7 @@ The [Task 2 register](../Task%202/research/external_cases/source-membership-expe
 
 ## Event date and window
 
-We use **30 July 2026 UTC** as day zero, based on the reported publication date of Coinkite's security advisory. The dated source register reports that Coinkite updated it on 31 July. An independently timestamped public discussion mentions the issue at 01:27 UTC on 31 July. The original vendor page was inaccessible in the analysis environment, so the earliest public timestamp remains unverified. See the [archived source register](https://github.com/alva-p/coldcard-weak-rng-research/blob/f93cfed16302bb91c8409fdee9ce5576a34b7e52/references/sources.yml) and the [public discussion](https://github.com/satsigner/satsigner/issues/465).
+We use **30 July 2026 UTC** as day zero. Coinkite's advisory displays 30 July as its publication date, and its publication metadata resolves to the same UTC date. The metadata does not establish the exact time of the original public release. The dated source register reports an update on 31 July, and an independently timestamped public discussion mentions the issue at 01:27 UTC on 31 July. [Coinkite advisory](https://blog.coinkite.com/coldcard-mk3-seed-generation-warning/) · [Archived source register](https://github.com/alva-p/coldcard-weak-rng-research/blob/f93cfed16302bb91c8409fdee9ce5576a34b7e52/references/sources.yml) · [Public discussion](https://github.com/satsigner/satsigner/issues/465)
 
 - Before the advisory: 30 June through 29 July, inclusive.
 - Event day: 30 July, shown separately.
